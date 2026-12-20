@@ -1,0 +1,352 @@
+# Tests and exams — English 1AM (original texts and questions)
+# Each paper = 20 points: Reading comprehension (7) + Mastery of language (7) + Written expression (6)
+
+[[tests]]
+id = "e1-f1"
+kind = "Test"
+term = 1
+title = "First term test"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Hello! My name is Meriem. I'm eleven years old and I'm from Tizi Ouzou. I'm a pupil in the first year at middle school. My best friend is Ines. She is twelve and she is from Bouira. She is tall and she has got long black hair. We are in the same class. Our English teacher is Mr. Hamdi. He is very nice.
+
+## Reading comprehension
+- **A.** Answer the questions: **(3 pts)**
+  - How old is Meriem?
+  - Where is Ines from?
+  - Who is Mr. Hamdi?
+- **B.** True or false? **(2 pts)**
+  - Meriem is in the second year.
+  - Ines has got long hair.
+- **C.** Find in the text the opposite of: **short – bad**. **(2 pts)**
+"""
+solution = """
+- **A.** She is eleven years old. / She is from Bouira. / He is their English teacher. **(3 × 1 pt)**
+- **B.** False (she is in the first year). / True. **(2 × 1 pt)**
+- **C.** short ≠ **tall** ; bad ≠ **nice**. **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **am, is, are**: I … Algerian. We … friends. Mr. Hamdi … kind. **(1,5 pt)**
+- **B.** Fill in with a possessive adjective: Ines has got a cat. … cat is white. We have got a new teacher. … teacher is nice. **(1 pt)**
+- **C.** Write in letters: **12 – 25 – 40**. **(1,5 pt)**
+- **D.** Ask the questions for the underlined words: My name is **Meriem**. / I'm **eleven**. / I'm from **Tizi Ouzou**. **(3 pts)**
+"""
+solution = """
+- **A.** I **am** Algerian. We **are** friends. Mr. Hamdi **is** kind. **(3 × 0,5 pt)**
+- **B.** **Her** cat is white. **Our** teacher is nice. **(2 × 0,5 pt)**
+- **C.** twelve – twenty-five – forty. **(3 × 0,5 pt)**
+- **D.** What's your name? / How old are you? / Where are you from? **(3 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a short paragraph (5–6 lines) to introduce yourself and your best friend: name, age, town, and a short description.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; correct use of “to be”, “have got” and possessives **(2 pts)** ; capital letters and punctuation **(1 pt)** ; coherence **(1 pt)**.
+
+**Example:** Hi! My name is Anis. I'm twelve years old and I'm from Blida. My best friend is Bilal. He is eleven and he is from Blida too. He is short and he has got curly brown hair. He is funny and clever. We are in the same class.
+"""
+
+# =====================================================================
+[[tests]]
+id = "e1-x1"
+kind = "Exam"
+term = 1
+title = "First term exam"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+My name is Walid. I live in Ghardaïa with my family. My father, Salim, is a baker. He is tall and he has got short grey hair. My mother is a nurse; her name is Souad. She is kind and hard-working. I have got two sisters, Lamia and Nesrine. Lamia is sixteen and Nesrine is eight. We have got a cat. Its name is Mimi. On Friday, we visit my grandparents in the village.
+
+## Reading comprehension
+- **A.** Answer: **(3 pts)**
+  - What is Walid's father's job?
+  - How many sisters has Walid got?
+  - When do they visit the grandparents?
+- **B.** Who is who? Match: **(2 pts)**
+  - Souad – Mimi – Lamia – Salim → the cat / the mother / the father / the sister
+- **C.** What do the underlined words refer to? “**her** name is Souad” ; “**Its** name is Mimi”. **(2 pts)**
+"""
+solution = """
+- **A.** He is a baker. / He has got two sisters. / On Friday. **(3 × 1 pt)**
+- **B.** Souad → the mother ; Mimi → the cat ; Lamia → the sister ; Salim → the father. **(4 × 0,5 pt)**
+- **C.** her → my mother (Walid's mother) ; Its → the cat. **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Complete with **have got / has got**: My mother … brown eyes. We … a big house. **(1 pt)**
+- **B.** Rewrite using **'s**: the car of my father – the doll of Nesrine. **(1 pt)**
+- **C.** Make negative: She is a doctor. / I have got a brother. **(2 pts)**
+- **D.** Give the opposite: tall – kind – old (for a person). **(1,5 pt)**
+- **E.** Reorder: hair / has / she / got / long **(1,5 pt)**
+"""
+solution = """
+- **A.** My mother **has got** brown eyes. We **have got** a big house. **(2 × 0,5 pt)**
+- **B.** my **father's** car – **Nesrine's** doll. **(2 × 0,5 pt)**
+- **C.** She **isn't** a doctor. / I **haven't got** a brother. **(2 × 1 pt)**
+- **D.** short – unkind (mean) – young. **(3 × 0,5 pt)**
+- **E.** She has got long hair. **(1,5 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Your pen friend from Jordan wants to know about your family. Write an e-mail (6–8 lines) to describe your family members (jobs, age, physical description, personality).
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; grammar (have got, possessives, to be) **(2 pts)** ; vocabulary of the family **(1 pt)** ; layout of the e-mail and punctuation **(1 pt)**.
+
+**Example:** Dear Omar, I'm happy to tell you about my family. There are five people in my family. My father is a farmer. He is fifty and he has got a black moustache. My mother is a teacher. She is kind and patient. I have got a brother and a sister. My brother is a student at university. My little sister is six and she is very funny. Write soon! Your friend, Nassim.
+"""
+
+# =====================================================================
+[[tests]]
+id = "e1-f2"
+kind = "Test"
+term = 2
+title = "Second term test"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Yanis is a pupil in Tipaza. Every day, he gets up at a quarter to seven. He has breakfast and then he goes to school by bus. His classes start at eight. At noon, he eats at the school canteen. After school, he usually plays basketball with his friends. In the evening, he does his homework and he sometimes helps his mother in the kitchen. He never goes to bed late.
+
+## Reading comprehension
+- **A.** Answer: **(3 pts)**
+  - What time does Yanis get up?
+  - How does he go to school?
+  - What does he usually do after school?
+- **B.** True or false? **(2 pts)**
+  - Yanis has lunch at home.
+  - He goes to bed early.
+- **C.** Find a word in the text that means “the place where pupils eat at school”. **(2 pts)**
+"""
+solution = """
+- **A.** At a quarter to seven. / By bus. / He plays basketball with his friends. **(3 × 1 pt)**
+- **B.** False (he eats at the school canteen). / True (he never goes to bed late). **(2 × 1 pt)**
+- **C.** canteen. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Put the verbs in the present simple: Yanis (watch) TV. We (play) football. She (study) English. **(1,5 pt)**
+- **B.** Make the question: He gets up early. / They go to school by bus. **(2 pts)**
+- **C.** Write the time in letters: **6:30 – 9:15**. **(1 pt)**
+- **D.** Fill in with **at, on, in**: … Monday – … seven o'clock – … the morning. **(1,5 pt)**
+- **E.** Put the adverb in the right place: She is late. (never) **(1 pt)**
+"""
+solution = """
+- **A.** Yanis **watches** TV. We **play** football. She **studies** English. **(3 × 0,5 pt)**
+- **B.** **Does** he **get up** early? / **Do** they **go** to school by bus? **(2 × 1 pt)**
+- **C.** half past six – a quarter past nine. **(2 × 0,5 pt)**
+- **D.** **on** Monday – **at** seven o'clock – **in** the morning. **(3 × 0,5 pt)**
+- **E.** She is **never** late. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a paragraph (6–8 lines) about your **weekend**: what you do on Friday and Saturday, and at what time. Use the present simple and adverbs of frequency.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; present simple and 3rd person -s **(2 pts)** ; time expressions and adverbs **(1 pt)** ; punctuation and coherence **(1 pt)**.
+
+**Example:** On Friday, I usually get up at nine o'clock. I have breakfast with my family. Then I go to the mosque with my father. In the afternoon, I often visit my grandmother. On Saturday, I always do my homework in the morning. In the afternoon, I sometimes play football with my cousins. I never go to bed late because school starts on Sunday.
+"""
+
+# =====================================================================
+[[tests]]
+id = "e1-x2"
+kind = "Exam"
+term = 2
+title = "Second term exam"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Hi! I'm Asma and I study at El Bachir El Ibrahimi Middle School in Bordj Bou Arréridj. My school is new and big. There are eighteen classrooms, a library and two science labs. There is a nice garden in front of the main building. My favourite subject is maths because it is interesting. I don't like geography very much because it is difficult for me. On Tuesday afternoon, we have sport in the playground. I love my school and my teachers!
+
+## Reading comprehension
+- **A.** Answer: **(3 pts)**
+  - How many classrooms are there in Asma's school?
+  - What is her favourite subject? Why?
+  - When do they have sport?
+- **B.** Where is the garden? **(2 pts)**
+- **C.** Give a title to the text. **(2 pts)**
+"""
+solution = """
+- **A.** There are eighteen classrooms. / Maths, because it is interesting. / On Tuesday afternoon. **(3 × 1 pt)**
+- **B.** It is in front of the main building. **(2 pts)**
+- **C.** Example: “My school” / “Asma's new school”. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **there is / there are**: … a library. … two labs. **(1 pt)**
+- **B.** Ask a question with **Is there / Are there** about: a canteen – computers. **(2 pts)**
+- **C.** Choose the right preposition: The bag is (on / under) the chair. The board is (on / in) the wall. **(1 pt)**
+- **D.** Complete with **like / likes / don't like / doesn't like**: Asma … maths (✔). She … geography (✘). **(1 pt)**
+- **E.** Classify: **ruler – library – history – canteen – pen – science** (places / subjects / objects). **(2 pts)**
+"""
+solution = """
+- **A.** **There is** a library. **There are** two labs. **(2 × 0,5 pt)**
+- **B.** **Is there** a canteen? / **Are there** any computers? **(2 × 1 pt)**
+- **C.** **under** the chair (or on) ; **on** the wall. **(2 × 0,5 pt)**
+- **D.** Asma **likes** maths. She **doesn't like** geography. **(2 × 0,5 pt)**
+- **E.** Places: library, canteen ; subjects: history, science ; objects: ruler, pen. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Describe your classroom (6–8 lines): what there is in it and where the things are. Then say what your favourite subject is and why.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; there is / there are and prepositions **(2 pts)** ; vocabulary of the school **(1 pt)** ; coherence and punctuation **(1 pt)**.
+
+**Example:** My classroom is on the ground floor. It is big and bright. There are thirty desks and a big green board. The teacher's desk is in front of the board. There is a map of Algeria on the wall, next to the window. My desk is behind my friend Amina's desk. My favourite subject is English because I like songs and stories.
+"""
+
+# =====================================================================
+[[tests]]
+id = "e1-f3"
+kind = "Test"
+term = 3
+title = "Third term test"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Hello! I'm Chris and I'm from Britain. I live in London, the capital of the UK. I'm twelve. I can speak English and a little French. I can't speak Arabic, but I want to learn it because I have got an Algerian friend, Fares. He lives in Annaba. Fares can play the guitar and he can swim very well. Next summer, I want to visit Algeria and see the Sahara.
+
+## Reading comprehension
+- **A.** Answer: **(3 pts)**
+  - Where is Chris from?
+  - What languages can he speak?
+  - Where does Fares live?
+- **B.** What can Fares do? **(2 pts)**
+- **C.** Find in the text the opposite of: **can – winter**. **(2 pts)**
+"""
+solution = """
+- **A.** He is from Britain (London). / English and a little French. / In Annaba. **(3 × 1 pt)**
+- **B.** He can play the guitar and he can swim very well. **(2 pts)**
+- **C.** can ≠ **can't** ; winter ≠ **summer**. **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Complete: Chris is from Britain. He is … . Fares is from Algeria. He is … . **(1 pt)**
+- **B.** Correct the mistakes: “He cans swim.” / “Can you to speak Arabic?” **(2 pts)**
+- **C.** Write the plural: country – child – beach – leaf. **(2 pts)**
+- **D.** Put **a** or **an**: … orange – … desert – … hour – … flag. **(2 pts)**
+"""
+solution = """
+- **A.** He is **British**. He is **Algerian**. **(2 × 0,5 pt)**
+- **B.** He **can** swim. / **Can** you **speak** Arabic? **(2 × 1 pt)**
+- **C.** countries – children – beaches – leaves. **(4 × 0,5 pt)**
+- **D.** **an** orange – **a** desert – **an** hour – **a** flag. **(4 × 0,5 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a reply to Chris (6–8 lines). Present yourself, say what you can and can't do, and advise him about two places to visit in Algeria.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; correct use of can / can't **(2 pts)** ; vocabulary (countries, places) **(1 pt)** ; layout and punctuation **(1 pt)**.
+
+**Example:** Dear Chris, I'm Lyna, Fares's cousin. I'm eleven and I live in Annaba too. I can speak Arabic, French and a little English. I can ride a bike, but I can't swim. When you come to Algeria, you can visit the Casbah of Algiers and the beautiful beaches of Annaba. You can also see the dunes of Taghit in the Sahara. Welcome! Lyna.
+"""
+
+# =====================================================================
+[[tests]]
+id = "e1-x3"
+kind = "Exam"
+term = 3
+title = "Third term exam"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Algeria is a big country in North Africa. Its capital is Algiers. There are many beautiful cities like Oran, Constantine and Tlemcen. In the north, there are green mountains and long beaches. In the south, there is the Sahara with its oases and palm trees. Algerian people speak Arabic and Tamazight. They can also speak French and English. Many tourists visit the country every year. They love the food, especially couscous and dates.
+
+## Reading comprehension
+- **A.** Answer: **(3 pts)**
+  - Where is Algeria?
+  - Name two Algerian cities from the text.
+  - What do tourists love?
+- **B.** True or false? **(2 pts)**
+  - There are no mountains in Algeria.
+  - The Sahara is in the south.
+- **C.** What does “**Its**” refer to in line 1? **(2 pts)**
+"""
+solution = """
+- **A.** In North Africa. / Oran, Constantine (Tlemcen). / The food, especially couscous and dates. **(3 × 1 pt)**
+- **B.** False (there are green mountains in the north). / True. **(2 × 1 pt)**
+- **C.** “Its” refers to **Algeria**. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **there is / there are**: In the south, … the Sahara. … many oases. **(1 pt)**
+- **B.** Put the verbs in the present simple: Tourists (visit) Algeria. My father (speak) three languages. **(1 pt)**
+- **C.** Write sentences with can (✔) / can't (✘): I / swim (✔) ; my sister / drive (✘). **(2 pts)**
+- **D.** Write the plural: city – palm tree – person. **(1,5 pt)**
+- **E.** Ask the question for the underlined word: Its capital is **Algiers**. **(1,5 pt)**
+"""
+solution = """
+- **A.** **there is** the Sahara. **There are** many oases. **(2 × 0,5 pt)**
+- **B.** Tourists **visit** Algeria. My father **speaks** three languages. **(2 × 0,5 pt)**
+- **C.** I **can** swim. My sister **can't** drive. **(2 × 1 pt)**
+- **D.** cities – palm trees – people. **(3 × 0,5 pt)**
+- **E.** What is its capital? (What is the capital of Algeria?) **(1,5 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+For the end-of-year exhibition, write a short leaflet (6–8 lines) to present your town or your wilaya to tourists: where it is, what there is to see, what tourists can do and eat.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; there is / there are and can **(2 pts)** ; vocabulary **(1 pt)** ; layout and punctuation **(1 pt)**.
+
+**Example:** Welcome to Béjaïa! Béjaïa is a city in the north-east of Algeria, on the Mediterranean coast. There are beautiful beaches and green mountains. There is the famous Yemma Gouraya mountain and its national park. You can swim, walk in the forest and visit the old city. You can eat fresh fish and delicious figs. Béjaïa people are friendly. Come and enjoy your holidays!
+"""

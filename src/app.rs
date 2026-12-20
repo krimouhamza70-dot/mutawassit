@@ -25,6 +25,15 @@ enum Route {
 }
 
 impl Route {
+    /// المادة التي تخصّها الصفحة (لتحديد اتجاه الكتابة)
+    fn subject(&self) -> Option<Subject> {
+        match self {
+            Route::Course(_, s) | Route::Unit(_, s, _) | Route::Lesson(_, s, _) | Route::Quiz(_, s, _)
+            | Route::Tests(_, s) | Route::Test(_, s, _) | Route::Games(_, s) | Route::Game(_, s, _) => Some(*s),
+            _ => None,
+        }
+    }
+
     fn parse(hash: &str) -> Route {
         let p: Vec<&str> = hash.trim_start_matches('#').split('/').filter(|s| !s.is_empty()).collect();
         let year = |s: &str| s.parse::<u8>().ok().filter(|y| (1..=4).contains(y));
@@ -106,7 +115,7 @@ pub fn App() -> impl IntoView {
             <a class="brand" href="#/">"متوسطي"</a>
             <span class="points" title="نقاطك">"⭐ " {points}</span>
         </header>
-        <main>
+        <main class:ltr=move || route.with(|r| r.subject().is_some_and(|s| s.is_ltr()))>
             {move || match route.get() {
                 Route::Home => view! { <Home/> }.into_any(),
                 Route::Year(y) => view! { <YearPage year=y/> }.into_any(),
@@ -215,7 +224,7 @@ fn unit_card(year: u8, subject: Subject, u: &'static Unit) -> impl IntoView {
     view! {
         <a class="item" class:soon=!u.ready href=href(year, subject, &format!("u/{}", u.id))>
             <div>
-                <b>{u.title.clone()}</b>
+                <b class="ct">{u.title.clone()}</b>
                 <small>{u.domain.clone()} " • " {total} " دروس"</small>
             </div>
             {if u.ready {
@@ -232,7 +241,7 @@ fn UnitPage(year: u8, subject: Subject, id: String) -> impl IntoView {
     let Some(u) = content::find_unit(year, subject, &id) else { return soon() };
     let best = move || store().0.with(|p| p.best.get(&format!("quiz:{}", u.id)).copied());
     view! {
-        <h2>{u.title.clone()}</h2>
+        <h2 class="ct">{u.title.clone()}</h2>
         <p class="muted">{u.domain.clone()} " • " {term_name(u.term)}</p>
         {(!u.ready).then(|| view! {
             <div class="panel note">"هذا المقطع قيد الإعداد: العناوين جاهزة والمحتوى سيُضاف قريبًا."</div>
@@ -243,7 +252,7 @@ fn UnitPage(year: u8, subject: Subject, id: String) -> impl IntoView {
                 let done = move || store().0.with(|p| p.done.contains(&lid));
                 view! {
                     <a class="item" class:soon=!u.ready href=href(year, subject, &format!("l/{}", l.id))>
-                        <div><small>"الدرس " {i + 1}</small><b>{l.title.clone()}</b></div>
+                        <div><small>"الدرس " {i + 1}</small><b class="ct">{l.title.clone()}</b></div>
                         <span class="check">{move || if done() { "✅" } else { "" }}</span>
                     </a>
                 }
@@ -291,7 +300,7 @@ fn LessonPage(year: u8, subject: Subject, id: String) -> impl IntoView {
     let next = u.lessons.get(i + 1).map(|n| (n.id.clone(), n.title.clone()));
     view! {
         <p class="muted">{u.title.clone()} " • الدرس " {i + 1}</p>
-        <h2>{l.title.clone()}</h2>
+        <h2 class="ct">{l.title.clone()}</h2>
         <article class="panel lesson" inner_html=render(&l.body)></article>
         {(!l.exercises.is_empty()).then(|| view! {
             <h3>"✏️ تمارين مقترحة"</h3>
@@ -337,7 +346,7 @@ fn TestsPage(year: u8, subject: Subject) -> impl IntoView {
         <div class="list">
             {c.tests.iter().map(|t| view! {
                 <a class="item" href=href(year, subject, &format!("t/{}", t.id))>
-                    <div><b>{t.title.clone()}</b><small>{t.kind.clone()} " • " {term_name(t.term)} " • المدة: " {t.duration.clone()}</small></div>
+                    <div><b class="ct">{t.title.clone()}</b><small>{t.kind.clone()} " • " {term_name(t.term)} " • المدة: " {t.duration.clone()}</small></div>
                     <span class="badge">"20 ن"</span>
                 </a>
             }).collect_view()}
@@ -354,7 +363,7 @@ fn TestPage(year: u8, subject: Subject, id: String) -> impl IntoView {
     };
     let show = RwSignal::new(false);
     view! {
-        <h2>{t.title.clone()}</h2>
+        <h2 class="ct">{t.title.clone()}</h2>
         <p class="muted">{t.kind.clone()} " • " {term_name(t.term)} " • المدة: " {t.duration.clone()}</p>
         {t.parts.iter().enumerate().map(|(i, p)| {
             let sol = render(&p.solution);

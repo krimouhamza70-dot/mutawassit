@@ -1,0 +1,2067 @@
+# Français — 1re année moyenne (1AM)
+# Contenu original (textes et exercices écrits pour l'application), organisé selon les projets
+# du programme de 2e génération : le conte, la fable, la légende. Les textes ne sont pas tirés du manuel.
+
+# =====================================================================
+[[units]]
+id = "f1-u1"
+title = "Le conte : la situation initiale"
+domain = "Projet 1 — Séquence 1"
+term = 1
+ready = true
+
+[[units.lessons]]
+id = "f1-u1-l1"
+title = "Lecture : Le jardinier et l'oiseau bleu"
+body = """
+## Texte
+Il était une fois, dans un petit village au pied de la montagne, un vieux jardinier qui s'appelait Saïd. Il vivait seul dans une maison blanche entourée d'un grand jardin. Chaque matin, il arrosait ses roses, ses citronniers et ses figuiers. Le jardinier était pauvre, mais il était heureux, car son jardin était le plus beau du village.
+
+Un oiseau bleu venait tous les jours chanter sur le grand figuier. Saïd lui donnait des miettes de pain et lui parlait comme à un ami.
+
+## Vocabulaire
+- **un jardinier** (بستاني) : personne qui cultive un jardin.
+- **arroser** (يسقي) : donner de l'eau aux plantes.
+- **des miettes** (فتات) : petits morceaux de pain.
+
+## Retenons
+> Le conte commence par une **situation initiale** : elle présente le **personnage principal** (qui ?), le **lieu** (où ?) et le **temps** (quand ?).
+> Elle commence souvent par une **formule d'ouverture** : « Il était une fois », « Autrefois », « Il y a très longtemps ».
+> Les verbes de la situation initiale sont à l'**imparfait** : il vivait, il arrosait, il était.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Réponds aux questions :
+- Qui est le personnage principal du conte ?
+- Où vit-il ?
+- Relève la formule d'ouverture.
+- Quel animal venait chaque jour dans le jardin ?
+"""
+solution = """
+- Le personnage principal est un vieux jardinier, Saïd.
+- Il vit dans une maison blanche, dans un petit village au pied de la montagne.
+- « Il était une fois ».
+- Un oiseau bleu.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Vrai ou faux ? Corrige si c'est faux : « Le jardinier était riche et malheureux. »
+- Relève trois verbes conjugués à l'imparfait.
+- Pourquoi Saïd est-il heureux ?
+"""
+solution = """
+- **Faux.** Le jardinier était **pauvre**, mais il était **heureux**.
+- vivait, arrosait, était (venait, donnait, parlait).
+- Parce que son jardin était le plus beau du village.
+"""
+
+[[units.lessons]]
+id = "f1-u1-l2"
+title = "Grammaire : la phrase et les types de phrases"
+body = """
+## Observons
+- Le jardinier arrose ses roses.
+- Où vit le jardinier ?
+- Quel beau jardin !
+- Arrose les fleurs.
+
+## Retenons
+> Une **phrase** est une suite de mots qui a un **sens**. Elle commence par une **majuscule** et se termine par un **point**.
+
+## Les quatre types de phrases
+- **Déclarative** : elle donne une information. Elle se termine par un point (.) → Le jardinier arrose ses roses.
+- **Interrogative** : elle pose une question. Elle se termine par un point d'interrogation (?) → Où vit le jardinier ?
+- **Exclamative** : elle exprime un sentiment (joie, surprise, colère). Elle se termine par un point d'exclamation (!) → Quel beau jardin !
+- **Impérative** : elle donne un ordre ou un conseil. Elle se termine par un point (.) ou (!) → Arrose les fleurs.
+
+> Pour poser une question, on peut utiliser : **Est-ce que**…, l'**inversion** du sujet (Vit-il seul ?) ou un mot interrogatif : **qui, où, quand, comment, pourquoi**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Indique le type de chaque phrase :
+- L'oiseau chante sur le figuier.
+- Comme ce jardin est beau !
+- Pourquoi l'oiseau vient-il chaque jour ?
+- Donne du pain à l'oiseau.
+"""
+solution = """
+- Déclarative.
+- Exclamative.
+- Interrogative.
+- Impérative.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Transforme les phrases déclaratives en phrases interrogatives avec « est-ce que » puis avec l'inversion :
+- Le jardinier vit seul.
+- Tu aimes les fleurs.
+"""
+solution = """
+- **Est-ce que** le jardinier vit seul ? / Le jardinier **vit-il** seul ?
+- **Est-ce que** tu aimes les fleurs ? / **Aimes-tu** les fleurs ?
+"""
+
+[[units.lessons]]
+id = "f1-u1-l3"
+title = "Conjugaison : l'imparfait de l'indicatif"
+body = """
+## Observons
+« Il **était** une fois un jardinier qui **vivait** seul. Chaque matin, il **arrosait** ses roses. »
+
+## Retenons
+> L'**imparfait** est un temps du passé. Dans le conte, il sert à **décrire** (les lieux, les personnages) et à raconter des **habitudes**.
+> Les terminaisons sont les mêmes pour tous les verbes : **-ais, -ais, -ait, -ions, -iez, -aient**.
+
+## Exemples
+- **chanter** : je chantais, tu chantais, il chantait, nous chantions, vous chantiez, ils chantaient.
+- **finir** : je finissais, tu finissais, il finissait, nous finissions, vous finissiez, ils finissaient.
+- **être** : j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.
+- **avoir** : j'avais, tu avais, il avait, nous avions, vous aviez, ils avaient.
+
+> Astuce : on part de « nous » au présent (nous **chant**ons, nous **finiss**ons) et on ajoute la terminaison. Seul « être » est irrégulier : j'**ét**ais.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Conjugue les verbes entre parenthèses à l'imparfait :
+- Autrefois, un roi (habiter) dans un grand palais.
+- Les enfants (jouer) dans la cour.
+- Nous (être) très contents.
+- Tu (avoir) un chat noir.
+"""
+solution = """
+- Autrefois, un roi **habitait** dans un grand palais.
+- Les enfants **jouaient** dans la cour.
+- Nous **étions** très contents.
+- Tu **avais** un chat noir.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Récris ce passage à l'imparfait :
+« La petite fille habite près de la forêt. Elle a une robe rouge. Chaque jour, elle rend visite à sa grand-mère. »
+"""
+solution = """
+« La petite fille **habitait** près de la forêt. Elle **avait** une robe rouge. Chaque jour, elle **rendait** visite à sa grand-mère. »
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Quelle formule commence souvent un conte ?"
+choices = ["Il était une fois", "Et ils vécurent heureux", "Soudain", "Enfin"]
+answer = 0
+explain = "« Il était une fois » est la formule d'ouverture la plus connue."
+
+[[units.questions]]
+kind = "mcq"
+q = "La situation initiale présente :"
+choices = ["le personnage, le lieu et le temps", "la fin de l'histoire", "la morale", "le problème du héros"]
+answer = 0
+explain = "Elle répond aux questions : qui ? où ? quand ?"
+
+[[units.questions]]
+kind = "mcq"
+q = "« Quel beau jardin ! » est une phrase :"
+choices = ["exclamative", "interrogative", "déclarative", "impérative"]
+answer = 0
+explain = "Elle exprime un sentiment et se termine par « ! »."
+
+[[units.questions]]
+kind = "mcq"
+q = "« Arrose les fleurs. » est une phrase :"
+choices = ["impérative", "déclarative", "interrogative", "exclamative"]
+answer = 0
+explain = "Elle donne un ordre."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète à l'imparfait : « Nous … dans un village. » (habiter)"
+choices = ["habitions", "habitons", "habitaient", "habitiez"]
+answer = 0
+explain = "Avec « nous », la terminaison de l'imparfait est -ions."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète à l'imparfait : « Ils … contents. » (être)"
+choices = ["étaient", "sont", "était", "seront"]
+answer = 0
+explain = "être à l'imparfait : ils étaient."
+
+[[units.questions]]
+kind = "tf"
+q = "Une phrase interrogative se termine par un point d'interrogation."
+answer = true
+explain = "Exemple : Où vit le jardinier ?"
+
+[[units.questions]]
+kind = "tf"
+q = "Dans la situation initiale, les verbes sont souvent au futur."
+answer = false
+explain = "Ils sont souvent à l'imparfait : il vivait, il était…"
+
+[[units.questions]]
+kind = "tf"
+q = "Les terminaisons de l'imparfait sont : -ais, -ais, -ait, -ions, -iez, -aient."
+answer = true
+explain = "Elles sont les mêmes pour tous les verbes."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « Le jardinier était pauvre », le verbe est :"
+choices = ["était", "jardinier", "pauvre", "le"]
+answer = 0
+explain = "« était » est le verbe être conjugué à l'imparfait."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Pour le recueil de contes de ta classe, écris la **situation initiale** d'un conte (5 à 6 lignes).
+- Commence par une formule d'ouverture.
+- Présente le personnage principal, le lieu et le temps.
+- Emploie l'imparfait.
+- Utilise au moins une phrase exclamative.
+"""
+solution = """
+**Exemple :**
+Autrefois, dans une oasis du grand Sud, vivait une petite fille qui s'appelait Nour. Elle habitait avec sa grand-mère dans une maison de terre, sous les palmiers. Nour était gentille et très curieuse. Chaque soir, elle regardait les étoiles et posait mille questions. Comme elle aimait le ciel du désert ! Sa grand-mère lui racontait alors de belles histoires.
+
+**Critères :** formule d'ouverture (Autrefois), personnage (Nour), lieu (une oasis), temps (autrefois), imparfait (vivait, habitait, était…), phrase exclamative.
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u2"
+title = "Le conte : les événements"
+domain = "Projet 1 — Séquence 2"
+term = 1
+ready = true
+
+[[units.lessons]]
+id = "f1-u2-l1"
+title = "Lecture : L'oiseau en danger"
+body = """
+## Texte
+Un jour d'hiver, un grand vent souffla sur le village. Soudain, une branche du figuier se cassa et tomba sur le nid de l'oiseau bleu. Le pauvre oiseau se blessa à l'aile et ne put plus voler.
+
+Saïd le trouva sous l'arbre. Il le prit doucement dans ses mains, le porta dans sa maison et soigna son aile avec du miel et un petit morceau de tissu. Pendant plusieurs jours, il lui donna à manger et à boire.
+
+Puis, un matin, l'oiseau bleu ouvrit ses ailes, fit trois tours au-dessus du jardin et s'envola vers la montagne. Saïd resta seul, un peu triste.
+
+## Vocabulaire
+- **souffler** (هبّ) : le vent souffle.
+- **soigner** (يعالج) : s'occuper d'un malade ou d'un blessé.
+- **s'envoler** (يطير) : partir en volant.
+
+## Retenons
+> Après la situation initiale vient l'**élément perturbateur** : un événement qui change la situation. Il est souvent introduit par **un jour**, **soudain**, **tout à coup**.
+> Ensuite, le conte raconte les **péripéties** (les actions du héros). Les verbes sont au **passé simple** : il souffla, il trouva, il prit.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Quel est l'élément perturbateur dans ce texte ?
+- Par quel mot est-il introduit ?
+- Comment Saïd soigne-t-il l'oiseau ?
+"""
+solution = """
+- Une branche se casse et tombe sur le nid ; l'oiseau se blesse à l'aile.
+- Par « Un jour » puis « Soudain ».
+- Il le porte dans sa maison et soigne son aile avec du miel et un morceau de tissu ; il lui donne à manger et à boire.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Remets les événements dans l'ordre du texte :
+- a) L'oiseau s'envole vers la montagne.
+- b) Une branche tombe sur le nid.
+- c) Saïd soigne l'oiseau.
+- d) Un grand vent souffle sur le village.
+- e) Saïd trouve l'oiseau sous l'arbre.
+"""
+solution = """
+d → b → e → c → a
+"""
+
+[[units.lessons]]
+id = "f1-u2-l2"
+title = "Conjugaison : le passé simple (3e personne)"
+body = """
+## Observons
+« Le vent **souffla**. Saïd **trouva** l'oiseau, le **prit** et le **soigna**. Les oiseaux **s'envolèrent**. »
+
+## Retenons
+> Le **passé simple** est un temps du passé. Dans le conte, il sert à raconter les **actions principales** (les événements), alors que l'imparfait sert à décrire.
+
+## Terminaisons à la 3e personne
+- Verbes en **-er** (1er groupe) : **-a** (sing.) / **-èrent** (plur.) → il chanta, ils chantèrent.
+- Verbes en **-ir** (2e groupe) : **-it** / **-irent** → il finit, ils finirent.
+- **être** : il **fut**, ils **furent**.
+- **avoir** : il **eut**, ils **eurent**.
+- Quelques verbes fréquents : prendre → il **prit** ; faire → il **fit** ; voir → il **vit** ; pouvoir → il **put** ; venir → il **vint**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Conjugue au passé simple (3e personne) :
+- Le prince (marcher) longtemps.
+- Les enfants (crier) de joie.
+- Le loup (avoir) peur.
+- La fée (finir) son travail.
+"""
+solution = """
+- Le prince **marcha** longtemps.
+- Les enfants **crièrent** de joie.
+- Le loup **eut** peur.
+- La fée **finit** son travail.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Souligne les verbes et dis s'ils sont à l'imparfait (I) ou au passé simple (PS) :
+« Le soir tombait. Le berger rentrait ses moutons. Soudain, il entendit un cri. Il courut vers la forêt. »
+"""
+solution = """
+- tombait (I) ; rentrait (I) ; entendit (PS) ; courut (PS).
+- L'imparfait décrit le décor ; le passé simple raconte les actions soudaines.
+"""
+
+[[units.lessons]]
+id = "f1-u2-l3"
+title = "Vocabulaire : les indicateurs de temps"
+body = """
+## Retenons
+> Les **indicateurs de temps** (ou connecteurs) organisent le récit et montrent l'**ordre** des événements.
+
+## Les principaux indicateurs
+- Pour commencer : **il était une fois, autrefois, il y a longtemps**.
+- Pour introduire l'élément perturbateur : **un jour, soudain, tout à coup, brusquement**.
+- Pour enchaîner les actions : **d'abord, puis, ensuite, alors, après, le lendemain**.
+- Pour terminer : **enfin, finalement, depuis ce jour**.
+
+## Exemple
+**D'abord**, le héros quitta son village. **Ensuite**, il traversa la forêt. **Soudain**, un géant apparut. **Enfin**, le héros revint chez lui.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complète avec : **enfin – soudain – il était une fois – ensuite**.
+… un petit chat qui vivait dans une ferme. Un matin, il sortit dans la cour. … , un gros chien aboya. Le chat grimpa sur le mur, … il sauta sur le toit. … , il fut en sécurité.
+"""
+solution = """
+**Il était une fois** un petit chat qui vivait dans une ferme. Un matin, il sortit dans la cour. **Soudain**, un gros chien aboya. Le chat grimpa sur le mur, **ensuite** il sauta sur le toit. **Enfin**, il fut en sécurité.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Écris trois phrases qui racontent ta journée d'hier en utilisant : **d'abord, puis, enfin**.
+"""
+solution = """
+**Exemple :** D'abord, je me suis levé tôt et j'ai pris mon petit-déjeuner. Puis, je suis allé au collège avec mon ami. Enfin, le soir, j'ai fait mes devoirs avant de dormir.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "L'élément perturbateur est souvent introduit par :"
+choices = ["soudain", "enfin", "il était une fois", "depuis ce jour"]
+answer = 0
+explain = "« Soudain », « un jour », « tout à coup » annoncent un changement."
+
+[[units.questions]]
+kind = "mcq"
+q = "Passé simple de « marcher » (il) :"
+choices = ["il marcha", "il marchait", "il marchera", "il marche"]
+answer = 0
+explain = "1er groupe : terminaison -a à la 3e personne du singulier."
+
+[[units.questions]]
+kind = "mcq"
+q = "Passé simple de « être » (ils) :"
+choices = ["ils furent", "ils étaient", "ils seront", "ils eurent"]
+answer = 0
+explain = "être : il fut, ils furent."
+
+[[units.questions]]
+kind = "mcq"
+q = "Passé simple de « avoir » (il) :"
+choices = ["il eut", "il fut", "il avait", "il a"]
+answer = 0
+explain = "avoir : il eut, ils eurent."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel indicateur sert à terminer un récit ?"
+choices = ["enfin", "d'abord", "soudain", "un jour"]
+answer = 0
+explain = "« Enfin » annonce la dernière action."
+
+[[units.questions]]
+kind = "mcq"
+q = "Passé simple de « crier » (ils) :"
+choices = ["ils crièrent", "ils criaient", "ils crient", "ils crièrons"]
+answer = 0
+explain = "1er groupe au pluriel : -èrent."
+
+[[units.questions]]
+kind = "tf"
+q = "Dans un conte, le passé simple raconte les actions principales."
+answer = true
+explain = "L'imparfait, lui, sert à décrire."
+
+[[units.questions]]
+kind = "tf"
+q = "« il finit » peut être un passé simple."
+answer = true
+explain = "2e groupe : il finit (passé simple), ils finirent."
+
+[[units.questions]]
+kind = "tf"
+q = "« Il était une fois » introduit l'élément perturbateur."
+answer = false
+explain = "C'est une formule d'ouverture de la situation initiale."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « Le soir tombait. Soudain, il entendit un cri. », le verbe au passé simple est :"
+choices = ["entendit", "tombait", "soir", "cri"]
+answer = 0
+explain = "« entendit » raconte une action soudaine."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Continue le conte de Nour (situation initiale de la séquence 1). Écris l'**élément perturbateur** et **deux péripéties** (6 à 8 lignes).
+- Introduis l'élément perturbateur par « un jour » ou « soudain ».
+- Emploie le passé simple pour les actions.
+- Utilise au moins trois indicateurs de temps.
+"""
+solution = """
+**Exemple :**
+Un jour, une terrible tempête de sable souffla sur l'oasis. Le lendemain, la grand-mère de Nour tomba malade. Alors, Nour décida d'aller chercher une plante magique qui poussait près de la grande dune. D'abord, elle marcha toute la journée sous le soleil. Ensuite, elle rencontra une gazelle blessée ; elle la soigna avec un peu d'eau. Soudain, la gazelle se mit à parler : « Je connais le chemin, suis-moi ! »
+
+**Critères :** élément perturbateur (la tempête, la maladie), péripéties, passé simple (souffla, tomba, décida, marcha…), indicateurs (un jour, le lendemain, alors, d'abord, ensuite, soudain).
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u3"
+title = "Le conte : la situation finale et les personnages"
+domain = "Projet 1 — Séquence 3"
+term = 1
+ready = true
+
+[[units.lessons]]
+id = "f1-u3-l1"
+title = "Lecture : Le cadeau de l'oiseau"
+body = """
+## Texte
+Le printemps revint. Un matin, Saïd entendit un chant qu'il connaissait bien : l'oiseau bleu était de retour ! Il tenait dans son bec une petite graine dorée. Il la déposa dans la main du vieux jardinier et chanta joyeusement.
+
+Saïd planta la graine au milieu du jardin. Quelques semaines plus tard, un arbre extraordinaire poussa : ses feuilles étaient argentées et ses fruits brillaient comme de l'or. Les habitants du village vinrent de partout pour l'admirer. Saïd partagea ses fruits avec tous, surtout avec les familles pauvres.
+
+Depuis ce jour, le vieux jardinier ne fut plus jamais seul : l'oiseau bleu chantait chaque matin sur l'arbre d'or, et les enfants du village venaient l'écouter.
+
+## Vocabulaire
+- **une graine** (بذرة) : petite partie d'une plante qu'on sème.
+- **extraordinaire** (عجيب) : qui sort de l'ordinaire.
+- **partager** (يتقاسم) : donner une partie à d'autres.
+
+## Retenons
+> La **situation finale** termine le conte : le problème est **résolu** et le héros retrouve le calme, souvent avec une **récompense**. Elle commence par : **enfin, depuis ce jour, et ils vécurent heureux…**
+> Les **personnages** du conte : le **héros** (Saïd), l'**adjuvant** qui l'aide (l'oiseau bleu), et parfois l'**opposant** qui veut lui faire du mal.
+> Le conte contient souvent du **merveilleux** : des objets, des animaux ou des événements magiques (l'arbre d'or).
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Que rapporte l'oiseau bleu ?
+- Qu'est-ce qui pousse dans le jardin ?
+- Que fait Saïd des fruits ?
+- Relève la phrase qui commence la situation finale.
+"""
+solution = """
+- Une petite graine dorée.
+- Un arbre extraordinaire aux feuilles argentées et aux fruits d'or.
+- Il les partage avec tous, surtout avec les familles pauvres.
+- « Depuis ce jour, le vieux jardinier ne fut plus jamais seul… »
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Pourquoi l'oiseau fait-il un cadeau à Saïd ?
+- Relève un élément merveilleux.
+- Quelle est la qualité de Saïd ? Justifie.
+"""
+solution = """
+- Pour le remercier de l'avoir soigné quand il était blessé.
+- L'arbre aux fruits d'or (ou la graine dorée).
+- Il est **généreux** (bon) : il a soigné l'oiseau et il partage ses fruits avec les pauvres.
+"""
+
+[[units.lessons]]
+id = "f1-u3-l2"
+title = "Grammaire : l'adjectif qualificatif"
+body = """
+## Observons
+- un **vieux** jardinier – une maison **blanche** – des fruits **dorés** – un arbre **extraordinaire**.
+
+## Retenons
+> L'**adjectif qualificatif** donne une précision sur le **nom** : il dit comment est la personne, l'animal ou la chose. Il sert à faire un **portrait**.
+> L'adjectif s'**accorde** en **genre** (masculin / féminin) et en **nombre** (singulier / pluriel) avec le nom qu'il qualifie.
+
+## Le féminin
+- En général, on ajoute **-e** : petit → petit**e**.
+- -eux → **-euse** : heureux → heureuse.
+- -if → **-ive** : vif → vive.
+- -en → **-enne** : ancien → ancienne.
+- Cas particuliers : blanc → blanche ; vieux → vieille ; beau → belle.
+
+## Le pluriel
+- En général, on ajoute **-s** : petit → petit**s**.
+- -eau → **-eaux** : beau → beaux.
+- -al → **-aux** : royal → royaux.
+- Les adjectifs en -s ou -x ne changent pas : gris, heureux.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Relève les adjectifs qualificatifs et indique le nom qu'ils qualifient :
+« La gentille fée portait une longue robe bleue. Elle habitait un petit château blanc. »
+"""
+solution = """
+- gentille → fée ; longue → robe ; bleue → robe ; petit → château ; blanc → château.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Accorde les adjectifs entre parenthèses :
+- une princesse (courageux)
+- des chevaux (blanc)
+- une (vieux) femme
+- des jardins (fleuri)
+"""
+solution = """
+- une princesse **courageuse**
+- des chevaux **blancs**
+- une **vieille** femme
+- des jardins **fleuris**
+"""
+
+[[units.lessons]]
+id = "f1-u3-l3"
+title = "Orthographe : le féminin et le pluriel des noms"
+body = """
+## Le féminin des noms
+- On ajoute **-e** : un ami → une ami**e** ; un voisin → une voisin**e**.
+- -er → **-ère** : un boulanger → une boulangère.
+- -eur → **-euse** : un danseur → une danseuse.
+- -teur → **-trice** : un acteur → une actrice.
+- -ien → **-ienne** : un musicien → une musicienne.
+- Mots différents : un roi → une reine ; un garçon → une fille ; un oncle → une tante.
+
+## Le pluriel des noms
+> En général, on ajoute **-s** : un arbre → des arbres.
+- -eau, -au, -eu → **-x** : un oiseau → des oiseaux ; un jeu → des jeux.
+- -al → **-aux** : un cheval → des chevaux ; un journal → des journaux.
+- Les noms en -s, -x, -z ne changent pas : un pays → des pays ; une voix → des voix.
+- Sept noms en -ou prennent -x : bijou, caillou, chou, genou, hibou, joujou, pou.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Mets au pluriel : **un oiseau – un cheval – un fruit – un genou – une souris – un château**.
+"""
+solution = """
+des oiseaux – des chevaux – des fruits – des genoux – des souris – des châteaux.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Mets au féminin : **un roi – un chanteur – un fermier – un lion – un instituteur – un cousin**.
+"""
+solution = """
+une reine – une chanteuse – une fermière – une lionne – une institutrice – une cousine.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "La situation finale d'un conte :"
+choices = ["termine l'histoire et résout le problème", "présente le héros", "annonce le problème", "décrit le lieu au début"]
+answer = 0
+explain = "Le problème est résolu et le héros retrouve le calme."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans le conte, l'oiseau qui aide Saïd est :"
+choices = ["un adjuvant", "un opposant", "le héros", "le narrateur"]
+answer = 0
+explain = "L'adjuvant aide le héros."
+
+[[units.questions]]
+kind = "mcq"
+q = "Le féminin de « heureux » est :"
+choices = ["heureuse", "heureuxe", "heureuze", "heureusse"]
+answer = 0
+explain = "-eux → -euse."
+
+[[units.questions]]
+kind = "mcq"
+q = "Le pluriel de « cheval » est :"
+choices = ["chevaux", "chevals", "chevauxs", "chevaus"]
+answer = 0
+explain = "-al → -aux."
+
+[[units.questions]]
+kind = "mcq"
+q = "Le pluriel de « bijou » est :"
+choices = ["bijoux", "bijous", "bijoues", "bijouxs"]
+answer = 0
+explain = "bijou fait partie des sept noms en -ou qui prennent -x."
+
+[[units.questions]]
+kind = "mcq"
+q = "Le féminin de « acteur » est :"
+choices = ["actrice", "acteuse", "acteure", "actrisse"]
+answer = 0
+explain = "-teur → -trice."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choisis l'accord correct :"
+choices = ["une robe blanche", "une robe blanc", "une robe blanches", "une robe blance"]
+answer = 0
+explain = "blanc → blanche au féminin."
+
+[[units.questions]]
+kind = "tf"
+q = "L'adjectif qualificatif s'accorde en genre et en nombre avec le nom."
+answer = true
+explain = "Exemple : des fleurs blanches."
+
+[[units.questions]]
+kind = "tf"
+q = "Le pluriel de « pays » est « payss »."
+answer = false
+explain = "Les noms en -s ne changent pas : des pays."
+
+[[units.questions]]
+kind = "tf"
+q = "L'arbre aux fruits d'or est un élément merveilleux."
+answer = true
+explain = "Il n'existe pas dans la réalité : c'est de la magie."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Termine le conte de Nour : écris la **situation finale** (5 à 6 lignes), puis fais le **portrait** de la gazelle magique en deux phrases.
+- Commence par « Enfin » ou « Depuis ce jour ».
+- Utilise au moins quatre adjectifs qualificatifs bien accordés.
+"""
+solution = """
+**Exemple :**
+Enfin, Nour trouva la plante magique près de la grande dune. Elle rentra vite à l'oasis et prépara une tisane pour sa grand-mère, qui guérit aussitôt. Depuis ce jour, la petite fille et sa grand-mère vécurent heureuses, et Nour raconta son aventure à tous les enfants de l'oasis.
+
+**Portrait :** La gazelle était **petite** et **élégante**. Elle avait de **grands** yeux **noirs** et une voix **douce** comme le vent du soir.
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u4"
+title = "La fable : un récit et une morale"
+domain = "Projet 2 — Séquence 1"
+term = 2
+ready = true
+
+[[units.lessons]]
+id = "f1-u4-l1"
+title = "Lecture : Le Paon et l'Hirondelle"
+body = """
+## Texte
+Un Paon se promenait dans la cour d'une ferme. Il ouvrait sa belle queue en éventail et se moquait des autres oiseaux.
+« Regardez mes plumes ! disait-il. Elles brillent comme des pierres précieuses. Vous, vous êtes gris et laids ! »
+Une petite Hirondelle, posée sur le toit, lui répondit calmement :
+« Tes plumes sont belles, c'est vrai. Mais moi, je traverse la mer chaque année et je vois le monde entier. Toi, tu ne peux même pas voler jusqu'au mur ! »
+Le Paon baissa la tête et replia sa queue.
+
+**Morale :** La beauté ne sert à rien sans les qualités ; il ne faut pas mépriser les autres.
+
+## Vocabulaire
+- **un paon** (طاووس) ; **une hirondelle** (سنونو).
+- **en éventail** : ouverte comme un éventail (مروحة).
+- **mépriser** (يحتقر) : regarder les autres de haut.
+
+## Retenons
+> La **fable** est un **récit court**, souvent en vers ou en prose, dont les personnages sont des **animaux** qui parlent et agissent comme des hommes.
+> Elle contient une **morale** : une **leçon** de vie. La morale est placée au **début** ou à la **fin** de la fable.
+> Les personnages représentent des **défauts** ou des **qualités** : le paon = l'orgueil ; l'hirondelle = la sagesse.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Quels sont les personnages de la fable ?
+- Que fait le Paon au début ?
+- Que répond l'Hirondelle ?
+- Où est placée la morale ?
+"""
+solution = """
+- Le Paon et l'Hirondelle.
+- Il se promène, ouvre sa queue et se moque des autres oiseaux.
+- Que ses plumes sont belles, mais qu'elle, elle traverse la mer et voit le monde, alors que lui ne peut pas voler.
+- À la fin de la fable.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Quel défaut représente le Paon ? Quelle qualité représente l'Hirondelle ?
+- Pourquoi le Paon « baissa la tête » à la fin ?
+- Explique la morale avec tes propres mots.
+"""
+solution = """
+- Le Paon représente l'**orgueil** (la vanité) ; l'Hirondelle représente la **sagesse** (la modestie).
+- Parce qu'il a honte : il a compris que l'Hirondelle avait raison.
+- Il ne faut pas se croire meilleur que les autres à cause de son apparence ; chacun a ses qualités.
+"""
+
+[[units.lessons]]
+id = "f1-u4-l2"
+title = "Conjugaison : le présent de l'indicatif"
+body = """
+## Observons
+« Je **traverse** la mer. Tu ne **peux** pas voler. Vous **êtes** gris. »
+
+## Retenons
+> Le **présent** exprime une action qui se passe **maintenant**, une **habitude** ou une **vérité générale** (comme une morale).
+
+## Les terminaisons
+- **1er groupe** (-er) : -e, -es, -e, -ons, -ez, -ent → je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent.
+- **2e groupe** (-ir, nous -issons) : -is, -is, -it, -issons, -issez, -issent → je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent.
+
+## Verbes irréguliers fréquents
+- **être** : je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+- **avoir** : j'ai, tu as, il a, nous avons, vous avez, ils ont.
+- **aller** : je vais, tu vas, il va, nous allons, vous allez, ils vont.
+- **faire** : je fais, tu fais, il fait, nous faisons, vous faites, ils font.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Conjugue au présent :
+- Le renard (regarder) le corbeau.
+- Nous (finir) la fable.
+- Les oiseaux (être) gris.
+- Tu (avoir) raison.
+"""
+solution = """
+- Le renard **regarde** le corbeau.
+- Nous **finissons** la fable.
+- Les oiseaux **sont** gris.
+- Tu **as** raison.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Conjugue « **aller** » et « **faire** » au présent avec : je – nous – ils.
+"""
+solution = """
+- aller : je **vais**, nous **allons**, ils **vont**.
+- faire : je **fais**, nous **faisons**, ils **font**.
+"""
+
+[[units.lessons]]
+id = "f1-u4-l3"
+title = "Grammaire : la ponctuation du dialogue"
+body = """
+## Observons
+L'Hirondelle lui répondit **:**
+**«** Tes plumes sont belles. **»**
+**—** Vraiment **?** demanda le Paon.
+
+## Retenons
+> Dans un **dialogue**, des personnages se parlent. On utilise :
+> - les **deux points (:)** pour annoncer les paroles ;
+> - les **guillemets (« »)** pour ouvrir et fermer le dialogue ;
+> - le **tiret (—)** pour montrer qu'un autre personnage prend la parole ;
+> - le **point d'interrogation (?)** et le **point d'exclamation (!)** pour les questions et les sentiments.
+
+## Exemple
+Le Renard dit au Corbeau :
+« Bonjour, Monsieur ! Que vous êtes beau !
+— Merci, répondit le Corbeau.
+— Chantez-vous aussi bien ? »
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Ajoute la ponctuation du dialogue : **: « — ? ! »**
+Le Lion dit à la Souris … Que fais-tu ici …
+… Je cherche ma maison … répondit la Souris … Laisse-moi partir …
+"""
+solution = """
+Le Lion dit à la Souris **: «** Que fais-tu ici **?**
+**—** Je cherche ma maison**,** répondit la Souris**.** Laisse-moi partir **! »**
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Écris un petit dialogue (3 répliques) entre un chat et un chien qui veulent la même balle. Utilise les signes du dialogue.
+"""
+solution = """
+**Exemple :**
+Le Chien dit au Chat : « Cette balle est à moi !
+— Non, c'est moi qui l'ai trouvée, répondit le Chat.
+— Alors, jouons ensemble ! » proposa le Chien.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Les personnages d'une fable sont souvent :"
+choices = ["des animaux qui parlent", "des rois et des reines", "des fées", "des savants"]
+answer = 0
+explain = "Les animaux de la fable agissent et parlent comme des hommes."
+
+[[units.questions]]
+kind = "mcq"
+q = "La morale d'une fable est :"
+choices = ["une leçon de vie", "le titre", "le premier personnage", "le lieu de l'histoire"]
+answer = 0
+explain = "Elle donne une leçon au lecteur."
+
+[[units.questions]]
+kind = "mcq"
+q = "Présent de « finir » avec « nous » :"
+choices = ["nous finissons", "nous finons", "nous finirons", "nous finissions"]
+answer = 0
+explain = "2e groupe : nous finissons."
+
+[[units.questions]]
+kind = "mcq"
+q = "Présent de « aller » avec « ils » :"
+choices = ["ils vont", "ils allent", "ils vaient", "ils alont"]
+answer = 0
+explain = "aller est irrégulier : ils vont."
+
+[[units.questions]]
+kind = "mcq"
+q = "Présent de « faire » avec « vous » :"
+choices = ["vous faites", "vous faisez", "vous faitez", "vous ferez"]
+answer = 0
+explain = "faire : vous faites."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel signe montre qu'un autre personnage prend la parole ?"
+choices = ["le tiret —", "la virgule", "le point", "les parenthèses"]
+answer = 0
+explain = "Le tiret indique un changement d'interlocuteur."
+
+[[units.questions]]
+kind = "tf"
+q = "La morale d'une fable peut être au début ou à la fin."
+answer = true
+explain = "Elle est souvent à la fin, mais parfois au début."
+
+[[units.questions]]
+kind = "tf"
+q = "« Vous êtes » est le présent du verbe avoir."
+answer = false
+explain = "C'est le verbe être : vous êtes. Avoir : vous avez."
+
+[[units.questions]]
+kind = "tf"
+q = "Dans la fable, le Paon représente l'orgueil."
+answer = true
+explain = "Il se moque des autres à cause de sa beauté."
+
+[[units.questions]]
+kind = "mcq"
+q = "Présent de « chanter » avec « tu » :"
+choices = ["tu chantes", "tu chante", "tu chantez", "tu chantent"]
+answer = 0
+explain = "1er groupe : tu chantes."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Pour le recueil de fables de ta classe, écris une **courte fable** (6 à 8 lignes) avec deux animaux.
+- Un animal a un défaut, l'autre une qualité.
+- Insère un petit dialogue bien ponctué.
+- Emploie le présent pour la morale.
+- Termine par la morale.
+"""
+solution = """
+**Exemple :**
+Un Lièvre se moquait d'un Escargot qui avançait lentement sur le chemin.
+« Tu es si lent ! Tu n'arriveras jamais à la fontaine !
+— Peut-être, répondit l'Escargot, mais moi, je ne m'arrête jamais. »
+Le Lièvre partit en courant, puis il s'endormit sous un arbre. Quand il se réveilla, l'Escargot buvait déjà à la fontaine.
+
+**Morale :** La patience et l'effort **valent** plus que la vitesse.
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u5"
+title = "La fable : le dialogue"
+domain = "Projet 2 — Séquence 2"
+term = 2
+ready = true
+
+[[units.lessons]]
+id = "f1-u5-l1"
+title = "Lecture : La Fourmi et le Moineau"
+body = """
+## Texte
+C'était l'été. Une Fourmi travaillait sans repos : elle transportait des grains de blé vers sa maison. Un Moineau, perché sur une branche, la regardait en riant.
+« Pourquoi te fatigues-tu ainsi ? lui demanda-t-il. Viens chanter avec moi au soleil !
+— Je prépare mes provisions pour l'hiver, répondit la Fourmi. Fais comme moi, l'hiver sera long.
+— L'hiver ? s'écria le Moineau. Il est encore loin ! »
+L'hiver arriva. La neige couvrit les champs. Le Moineau, affamé, frappa à la porte de la Fourmi. Elle partagea avec lui quelques grains et lui dit doucement :
+« Cette fois, je t'aide. Mais rappelle-toi : il faut penser à demain. »
+
+**Morale :** Celui qui prépare l'avenir ne craint pas les jours difficiles.
+
+## Vocabulaire
+- **des provisions** (مؤونة) : nourriture mise de côté.
+- **affamé** (جائع) : qui a très faim.
+- **s'écrier** : dire en criant.
+
+## Retenons
+> Les paroles des personnages sont introduites par des **verbes introducteurs** : dire, demander, répondre, s'écrier, crier, répliquer, proposer…
+> Le verbe introducteur peut être **avant** les paroles (Il dit : « … ») ou **dans** les paroles, avec le sujet **inversé** (… , répondit la Fourmi).
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Que fait la Fourmi pendant l'été ?
+- Que fait le Moineau ?
+- Que se passe-t-il quand l'hiver arrive ?
+"""
+solution = """
+- Elle transporte des grains de blé : elle prépare ses provisions.
+- Il chante au soleil et se moque de la Fourmi.
+- La neige couvre les champs ; le Moineau a faim et frappe à la porte de la Fourmi, qui partage avec lui quelques grains.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Relève trois verbes introducteurs.
+- La Fourmi est-elle méchante ? Justifie.
+- Compare la morale de cette fable avec ce que tu fais pour préparer tes examens.
+"""
+solution = """
+- demanda, répondit, s'écria (dit).
+- Non, elle est **généreuse** : elle partage ses grains, tout en donnant un conseil.
+- (Réponse personnelle) Par exemple : je révise régulièrement mes leçons et je ne laisse pas tout pour la veille de l'examen.
+"""
+
+[[units.lessons]]
+id = "f1-u5-l2"
+title = "Grammaire : les verbes introducteurs et l'inversion du sujet"
+body = """
+## Observons
+- La Fourmi **répondit** : « Je prépare mes provisions. »
+- « Je prépare mes provisions », **répondit la Fourmi**.
+
+## Retenons
+> Le **verbe introducteur** annonce qui parle et comment il parle.
+> - S'il est placé **avant** les paroles, il est suivi des **deux points** : Le Moineau **demanda** : « Pourquoi ? »
+> - S'il est placé **après** ou **au milieu** des paroles, le sujet est **inversé** (placé après le verbe) : « Pourquoi ? » **demanda le Moineau**.
+> - Avec un pronom, on met un trait d'union : « Pourquoi ? » **demanda-t-il**.
+
+## Choisir le bon verbe
+- pour une question : **demander, interroger** ;
+- pour une réponse : **répondre, répliquer** ;
+- pour un cri ou une surprise : **s'écrier, crier, s'exclamer** ;
+- pour une idée : **proposer, conseiller**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complète par un verbe introducteur qui convient :
+- « Où vas-tu ? » … le Loup.
+- « Au marché », … l'Agneau.
+- « Attention, un chasseur ! » … le Corbeau.
+"""
+solution = """
+- « Où vas-tu ? » **demanda** le Loup.
+- « Au marché », **répondit** l'Agneau.
+- « Attention, un chasseur ! » **s'écria** le Corbeau.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Récris en plaçant le verbe introducteur après les paroles (inversion du sujet) :
+- Le Renard dit : « Je suis ton ami. »
+- Elle demanda : « Tu viens ? »
+"""
+solution = """
+- « Je suis ton ami », **dit le Renard**.
+- « Tu viens ? » **demanda-t-elle**.
+"""
+
+[[units.lessons]]
+id = "f1-u5-l3"
+title = "Conjugaison : l'impératif présent"
+body = """
+## Observons
+« **Viens** chanter avec moi ! » – « **Fais** comme moi. » – « **Rappelle-toi**. »
+
+## Retenons
+> L'**impératif** sert à donner un **ordre**, un **conseil** ou une **interdiction**. Il se conjugue **sans sujet**, à **trois personnes** seulement : 2e personne du singulier, 1re et 2e personnes du pluriel.
+
+## Formation
+- **1er groupe** : chante, chantons, chantez. (pas de **-s** à « tu » : chante !)
+- **2e groupe** : finis, finissons, finissez.
+- **être** : sois, soyons, soyez.
+- **avoir** : aie, ayons, ayez.
+- **aller** : va, allons, allez.
+- **faire** : fais, faisons, faites.
+
+## Forme négative
+**Ne** mange **pas** trop de sucre ! – **Ne** soyez **pas** en retard.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Conjugue à l'impératif, à la personne demandée :
+- (travailler – tu) avec courage.
+- (finir – nous) nos devoirs.
+- (être – vous) patients.
+- (aller – tu) chez ton grand-père.
+"""
+solution = """
+- **Travaille** avec courage.
+- **Finissons** nos devoirs.
+- **Soyez** patients.
+- **Va** chez ton grand-père.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Donne trois conseils à un ami qui ne prépare pas ses examens. Utilise l'impératif (une phrase à la forme négative).
+"""
+solution = """
+**Exemple :** Révise tes leçons chaque soir. Fais des exercices. Ne passe pas tout ton temps devant la télévision !
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel est le verbe introducteur dans : « Où vas-tu ? » demanda le Loup."
+choices = ["demanda", "vas", "Loup", "où"]
+answer = 0
+explain = "« demanda » introduit les paroles du Loup."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choisis la phrase correcte :"
+choices = ["« Merci », répondit la Fourmi.", "« Merci », la Fourmi répondit.", "« Merci » : répondit la Fourmi.", "« Merci », répondit-elle la Fourmi."]
+answer = 0
+explain = "Après les paroles, le sujet est inversé : répondit la Fourmi."
+
+[[units.questions]]
+kind = "mcq"
+q = "Impératif de « chanter » (tu) :"
+choices = ["chante", "chantes", "chantez", "chanter"]
+answer = 0
+explain = "Les verbes en -er ne prennent pas de -s à l'impératif (tu)."
+
+[[units.questions]]
+kind = "mcq"
+q = "Impératif de « être » (vous) :"
+choices = ["soyez", "êtes", "soyiez", "serez"]
+answer = 0
+explain = "être : sois, soyons, soyez."
+
+[[units.questions]]
+kind = "mcq"
+q = "Impératif de « faire » (vous) :"
+choices = ["faites", "faisez", "faitez", "fassiez"]
+answer = 0
+explain = "faire : fais, faisons, faites."
+
+[[units.questions]]
+kind = "mcq"
+q = "Pour exprimer une surprise, le verbe introducteur qui convient est :"
+choices = ["s'écria", "répondit", "demanda", "proposa"]
+answer = 0
+explain = "s'écrier = dire en criant, avec émotion."
+
+[[units.questions]]
+kind = "tf"
+q = "L'impératif se conjugue avec un sujet exprimé."
+answer = false
+explain = "Il se conjugue sans sujet : Viens ! Travaillons !"
+
+[[units.questions]]
+kind = "tf"
+q = "L'impératif n'a que trois personnes."
+answer = true
+explain = "tu, nous, vous : finis, finissons, finissez."
+
+[[units.questions]]
+kind = "tf"
+q = "Dans la fable, la Fourmi refuse d'aider le Moineau."
+answer = false
+explain = "Elle partage quelques grains avec lui."
+
+[[units.questions]]
+kind = "mcq"
+q = "Forme négative correcte :"
+choices = ["Ne mange pas trop vite !", "Mange ne pas trop vite !", "Ne mange trop vite !", "Pas mange trop vite !"]
+answer = 0
+explain = "ne + verbe + pas."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Imagine une suite à la fable « La Fourmi et le Moineau » : l'été suivant, le Moineau rencontre une jeune Cigale paresseuse. Écris leur **dialogue** (6 à 8 lignes).
+- Emploie trois verbes introducteurs différents (dont un avec inversion du sujet).
+- Le Moineau donne deux conseils à l'impératif.
+- Respecte la ponctuation du dialogue.
+"""
+solution = """
+**Exemple :**
+L'été suivant, le Moineau vit une Cigale qui chantait toute la journée. Il s'approcha et lui dit :
+« Bonjour, amie Cigale ! As-tu préparé tes provisions ?
+— Des provisions ? s'étonna la Cigale. Je préfère chanter !
+— Écoute-moi, conseilla le Moineau. Ramasse quelques graines chaque matin et garde-les dans un abri sûr. L'hiver dernier, j'ai eu très faim !
+— Tu as raison, répondit la Cigale. Je commence dès demain. »
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u6"
+title = "La fable : la morale et les personnages"
+domain = "Projet 2 — Séquence 3"
+term = 2
+ready = true
+
+[[units.lessons]]
+id = "f1-u6-l1"
+title = "Lecture : Le Lion et le petit Hérisson"
+body = """
+## Texte
+**On a souvent besoin d'un plus petit que soi.**
+
+Un Lion, roi de la forêt, marchait fièrement. Il rencontra un petit Hérisson qui traversait le chemin.
+« Pousse-toi, minuscule boule de piquants ! » rugit le Lion.
+Le Hérisson s'écarta sans rien dire.
+Quelques jours plus tard, le Lion se prit la patte dans le filet d'un chasseur. Il tira, il rugit, il se débattit, mais le filet tenait bon. Le Hérisson, qui passait par là, s'approcha. Avec ses dents pointues, il rongea patiemment les cordes, une à une. Bientôt, le Lion fut libre.
+« Merci, petit ami, dit-il, honteux. Je ne te mépriserai plus jamais. »
+
+## Vocabulaire
+- **rugir** (يزأر) : crier, pour un lion.
+- **se débattre** : bouger dans tous les sens pour se libérer.
+- **ronger** (يقرض) : couper avec les dents, petit à petit.
+
+## Retenons
+> Ici, la **morale** est placée **au début** de la fable. Elle est écrite au **présent** car c'est une **vérité générale**.
+> Pour comprendre une fable, on se demande : quel personnage a raison ? quelle leçon le lecteur doit-il retenir ?
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Comment le Lion traite-t-il le Hérisson au début ?
+- Quel problème arrive au Lion ?
+- Comment le Hérisson l'aide-t-il ?
+"""
+solution = """
+- Il le méprise : il lui ordonne de s'écarter et l'appelle « minuscule boule de piquants ».
+- Il se prend la patte dans le filet d'un chasseur.
+- Il ronge les cordes du filet avec ses dents.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Où est placée la morale ? À quel temps est-elle ?
+- Pourquoi le Lion est-il « honteux » à la fin ?
+- Explique la morale par un exemple de la vie réelle.
+"""
+solution = """
+- Au début de la fable ; au présent (vérité générale).
+- Parce qu'il a méprisé le Hérisson, et que c'est justement ce petit animal qui l'a sauvé.
+- (Exemple) Un élève fort en mathématiques peut avoir besoin d'un camarade plus jeune pour l'aider en dessin ou en informatique.
+"""
+
+[[units.lessons]]
+id = "f1-u6-l2"
+title = "Grammaire : les pronoms personnels sujets"
+body = """
+## Observons
+- **Le Lion** marchait fièrement. **Il** rencontra un Hérisson.
+- **Le Hérisson et ses amis** passaient. **Ils** virent le filet.
+
+## Retenons
+> Le **pronom personnel sujet** remplace un **nom** pour éviter de le **répéter**. Il indique la personne qui fait l'action.
+
+## Les pronoms personnels sujets
+- 1re personne : **je** (singulier) – **nous** (pluriel)
+- 2e personne : **tu** – **vous**
+- 3e personne : **il, elle, on** – **ils, elles**
+
+> On utilise **ils** si le groupe contient au moins un nom masculin : le Lion et la Souris → **ils**.
+> Les **substituts** remplacent aussi un nom : le Lion → **le roi de la forêt**, **l'animal**, **il**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Remplace les mots soulignés (en gras) par un pronom personnel :
+- **La Fourmi** travaille.
+- **Le Renard et le Corbeau** discutent.
+- **Ma sœur et moi** lisons une fable.
+- **Les hirondelles** partent en automne.
+"""
+solution = """
+- **Elle** travaille.
+- **Ils** discutent.
+- **Nous** lisons une fable.
+- **Elles** partent en automne.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Ce texte répète trop le mot « le Hérisson ». Récris-le en utilisant un pronom et un substitut :
+« Le Hérisson passait par là. Le Hérisson vit le Lion. Le Hérisson rongea les cordes. »
+"""
+solution = """
+« Le Hérisson passait par là. **Il** vit le Lion. **Le petit animal** rongea les cordes. »
+"""
+
+[[units.lessons]]
+id = "f1-u6-l3"
+title = "Orthographe : a / à – et / est"
+body = """
+## a / à
+- **a** est le verbe **avoir** (il a). On peut le remplacer par **avait** : Le Lion **a** (avait) peur.
+- **à** est une **préposition**. On ne peut pas le remplacer par « avait » : Il parle **à** la Souris.
+
+## et / est
+- **est** est le verbe **être** (il est). On peut le remplacer par **était** : Le Hérisson **est** (était) petit.
+- **et** relie deux mots ou deux phrases. On peut le remplacer par **et puis** : le Lion **et** (et puis) le Hérisson.
+
+> Astuce : je remplace par **avait** ou **était**. Si la phrase garde son sens, j'écris **a** ou **est**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complète par **a** ou **à** :
+- Le chasseur … posé un filet.
+- Le Lion rentre … sa grotte.
+- Le Hérisson … des piquants.
+- Elle donne un grain … la Cigale.
+"""
+solution = """
+- Le chasseur **a** posé un filet.
+- Le Lion rentre **à** sa grotte.
+- Le Hérisson **a** des piquants.
+- Elle donne un grain **à** la Cigale.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Complète par **et** ou **est** :
+- Le Lion … fort … courageux.
+- La morale … au début.
+- Le Paon … orgueilleux.
+- Le Renard … le Corbeau parlent.
+"""
+solution = """
+- Le Lion **est** fort **et** courageux.
+- La morale **est** au début.
+- Le Paon **est** orgueilleux.
+- Le Renard **et** le Corbeau parlent.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel pronom remplace « Le Lion et la Souris » ?"
+choices = ["ils", "elles", "il", "nous"]
+answer = 0
+explain = "Le groupe contient un nom masculin : ils."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel pronom remplace « Ma sœur et moi » ?"
+choices = ["nous", "vous", "elles", "ils"]
+answer = 0
+explain = "« moi » est la 1re personne : nous."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Le Lion … peur du filet. »"
+choices = ["a", "à", "as", "ah"]
+answer = 0
+explain = "On peut dire « avait peur » : c'est le verbe avoir."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Il parle … la Fourmi. »"
+choices = ["à", "a", "as", "ha"]
+answer = 0
+explain = "On ne peut pas dire « avait la Fourmi » : c'est la préposition à."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « La Fourmi … travailleuse. »"
+choices = ["est", "et", "es", "ait"]
+answer = 0
+explain = "On peut dire « était travailleuse » : verbe être."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Le Paon … l'Hirondelle se disputent. »"
+choices = ["et", "est", "es", "ait"]
+answer = 0
+explain = "« et » relie deux noms."
+
+[[units.questions]]
+kind = "tf"
+q = "Une morale est souvent écrite au présent."
+answer = true
+explain = "C'est une vérité générale."
+
+[[units.questions]]
+kind = "tf"
+q = "Le pronom « elles » remplace un groupe qui contient un nom masculin."
+answer = false
+explain = "Dans ce cas on emploie « ils »."
+
+[[units.questions]]
+kind = "tf"
+q = "Dans la fable, c'est le petit Hérisson qui sauve le Lion."
+answer = true
+explain = "Il ronge les cordes du filet."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel substitut peut remplacer « le Lion » ?"
+choices = ["le roi de la forêt", "le petit animal piquant", "l'oiseau", "la reine"]
+answer = 0
+explain = "Le lion est appelé le roi de la forêt."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Écris une fable (8 lignes) qui illustre la morale : « **Il ne faut pas juger les autres sur leur apparence.** »
+- Place la morale au début ou à la fin.
+- Utilise des pronoms personnels pour éviter les répétitions.
+- Emploie au moins une fois **a / à** et **et / est** correctement.
+"""
+solution = """
+**Exemple :**
+Un Chameau traversait le désert avec une Gazelle. La Gazelle se moquait de lui : « Tu **es** laid **et** lent, avec ta grosse bosse ! »
+Le Chameau ne répondit rien. Bientôt, ils se perdirent loin de l'oasis. La Gazelle **avait** soif ; elle ne pouvait plus avancer. Le Chameau, lui, marchait encore : sa bosse lui donnait de la force. Il porta la Gazelle sur son dos jusqu'**à** l'oasis. Alors elle lui dit : « Pardon, mon ami. Tu **as** sauvé ma vie. »
+
+**Morale :** Il ne faut pas juger les autres sur leur apparence.
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u7"
+title = "La légende : lieux et personnages"
+domain = "Projet 3 — Séquence 1"
+term = 3
+ready = true
+
+[[units.lessons]]
+id = "f1-u7-l1"
+title = "Lecture : La source de la Gazelle"
+body = """
+## Texte
+On raconte qu'il y a très longtemps, au pied des montagnes de l'Atlas, il n'y avait ni rivière ni source. Les bergers marchaient des heures pour trouver un peu d'eau.
+
+Un été, la sécheresse fut terrible. Une jeune bergère, Yasmina, partit chercher de l'eau pour son petit frère malade. Au coucher du soleil, près d'un grand rocher, elle aperçut une gazelle blanche aux yeux brillants comme des étoiles. La gazelle frappa trois fois le sol avec son sabot, puis elle disparut. À cet endroit, une eau fraîche et claire jaillit du rocher.
+
+Depuis ce jour, la source ne s'est jamais arrêtée. Les gens de la région l'appellent « la source de la Gazelle », et ils disent qu'on voit encore, certaines nuits de pleine lune, une ombre blanche courir sur la montagne.
+
+## Vocabulaire
+- **la sécheresse** (الجفاف) : manque d'eau pendant longtemps.
+- **un sabot** (حافر) : le pied de la gazelle, du cheval…
+- **jaillir** (ينبثق) : sortir avec force.
+
+## Retenons
+> La **légende** est un récit **ancien**, transmis **oralement** de génération en génération. Elle mélange la **réalité** (un lieu réel : les montagnes de l'Atlas) et le **merveilleux** (une gazelle magique).
+> Elle **explique** souvent l'**origine** d'un lieu, d'un nom ou d'un phénomène naturel.
+> Elle commence souvent par : **on raconte que, il y a très longtemps, selon la légende…**
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Où se passe cette légende ?
+- Pourquoi Yasmina cherche-t-elle de l'eau ?
+- Que fait la gazelle blanche ?
+"""
+solution = """
+- Au pied des montagnes de l'Atlas.
+- Pour son petit frère malade, pendant une terrible sécheresse.
+- Elle frappe trois fois le sol avec son sabot, puis disparaît ; l'eau jaillit du rocher.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Relève un élément réel et un élément merveilleux.
+- Que cherche à expliquer cette légende ?
+- Relève la formule qui ouvre la légende.
+"""
+solution = """
+- Réel : les montagnes de l'Atlas, la sécheresse, les bergers. Merveilleux : la gazelle blanche qui fait jaillir l'eau.
+- L'origine de la source et de son nom : « la source de la Gazelle ».
+- « On raconte qu'il y a très longtemps… »
+"""
+
+[[units.lessons]]
+id = "f1-u7-l2"
+title = "Grammaire : les compléments circonstanciels de lieu et de temps"
+body = """
+## Observons
+- **Au coucher du soleil**, Yasmina aperçut une gazelle **près d'un grand rocher**.
+
+## Retenons
+> Les **compléments circonstanciels (CC)** donnent des précisions sur les **circonstances** de l'action.
+> - Le **CC de temps** répond à la question **quand ?** : au coucher du soleil, un été, depuis ce jour.
+> - Le **CC de lieu** répond à la question **où ?** : près d'un grand rocher, au pied des montagnes.
+> On peut souvent les **déplacer** ou les **supprimer** : la phrase reste correcte.
+
+## Exemple
+Yasmina aperçut une gazelle. (phrase minimale)
+→ **Un soir**, Yasmina aperçut une gazelle **dans la montagne**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Relève les CC et indique s'ils sont de lieu ou de temps :
+- Le matin, les bergers partent vers la montagne.
+- Une gazelle apparut près du rocher.
+- Depuis ce jour, l'eau coule dans la vallée.
+"""
+solution = """
+- **Le matin** : CC de temps ; **vers la montagne** : CC de lieu.
+- **près du rocher** : CC de lieu.
+- **Depuis ce jour** : CC de temps ; **dans la vallée** : CC de lieu.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Enrichis les phrases avec un CC de temps et un CC de lieu :
+- Le chevalier combattit le dragon.
+- Les enfants écoutent la légende.
+"""
+solution = """
+**Exemples :**
+- **Une nuit d'hiver**, le chevalier combattit le dragon **devant la grotte**.
+- **Le soir**, les enfants écoutent la légende **autour du feu**.
+"""
+
+[[units.lessons]]
+id = "f1-u7-l3"
+title = "Vocabulaire : le champ lexical du merveilleux"
+body = """
+## Retenons
+> Un **champ lexical** est un ensemble de mots qui se rapportent à un **même thème**.
+
+## Le champ lexical du merveilleux
+- **Personnages** : une fée, un génie, un sorcier, un géant, un dragon, un ogre, un animal qui parle.
+- **Objets** : une baguette magique, une lampe merveilleuse, un tapis volant, une potion, un anneau.
+- **Actions** : enchanter, transformer, disparaître, apparaître, jeter un sort.
+- **Adjectifs** : magique, merveilleux, enchanté, extraordinaire, mystérieux.
+
+## Exemple
+Le **sorcier** prit sa **baguette magique** et **transforma** la pierre en or. Puis il **disparut** dans un nuage **mystérieux**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Barre l'intrus (le mot qui n'appartient pas au champ lexical du merveilleux) :
+- fée – génie – boulanger – sorcier
+- baguette magique – potion – tapis volant – cahier
+- disparaître – enchanter – transformer – cuisiner
+"""
+solution = """
+- **boulanger**
+- **cahier**
+- **cuisiner**
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Écris trois phrases qui contiennent au moins cinq mots du champ lexical du merveilleux.
+"""
+solution = """
+**Exemple :** Dans une grotte **mystérieuse** vivait un **génie**. Un jour, il offrit au berger un **anneau magique**. Quand le berger le tournait, il **disparaissait** comme par **enchantement**.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Une légende mélange :"
+choices = ["la réalité et le merveilleux", "uniquement des faits vrais", "uniquement des animaux", "des recettes"]
+answer = 0
+explain = "Un lieu réel et des événements magiques."
+
+[[units.questions]]
+kind = "mcq"
+q = "La légende explique souvent :"
+choices = ["l'origine d'un lieu ou d'un phénomène", "une règle de grammaire", "une morale sur les animaux", "comment fabriquer un objet"]
+answer = 0
+explain = "Exemple : l'origine de la source de la Gazelle."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « Un soir, elle vit une gazelle », le CC de temps est :"
+choices = ["Un soir", "elle", "vit", "une gazelle"]
+answer = 0
+explain = "Il répond à la question quand ?"
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « Il habite près de la rivière », le CC de lieu est :"
+choices = ["près de la rivière", "Il", "habite", "rivière seulement"]
+answer = 0
+explain = "Il répond à la question où ?"
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel mot appartient au champ lexical du merveilleux ?"
+choices = ["une baguette magique", "une règle", "un stylo", "une table"]
+answer = 0
+explain = "La baguette magique sert aux fées et aux sorciers."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quelle formule ouvre souvent une légende ?"
+choices = ["On raconte que…", "Morale :", "Enfin,", "Il était content"]
+answer = 0
+explain = "La légende est transmise oralement : « on raconte que… »."
+
+[[units.questions]]
+kind = "tf"
+q = "Le CC peut souvent être déplacé ou supprimé."
+answer = true
+explain = "La phrase reste correcte sans lui."
+
+[[units.questions]]
+kind = "tf"
+q = "La légende est un récit récent écrit par un journaliste."
+answer = false
+explain = "C'est un récit ancien transmis oralement."
+
+[[units.questions]]
+kind = "tf"
+q = "« Les montagnes de l'Atlas » est un élément réel de la légende."
+answer = true
+explain = "C'est un lieu qui existe vraiment."
+
+[[units.questions]]
+kind = "mcq"
+q = "L'intrus dans : fée – ogre – dragon – médecin"
+choices = ["médecin", "fée", "ogre", "dragon"]
+answer = 0
+explain = "Le médecin n'est pas un personnage merveilleux."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Pour le recueil de légendes de ta classe, écris le **début d'une légende** (6 lignes) qui expliquera l'origine d'un lieu de ta région (une montagne, un lac, une grotte…).
+- Commence par une formule de la légende.
+- Présente le lieu réel et un personnage merveilleux.
+- Utilise deux CC de temps et deux CC de lieu.
+"""
+solution = """
+**Exemple :**
+On raconte qu'autrefois, **près de notre village**, il n'y avait qu'une plaine sèche. **Une nuit d'automne**, un géant très fatigué traversa la région. Il s'assit **sur la plaine** pour se reposer et s'endormit. **Au lever du soleil**, il avait disparu, mais à sa place se dressait une grande montagne verte : c'est la montagne que nous voyons aujourd'hui.
+
+**Critères :** formule (on raconte qu'autrefois), lieu réel (notre village, la montagne), merveilleux (le géant), CC de temps (une nuit d'automne, au lever du soleil), CC de lieu (près de notre village, sur la plaine).
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u8"
+title = "La légende : le merveilleux"
+domain = "Projet 3 — Séquence 2"
+term = 3
+ready = true
+
+[[units.lessons]]
+id = "f1-u8-l1"
+title = "Lecture : Le palmier qui voulait toucher le ciel"
+body = """
+## Texte
+Selon une vieille légende du Sahara, les premiers palmiers étaient petits comme des buissons. Leurs dattes étaient amères, et les voyageurs ne s'arrêtaient jamais près d'eux.
+
+Un jeune palmier, triste d'être ignoré, regardait chaque nuit les étoiles. « Si je pouvais les toucher, pensait-il, je deviendrais beau et utile. » Une nuit, une étoile filante entendit son vœu. Elle descendit du ciel, toucha ses feuilles et lui dit : « Grandis, et donne aux hommes ce que le ciel te donne. »
+
+Le lendemain, le palmier avait poussé si haut que sa tête se balançait dans le vent. Ses dattes étaient devenues sucrées comme le miel. Depuis, les palmiers du désert sont grands et généreux, et les caravanes s'arrêtent à leur ombre.
+
+## Vocabulaire
+- **amer** (مُرّ) : qui n'est pas sucré, désagréable au goût.
+- **un vœu** (أمنية) : un souhait.
+- **une caravane** (قافلة) : groupe de voyageurs du désert.
+
+## Retenons
+> Dans la légende, le **merveilleux** se manifeste par des **êtres** extraordinaires (une étoile qui parle), des **métamorphoses** (le palmier qui grandit en une nuit) et des **pouvoirs magiques**.
+> Le récit utilise l'**imparfait** pour décrire (les palmiers **étaient** petits) et le **passé simple** pour les actions (l'étoile **descendit**, **toucha**).
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Comment étaient les premiers palmiers ?
+- Quel était le vœu du jeune palmier ?
+- Qui a réalisé son vœu ?
+"""
+solution = """
+- Petits comme des buissons, avec des dattes amères.
+- Toucher les étoiles pour devenir beau et utile.
+- Une étoile filante.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Relève deux éléments merveilleux.
+- Qu'explique cette légende ?
+- Relève deux verbes à l'imparfait et deux verbes au passé simple.
+"""
+solution = """
+- L'étoile filante qui parle ; le palmier qui grandit en une seule nuit (les dattes qui deviennent sucrées).
+- Pourquoi les palmiers du désert sont grands et donnent des dattes sucrées.
+- Imparfait : étaient, regardait (pensait) ; passé simple : entendit, descendit (toucha, dit).
+"""
+
+[[units.lessons]]
+id = "f1-u8-l2"
+title = "Conjugaison : imparfait ou passé simple ?"
+body = """
+## Observons
+Le palmier **regardait** les étoiles (description, habitude). Une nuit, une étoile **descendit** (action unique et brève).
+
+## Retenons
+> Dans un récit au passé :
+> - l'**imparfait** sert à **décrire** (les lieux, les personnages, le décor) et à exprimer des **habitudes** ou des actions qui **durent** ;
+> - le **passé simple** sert à raconter les **actions principales**, **brèves** et **successives**, qui font avancer l'histoire.
+
+## Indices
+- Avec l'imparfait : **chaque jour, souvent, toujours, autrefois, d'habitude**.
+- Avec le passé simple : **soudain, un jour, une nuit, tout à coup, alors**.
+
+## Exemple
+Il **faisait** nuit. Le vent **soufflait** doucement. **Soudain**, une lumière **apparut**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Choisis le bon temps :
+- Chaque soir, la grand-mère (racontait / raconta) des légendes.
+- Soudain, un bruit (éclatait / éclata).
+- Le ciel (était / fut) bleu et le soleil (brillait / brilla).
+"""
+solution = """
+- Chaque soir, la grand-mère **racontait** des légendes. (habitude)
+- Soudain, un bruit **éclata**. (action brève)
+- Le ciel **était** bleu et le soleil **brillait**. (description)
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Conjugue les verbes à l'imparfait ou au passé simple :
+« La nuit (être) calme. Les chameaux (dormir) près du feu. Tout à coup, un lion (rugir). Le chamelier (se lever) et (prendre) son bâton. »
+"""
+solution = """
+« La nuit **était** calme. Les chameaux **dormaient** près du feu. Tout à coup, un lion **rugit**. Le chamelier **se leva** et **prit** son bâton. »
+"""
+
+[[units.lessons]]
+id = "f1-u8-l3"
+title = "Grammaire : les déterminants"
+body = """
+## Observons
+**un** palmier – **le** désert – **ses** dattes – **cette** étoile – **des** voyageurs.
+
+## Retenons
+> Le **déterminant** se place **devant le nom**. Il indique son **genre** (masculin/féminin) et son **nombre** (singulier/pluriel).
+
+## Les principaux déterminants
+- **Articles indéfinis** : un, une, des → un palmier, une étoile, des caravanes.
+- **Articles définis** : le, la, l', les → le désert, la nuit, l'étoile, les dattes.
+- **Déterminants possessifs** : mon, ton, son, ma, ta, sa, mes, tes, ses, notre, votre, leur, nos, vos, leurs → **ses** feuilles.
+- **Déterminants démonstratifs** : ce, cet, cette, ces → **ce** palmier, **cet** arbre, **cette** étoile, **ces** voyageurs.
+
+> On écrit **cet** devant un nom masculin qui commence par une voyelle ou un h muet : **cet** oiseau, **cet** homme.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Relève les déterminants et donne leur nature :
+« Cette nuit-là, le voyageur posa son sac sous un palmier. Ses chameaux buvaient l'eau de la source. »
+"""
+solution = """
+- **Cette** : démonstratif ; **le** : article défini ; **son** : possessif ; **un** : article indéfini ; **Ses** : possessif ; **l'** : article défini ; **la** : article défini.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Complète par **ce, cet, cette** ou **ces** :
+… étoile – … arbre – … palmiers – … désert – … histoire
+"""
+solution = """
+**cette** étoile – **cet** arbre – **ces** palmiers – **ce** désert – **cette** histoire
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans un récit, l'imparfait sert surtout à :"
+choices = ["décrire le décor et les personnages", "raconter une action brève", "donner un ordre", "parler du futur"]
+answer = 0
+explain = "Le passé simple, lui, raconte les actions principales."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Soudain, une lumière … » (apparaître)"
+choices = ["apparut", "apparaissait", "apparaît", "apparaîtra"]
+answer = 0
+explain = "« Soudain » annonce une action brève : passé simple."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Chaque soir, il … les étoiles. » (regarder)"
+choices = ["regardait", "regarda", "regardera", "regardèrent"]
+answer = 0
+explain = "« Chaque soir » exprime une habitude : imparfait."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel déterminant convient : « … oiseau » ?"
+choices = ["cet", "ce", "cette", "ces"]
+answer = 0
+explain = "Devant un nom masculin qui commence par une voyelle : cet."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « ses dattes », « ses » est un déterminant :"
+choices = ["possessif", "démonstratif", "article défini", "article indéfini"]
+answer = 0
+explain = "Il indique à qui appartiennent les dattes."
+
+[[units.questions]]
+kind = "mcq"
+q = "Quel est l'article indéfini pluriel ?"
+choices = ["des", "les", "ces", "leurs"]
+answer = 0
+explain = "un, une, des."
+
+[[units.questions]]
+kind = "tf"
+q = "Le passé simple sert à raconter les actions qui font avancer l'histoire."
+answer = true
+explain = "Exemple : l'étoile descendit, toucha ses feuilles…"
+
+[[units.questions]]
+kind = "tf"
+q = "« Le palmier qui grandit en une nuit » est un élément réel."
+answer = false
+explain = "C'est une métamorphose magique : un élément merveilleux."
+
+[[units.questions]]
+kind = "tf"
+q = "Le déterminant se place après le nom."
+answer = false
+explain = "Il se place devant le nom : un palmier."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « le désert », « le » est :"
+choices = ["un article défini", "un pronom", "un possessif", "un démonstratif"]
+answer = 0
+explain = "le, la, l', les sont des articles définis."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Écris une courte **légende** (8 lignes) qui explique pourquoi la lune change de forme chaque nuit.
+- Utilise l'imparfait pour décrire et le passé simple pour les actions.
+- Introduis au moins deux éléments merveilleux.
+- Emploie trois déterminants de natures différentes.
+"""
+solution = """
+**Exemple :**
+Selon une ancienne légende, autrefois **la** lune **était** toujours ronde et brillante. Elle **aimait** les enfants de la terre et les **regardait** chaque nuit. **Un** soir, elle **vit** une petite fille qui pleurait dans le noir, car elle avait peur. Alors **la** lune **descendit** du ciel et **donna** à l'enfant un morceau de **sa** lumière. Puis elle **remonta**, un peu plus petite. Depuis ce jour, chaque nuit, elle offre un morceau d'elle-même aux enfants qui ont peur, et quand elle disparaît, les étoiles l'aident à grandir de nouveau.
+
+**Critères :** imparfait (était, aimait, regardait) ; passé simple (vit, descendit, donna, remonta) ; merveilleux (la lune qui descend et parle, la lumière offerte) ; déterminants : la (défini), un (indéfini), sa (possessif).
+"""
+
+# =====================================================================
+[[units]]
+id = "f1-u9"
+title = "La légende : raconter et transmettre"
+domain = "Projet 3 — Séquence 3"
+term = 3
+ready = true
+
+[[units.lessons]]
+id = "f1-u9-l1"
+title = "Lecture : La grotte du temps"
+body = """
+## Texte
+Dans le massif du Hoggar, les anciens racontent une légende que les grands-parents transmettent aux enfants, le soir, autour du feu.
+
+Il y a des siècles, trois frères touaregs gardaient leurs troupeaux dans les montagnes. Un jour, une violente tempête de sable les surprit. Ils trouvèrent refuge dans une grotte sombre et s'endormirent, épuisés. Quand ils se réveillèrent, le ciel était bleu. Ils sortirent et marchèrent jusqu'à leur campement… mais personne ne les reconnut ! Leurs enfants étaient devenus des vieillards : les trois frères avaient dormi cent ans.
+
+On dit que la grotte existe toujours. Les voyageurs y entrent en silence, car ils croient qu'elle garde le secret du temps.
+
+## Vocabulaire
+- **un massif** : un groupe de montagnes.
+- **un refuge** (ملجأ) : un endroit où l'on se protège.
+- **épuisé** (منهك) : très fatigué.
+- **un vieillard** (شيخ) : un homme très âgé.
+
+## Retenons
+> La légende est **transmise de génération en génération** : les grands-parents la racontent aux enfants. C'est pourquoi on y trouve **on raconte, on dit, les anciens disent**.
+> Elle est **liée à un lieu** (le Hoggar, la grotte) et contient un **fait extraordinaire** (dormir cent ans).
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+- Qui sont les personnages de la légende ?
+- Pourquoi entrent-ils dans la grotte ?
+- Que découvrent-ils quand ils rentrent au campement ?
+"""
+solution = """
+- Trois frères touaregs (des bergers).
+- Pour se protéger d'une violente tempête de sable.
+- Personne ne les reconnaît : leurs enfants sont devenus des vieillards, ils ont dormi cent ans.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+- Relève deux expressions qui montrent que la légende est transmise oralement.
+- Quel est le fait extraordinaire ?
+- Pourquoi les voyageurs entrent-ils dans la grotte en silence ?
+"""
+solution = """
+- « les anciens racontent », « On dit que » (que les grands-parents transmettent aux enfants).
+- Les trois frères ont dormi cent ans dans la grotte.
+- Parce qu'ils croient que la grotte garde le secret du temps (ils la respectent).
+"""
+
+[[units.lessons]]
+id = "f1-u9-l2"
+title = "Grammaire : les expansions du nom"
+body = """
+## Observons
+- une grotte → une grotte **sombre** → une grotte **de montagne** → une grotte **qui garde un secret**.
+
+## Retenons
+> Pour **enrichir** un nom et le rendre plus précis, on lui ajoute une **expansion** :
+> - un **adjectif qualificatif** : une tempête **violente** ;
+> - un **complément du nom** (introduit par une préposition : de, à, en…) : une tempête **de sable** ;
+> - une **proposition relative** (introduite par qui, que…) : une tempête **qui dura trois jours**.
+
+## Exemple
+Les frères → Les **sept** frères **touaregs** → Les trois frères touaregs **du Hoggar**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Souligne l'expansion du nom et donne sa nature :
+- une source **fraîche**
+- un tapis **de laine**
+- un géant **qui vivait dans la forêt**
+- une boîte **en bois**
+"""
+solution = """
+- fraîche : adjectif qualificatif.
+- de laine : complément du nom.
+- qui vivait dans la forêt : proposition relative.
+- en bois : complément du nom.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Enrichis chaque nom avec deux expansions différentes : **un palais – une montagne – un oiseau**.
+"""
+solution = """
+**Exemples :**
+- un **grand** palais **de marbre**
+- une montagne **enneigée** **qui touche les nuages**
+- un **petit** oiseau **aux plumes bleues**
+"""
+
+[[units.lessons]]
+id = "f1-u9-l3"
+title = "Orthographe : son / sont – on / ont"
+body = """
+## son / sont
+- **sont** est le verbe **être** (ils sont). On peut le remplacer par **étaient** : Les frères **sont** (étaient) fatigués.
+- **son** est un **déterminant possessif**. On peut le remplacer par **mon** : Il garde **son** (mon) troupeau.
+
+## on / ont
+- **ont** est le verbe **avoir** (ils ont). On peut le remplacer par **avaient** : Ils **ont** (avaient) dormi cent ans.
+- **on** est un **pronom** sujet. On peut le remplacer par **il** : **On** (il) raconte une légende.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complète par **son** ou **sont** :
+- Le berger appelle … chien.
+- Les dunes … immenses.
+- Les voyageurs … arrivés.
+- Elle range … sac.
+"""
+solution = """
+- Le berger appelle **son** chien.
+- Les dunes **sont** immenses.
+- Les voyageurs **sont** arrivés.
+- Elle range **son** sac.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Complète par **on** ou **ont** :
+- … dit que la grotte est magique.
+- Les frères … trouvé un refuge.
+- … entend le vent la nuit.
+- Ils … peur de la tempête.
+"""
+solution = """
+- **On** dit que la grotte est magique.
+- Les frères **ont** trouvé un refuge.
+- **On** entend le vent la nuit.
+- Ils **ont** peur de la tempête.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Quelle expression montre que la légende est transmise oralement ?"
+choices = ["On dit que", "Morale :", "Il était content", "Enfin"]
+answer = 0
+explain = "« On dit », « on raconte » rappellent la transmission orale."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « une tempête de sable », l'expansion est :"
+choices = ["un complément du nom", "un adjectif", "une relative", "un verbe"]
+answer = 0
+explain = "« de sable » est introduit par la préposition « de »."
+
+[[units.questions]]
+kind = "mcq"
+q = "Dans « un géant qui dormait », l'expansion est :"
+choices = ["une proposition relative", "un adjectif", "un complément du nom", "un déterminant"]
+answer = 0
+explain = "Elle est introduite par « qui »."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Les frères … partis. »"
+choices = ["sont", "son", "sons", "sonts"]
+answer = 0
+explain = "On peut dire « étaient partis » : verbe être."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Il prend … bâton. »"
+choices = ["son", "sont", "ont", "on"]
+answer = 0
+explain = "On peut dire « mon bâton » : déterminant possessif."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « … raconte une légende. »"
+choices = ["On", "Ont", "Son", "Sont"]
+answer = 0
+explain = "On peut dire « Il raconte » : pronom on."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complète : « Ils … dormi cent ans. »"
+choices = ["ont", "on", "sont", "son"]
+answer = 0
+explain = "On peut dire « avaient dormi » : verbe avoir."
+
+[[units.questions]]
+kind = "tf"
+q = "« fraîche » dans « une source fraîche » est un adjectif qualificatif."
+answer = true
+explain = "Il qualifie le nom « source »."
+
+[[units.questions]]
+kind = "tf"
+q = "Dans la légende, les trois frères ont dormi dix ans."
+answer = false
+explain = "Ils ont dormi cent ans."
+
+[[units.questions]]
+kind = "tf"
+q = "« ont » peut être remplacé par « avaient »."
+answer = true
+explain = "C'est le verbe avoir."
+
+[units.integration]
+level = 3
+statement = """
+**Situation :** Ton grand-père t'a raconté une légende de ta région. Raconte-la à tes camarades en **8 à 10 lignes**.
+- Commence par une expression de la transmission orale.
+- Situe la légende dans un lieu réel de l'Algérie.
+- Utilise trois expansions du nom (adjectif, complément du nom, relative).
+- Emploie correctement **on / ont** et **son / sont**.
+"""
+solution = """
+**Exemple :**
+Mon grand-père raconte qu'autrefois, près du lac **de Tonga**, vivait un pêcheur **pauvre** qui partageait toujours **son** repas avec les oiseaux. Un matin d'hiver, une cigogne **aux ailes blanches** se posa sur **sa** barque et lui dit : « Tu **as** un cœur généreux. Jette **ton** filet ici. » Le pêcheur obéit et remonta des poissons d'argent. Il les distribua aux familles du village. Depuis, **on** dit que les cigognes qui **ont** froid viennent chaque hiver au bord du lac pour remercier les hommes. Les gens du village **sont** fiers de cette histoire.
+
+**Critères :** transmission orale (mon grand-père raconte, on dit) ; lieu réel (le lac de Tonga) ; expansions : pauvre (adjectif), aux ailes blanches / de Tonga (complément du nom), qui partageait… (relative) ; on / ont / son / sont corrects.
+"""

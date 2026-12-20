@@ -137,6 +137,10 @@ impl Subject {
             Subject::English => "en",
         }
     }
+    /// الفرنسية والإنجليزية تُكتبان من اليسار إلى اليمين
+    pub fn is_ltr(self) -> bool {
+        matches!(self, Subject::French | Subject::English)
+    }
     pub fn from_slug(s: &str) -> Option<Subject> {
         Subject::ALL.into_iter().find(|x| x.slug() == s)
     }
@@ -180,6 +184,18 @@ const SOURCES: &[(u8, &str, &str, &str)] = &[
         "ar",
         include_str!("../content/1am/ar/units.toml"),
         include_str!("../content/1am/ar/tests.toml"),
+    ),
+    (
+        1,
+        "fr",
+        include_str!("../content/1am/fr/units.toml"),
+        include_str!("../content/1am/fr/tests.toml"),
+    ),
+    (
+        1,
+        "en",
+        include_str!("../content/1am/en/units.toml"),
+        include_str!("../content/1am/en/tests.toml"),
     ),
 ];
 

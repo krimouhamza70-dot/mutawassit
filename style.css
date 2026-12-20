@@ -140,3 +140,12 @@ h3.term { margin: 22px 0 8px; border-right: 5px solid var(--gold); padding-right
 
 .fig { margin: 12px auto; text-align: center; }
 .fig svg { width: 100%; max-width: 420px; height: auto; background: #fff; border-radius: 12px; }
+
+/* محتوى الفرنسية والإنجليزية: من اليسار إلى اليمين، وتبقى واجهة التطبيق عربية */
+main.ltr .lesson, main.ltr .exercise > div:not(.ex-head), main.ltr .question,
+main.ltr .answer:not(.tf), main.ltr .fb > div, main.ltr .ct {
+  direction: ltr; text-align: left; unicode-bidi: isolate;
+}
+main.ltr .lesson ul, main.ltr .exercise ul, main.ltr .fb ul { padding-right: 0; padding-left: 22px; }
+main.ltr .rule { border-right: 0; border-left: 5px solid var(--blue2); }
+main.ltr .solution { border-right: 0; border-left: 4px solid var(--ok); }

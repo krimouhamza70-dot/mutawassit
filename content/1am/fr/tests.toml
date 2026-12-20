@@ -1,0 +1,385 @@
+# Devoirs et compositions — Français 1AM (textes et questions originaux)
+# Total de chaque sujet = 20 points : compréhension (7) + fonctionnement de la langue (6) + production écrite (7)
+
+[[tests]]
+id = "f1-f1"
+kind = "Devoir"
+term = 1
+title = "Devoir n° 1 — 1er trimestre"
+duration = "1 heure"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+Il était une fois un pauvre pêcheur qui vivait avec sa femme dans une cabane, au bord de la mer. Chaque matin, il partait sur sa petite barque et jetait son filet. Un jour, il attrapa un poisson aux écailles d'argent. Soudain, le poisson parla : « Laisse-moi partir, et je t'apporterai la chance ! » Le pêcheur, qui avait bon cœur, le remit dans l'eau.
+
+## Compréhension
+- Qui est le personnage principal ? Où vit-il ? **(1,5 pt)**
+- Relève la formule d'ouverture. **(1 pt)**
+- Quel est l'élément perturbateur ? **(1,5 pt)**
+- Relève un élément merveilleux. **(1 pt)**
+- Quelle est la qualité du pêcheur ? Justifie. **(2 pts)**
+"""
+solution = """
+- Un pauvre pêcheur ; il vit dans une cabane au bord de la mer. **(1,5 pt)**
+- « Il était une fois ». **(1 pt)**
+- Il attrape un poisson aux écailles d'argent qui parle. **(1,5 pt)**
+- Le poisson qui parle. **(1 pt)**
+- Il est bon / généreux : il remet le poisson dans l'eau. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Relève deux verbes à l'imparfait et deux verbes au passé simple. **(2 pts)**
+- « Laisse-moi partir ! » : quel est le type de cette phrase ? **(1 pt)**
+- Transforme en phrase interrogative : « Le pêcheur vit au bord de la mer. » **(1 pt)**
+- Mets au pluriel : « un poisson aux écailles d'argent ». **(1 pt)**
+- Conjugue à l'imparfait : « Nous (être) heureux. » **(1 pt)**
+"""
+solution = """
+- Imparfait : vivait, partait (jetait, avait) ; passé simple : attrapa, parla (remit). **(2 pts)**
+- Phrase impérative (exclamative aussi acceptée pour la ponctuation). **(1 pt)**
+- **Est-ce que** le pêcheur vit au bord de la mer ? / Le pêcheur **vit-il** au bord de la mer ? **(1 pt)**
+- **des poissons** aux écailles d'argent. **(1 pt)**
+- Nous **étions** heureux. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Imagine la suite du conte en 6 à 8 lignes : quelle chance le poisson apporte-t-il au pêcheur ?
+- Emploie le passé simple et l'imparfait.
+- Utilise trois indicateurs de temps.
+- Écris une situation finale.
+"""
+solution = """
+**Grille :** respect de la consigne **(2 pts)** ; cohérence du récit **(2 pts)** ; temps et indicateurs **(2 pts)** ; orthographe et présentation **(1 pt)**.
+
+**Exemple :** Le lendemain, le pêcheur jeta son filet comme d'habitude. Ce jour-là, il était si lourd qu'il eut du mal à le remonter : il était plein de poissons ! Ensuite, il alla au marché et vendit toute sa pêche. Chaque jour, la mer lui offrait de beaux poissons. Enfin, le pêcheur et sa femme construisirent une jolie maison, et ils partagèrent leur chance avec les pauvres du village.
+"""
+
+# =====================================================================
+[[tests]]
+id = "f1-c1"
+kind = "Composition"
+term = 1
+title = "Composition du 1er trimestre"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+Autrefois, dans un village de Kabylie, vivait une jeune fille courageuse qui s'appelait Tassadit. Elle aidait sa mère à rouler le couscous et allait chaque jour chercher de l'eau à la fontaine. Un soir d'hiver, un ogre affamé descendit de la montagne et emporta toutes les chèvres du village. Les hommes avaient peur. Alors, Tassadit prit une lanterne et suivit les traces de l'ogre dans la neige. Elle trouva sa grotte, attendit qu'il s'endorme, puis elle ramena les chèvres une à une. Depuis ce jour, les villageois l'appellent « Tassadit la brave ».
+
+## Compréhension
+- Où et quand se passe ce conte ? **(1 pt)**
+- Que faisait Tassadit chaque jour ? **(1 pt)**
+- Quel est l'élément perturbateur ? Par quel mot commence la réaction de Tassadit ? **(2 pts)**
+- Quel est l'opposant dans ce conte ? **(1 pt)**
+- Relève la situation finale. **(1 pt)**
+- Donne un titre au texte. **(1 pt)**
+"""
+solution = """
+- Dans un village de Kabylie, autrefois. **(1 pt)**
+- Elle aidait sa mère à rouler le couscous et allait chercher de l'eau à la fontaine. **(1 pt)**
+- Un ogre emporte toutes les chèvres du village ; la réaction commence par « Alors ». **(2 pts)**
+- L'ogre. **(1 pt)**
+- « Depuis ce jour, les villageois l'appellent "Tassadit la brave". » **(1 pt)**
+- Exemple : « Tassadit et l'ogre » / « La jeune fille courageuse ». **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Relève deux adjectifs qualificatifs et le nom qu'ils qualifient. **(1 pt)**
+- Mets au féminin : « un garçon courageux et gentil ». **(1 pt)**
+- Mets au pluriel : « le village », « le cheval », « le jeu ». **(1,5 pt)**
+- Conjugue au passé simple : il (prendre), elle (trouver), ils (être). **(1,5 pt)**
+- Relève deux indicateurs de temps. **(1 pt)**
+"""
+solution = """
+- courageuse → jeune fille ; affamé → ogre. **(1 pt)**
+- « une fille courageuse et gentille ». **(1 pt)**
+- les villages, les chevaux, les jeux. **(1,5 pt)**
+- il **prit** ; elle **trouva** ; ils **furent**. **(1,5 pt)**
+- Autrefois, un soir d'hiver (alors, depuis ce jour). **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Écris un conte complet de 8 à 10 lignes dont le héros est un enfant de ton âge.
+- Respecte les trois étapes : situation initiale, événements, situation finale.
+- Fais le portrait du héros avec trois adjectifs.
+- Emploie l'imparfait et le passé simple.
+"""
+solution = """
+**Grille :** les trois étapes du conte **(2 pts)** ; portrait et adjectifs **(1,5 pt)** ; temps du récit **(1,5 pt)** ; langue et présentation **(2 pts)**.
+
+**Exemple :** Il était une fois un garçon qui s'appelait Rayan. Il était petit, malin et très curieux. Il vivait dans une ferme avec ses parents. Un matin, il découvrit dans la grange un vieux coffre fermé. Soudain, une voix sortit du coffre : « Libère-moi ! » Rayan chercha la clé partout ; enfin, il la trouva sous le foin. Il ouvrit le coffre, et un petit génie s'envola en riant. Pour le remercier, le génie rendit la terre de la ferme fertile. Depuis ce jour, la famille de Rayan ne manqua plus jamais de rien.
+"""
+
+# =====================================================================
+[[tests]]
+id = "f1-f2"
+kind = "Devoir"
+term = 2
+title = "Devoir n° 1 — 2e trimestre"
+duration = "1 heure"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+Un Chat gourmand vit un Pigeon qui buvait au bord d'un bassin.
+« Bonjour, cher ami ! dit le Chat d'une voix douce. Approche-toi, je veux te dire un secret.
+— Je t'entends très bien d'ici, répondit le Pigeon.
+— Viens plus près, insista le Chat, c'est un grand secret !
+— Ton secret, je le connais, répliqua le Pigeon en s'envolant : tu as faim ! »
+
+**Morale :** Méfie-toi des belles paroles de celui qui veut te tromper.
+
+## Compréhension
+- Quels sont les personnages de cette fable ? **(1 pt)**
+- Que veut le Chat ? **(1,5 pt)**
+- Pourquoi le Pigeon refuse-t-il de s'approcher ? **(1,5 pt)**
+- Recopie la morale et explique-la. **(2 pts)**
+- Quel défaut représente le Chat ? **(1 pt)**
+"""
+solution = """
+- Le Chat et le Pigeon. **(1 pt)**
+- Il veut attirer le Pigeon près de lui pour le manger. **(1,5 pt)**
+- Parce qu'il a compris la ruse du Chat (il sait que le Chat a faim). **(1,5 pt)**
+- « Méfie-toi des belles paroles de celui qui veut te tromper » : il ne faut pas croire les flatteurs qui cachent de mauvaises intentions. **(2 pts)**
+- La ruse / l'hypocrisie (la gourmandise). **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Relève trois verbes introducteurs. **(1,5 pt)**
+- À quoi servent les tirets (—) dans le texte ? **(1 pt)**
+- Relève deux verbes à l'impératif. **(1 pt)**
+- Conjugue au présent : « Nous (finir) la fable. » ; « Ils (aller) au bassin. » **(1 pt)**
+- Récris en plaçant le verbe introducteur avant les paroles : « Je t'entends », répondit le Pigeon. **(1,5 pt)**
+"""
+solution = """
+- dit, répondit, insista (répliqua). **(1,5 pt)**
+- À montrer qu'un autre personnage prend la parole. **(1 pt)**
+- Approche-toi, Viens (Méfie-toi). **(1 pt)**
+- Nous **finissons** la fable. Ils **vont** au bassin. **(1 pt)**
+- Le Pigeon **répondit : «** Je t'entends. **»** **(1,5 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Écris une courte fable (6 à 8 lignes) avec un dialogue entre deux animaux. Termine par une morale au présent.
+"""
+solution = """
+**Grille :** structure de la fable (récit + morale) **(2 pts)** ; dialogue bien ponctué **(2 pts)** ; verbes introducteurs variés **(1,5 pt)** ; langue **(1,5 pt)**.
+
+**Exemple :** Un Coq se vantait devant les poules : « Je suis le plus fort de la ferme !
+— Alors, chasse le renard qui rôde la nuit, proposa une vieille Poule.
+— Euh… demain, peut-être », bégaya le Coq.
+La nuit venue, c'est le Chien qui chassa le renard, sans rien dire.
+**Morale :** Ceux qui parlent beaucoup agissent peu.
+"""
+
+# =====================================================================
+[[tests]]
+id = "f1-c2"
+kind = "Composition"
+term = 2
+title = "Composition du 2e trimestre"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+**Il vaut mieux être utile que beau.**
+
+Dans un jardin, une Rose se moquait d'un Chou. « Regarde mes pétales rouges et mon parfum ! disait-elle. Toi, tu es vert, rond et sans odeur. »
+Le Chou ne répondit rien. L'automne arriva. La Rose perdit ses pétales et se fana. Un jour, la jardinière passa avec son panier.
+« Ce Chou est magnifique ! s'écria-t-elle. Avec lui, je vais préparer une bonne soupe pour mes enfants. »
+La Rose, triste et sèche, comprit enfin sa leçon.
+
+## Compréhension
+- Quel est le type de ce texte ? Justifie par deux indices. **(2 pts)**
+- De quoi la Rose est-elle fière ? **(1 pt)**
+- Que se passe-t-il à l'automne ? **(1 pt)**
+- Où est placée la morale ? Explique-la. **(2 pts)**
+- Quel personnage a raison à la fin ? **(1 pt)**
+"""
+solution = """
+- Une **fable** : des personnages qui parlent (une rose, un chou) et une morale. **(2 pts)**
+- De ses pétales rouges et de son parfum. **(1 pt)**
+- La Rose perd ses pétales et se fane ; la jardinière choisit le Chou pour la soupe. **(1 pt)**
+- Au début. Être utile aux autres a plus de valeur que la beauté. **(2 pts)**
+- Le Chou. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Remplace les mots en gras par un pronom personnel : « **La Rose et le Chou** vivaient dans le jardin. » **(1 pt)**
+- Complète par a / à ou et / est : « Le Chou … vert … rond. La jardinière … un panier. Elle va … la cuisine. » **(2 pts)**
+- Conjugue à l'impératif (tu) : « (regarder) mes pétales ! » ; « (être) modeste ! » **(1 pt)**
+- Relève un verbe introducteur avec sujet inversé. **(1 pt)**
+- Écris la phrase « Tu es vert » à la forme négative. **(1 pt)**
+"""
+solution = """
+- **Ils** vivaient dans le jardin. **(1 pt)**
+- Le Chou **est** vert **et** rond. La jardinière **a** un panier. Elle va **à** la cuisine. **(2 pts)**
+- **Regarde** mes pétales ! **Sois** modeste ! **(1 pt)**
+- « s'écria-t-elle ». **(1 pt)**
+- Tu **n'**es **pas** vert. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Écris une fable (8 à 10 lignes) qui illustre la morale : « **L'union fait la force.** »
+- Utilise un dialogue.
+- Évite les répétitions grâce aux pronoms.
+"""
+solution = """
+**Grille :** pertinence par rapport à la morale **(2 pts)** ; dialogue **(2 pts)** ; pronoms et cohérence **(1,5 pt)** ; langue **(1,5 pt)**.
+
+**Exemple :** Un gros rocher bloquait l'entrée de la fourmilière. Une Fourmi essaya de le pousser, mais elle n'y arriva pas. « Je suis trop faible ! » soupira-t-elle. Une deuxième Fourmi s'approcha : « Poussons ensemble ! » Bientôt, toutes les fourmis vinrent les aider. Elles poussèrent en même temps, et le rocher roula enfin sur le côté. « Seules, nous ne pouvions rien ; ensemble, nous avons réussi », dit la reine.
+**Morale :** L'union fait la force.
+"""
+
+# =====================================================================
+[[tests]]
+id = "f1-f3"
+kind = "Devoir"
+term = 3
+title = "Devoir n° 1 — 3e trimestre"
+duration = "1 heure"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+On raconte qu'autrefois, la mer n'était pas salée. Ses eaux étaient douces comme celles d'une source. Un jour, un marin avare trouva un moulin magique qui fabriquait tout ce qu'on lui demandait. Il le mit sur son bateau et lui ordonna : « Fais du sel ! » Le moulin se mit à tourner, et le sel coula, coula… Le marin ne connaissait pas le mot pour l'arrêter. Le bateau, trop lourd, coula au fond de l'eau. Depuis, le moulin tourne toujours, et la mer est salée.
+
+## Compréhension
+- Quel est le type de ce texte ? Relève l'expression qui le montre. **(1,5 pt)**
+- Comment était la mer autrefois ? **(1 pt)**
+- Relève l'objet merveilleux. **(1 pt)**
+- Pourquoi le bateau a-t-il coulé ? **(1,5 pt)**
+- Qu'explique ce texte ? **(2 pts)**
+"""
+solution = """
+- Une légende : « On raconte qu'autrefois ». **(1,5 pt)**
+- Ses eaux étaient douces comme celles d'une source. **(1 pt)**
+- Le moulin magique. **(1 pt)**
+- Parce que le moulin a fabriqué trop de sel et que le marin ne savait pas l'arrêter : le bateau était trop lourd. **(1,5 pt)**
+- Pourquoi l'eau de la mer est salée. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Relève un CC de temps et un CC de lieu. **(1,5 pt)**
+- Relève un verbe à l'imparfait et dis à quoi il sert ici. **(1,5 pt)**
+- Complète par ce, cet, cette ou ces : … moulin – … eau – … bateaux. **(1,5 pt)**
+- Relève un déterminant possessif. **(0,5 pt)**
+- Trouve deux mots du champ lexical de la mer. **(1 pt)**
+"""
+solution = """
+- CC de temps : autrefois (un jour, depuis) ; CC de lieu : sur son bateau (au fond de l'eau). **(1,5 pt)**
+- « était » (étaient, connaissait) : il sert à décrire la situation de départ. **(1,5 pt)**
+- **ce** moulin – **cette** eau – **ces** bateaux. **(1,5 pt)**
+- **son** (bateau) / **Ses** (eaux). **(0,5 pt)**
+- marin, bateau (eaux, sel). **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Écris une légende de 6 à 8 lignes qui explique pourquoi le chameau a une bosse.
+- Commence par une formule de la légende.
+- Utilise un élément merveilleux.
+- Emploie l'imparfait et le passé simple.
+"""
+solution = """
+**Grille :** caractéristiques de la légende **(2 pts)** ; merveilleux **(1,5 pt)** ; temps du récit **(1,5 pt)** ; langue **(2 pts)**.
+
+**Exemple :** Selon une vieille légende, le chameau avait autrefois le dos tout plat. Il traversait le désert avec les caravanes et souffrait beaucoup de la soif. Un jour, il rencontra un génie du sable. Le chameau partagea avec lui sa dernière goutte d'eau. Pour le remercier, le génie lui offrit une réserve magique sur le dos. Depuis ce jour, le chameau porte une bosse et peut marcher longtemps sans boire.
+"""
+
+# =====================================================================
+[[tests]]
+id = "f1-c3"
+kind = "Composition"
+term = 3
+title = "Composition du 3e trimestre"
+duration = "1 h 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Texte
+Les anciens d'El Oued racontent qu'il y a très longtemps, la ville n'avait pas de coupoles sur ses maisons. Les toits étaient plats, et l'été, la chaleur entrait partout. Un vieux maçon sage observait chaque soir le ciel étoilé. Une nuit, il rêva qu'une colombe blanche se posait sur sa maison, les ailes ouvertes en forme de dôme. Au réveil, il construisit un toit rond comme les ailes de la colombe. La maison devint fraîche ! Tous les habitants l'imitèrent. Depuis, on appelle El Oued « la ville aux mille coupoles ».
+
+## Compréhension
+- Où se passe cette légende ? **(1 pt)**
+- Quel était le problème des habitants ? **(1 pt)**
+- Comment le maçon a-t-il trouvé la solution ? **(1,5 pt)**
+- Relève un élément réel et un élément merveilleux. **(2 pts)**
+- Qu'explique cette légende ? **(1,5 pt)**
+"""
+solution = """
+- À El Oued. **(1 pt)**
+- Les toits étaient plats et la chaleur entrait partout. **(1 pt)**
+- Il a rêvé d'une colombe aux ailes ouvertes en forme de dôme, puis il a construit un toit rond. **(1,5 pt)**
+- Réel : la ville d'El Oued, les coupoles, la chaleur ; merveilleux : le rêve de la colombe qui inspire le maçon. **(2 pts)**
+- L'origine des coupoles d'El Oued et de son surnom « la ville aux mille coupoles ». **(1,5 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Fonctionnement de la langue
+- Relève une expansion du nom de chaque type : adjectif, complément du nom. **(1 pt)**
+- Complète par son / sont et on / ont : « Les maisons … fraîches. Le maçon montre … plan. … dit que les habitants … aimé l'idée. » **(2 pts)**
+- Imparfait ou passé simple ? Justifie : « Le maçon **observait** le ciel » / « il **construisit** un toit ». **(2 pts)**
+- Relève une proposition relative ou forme-en une avec « maçon ». **(1 pt)**
+"""
+solution = """
+- Adjectif : sage (blanche, rond, fraîche) ; complément du nom : d'El Oued / aux mille coupoles. **(1 pt)**
+- Les maisons **sont** fraîches. Le maçon montre **son** plan. **On** dit que les habitants **ont** aimé l'idée. **(2 pts)**
+- **observait** : imparfait, habitude (chaque soir) ; **construisit** : passé simple, action principale et brève. **(2 pts)**
+- Exemple : un maçon **qui observait le ciel**. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Production écrite
+Pour l'exposition de fin d'année, écris une légende (8 à 10 lignes) qui explique l'origine d'un lieu de ta wilaya.
+- Utilise une formule de transmission orale.
+- Introduis un personnage merveilleux.
+- Utilise des CC de temps et de lieu et des expansions du nom.
+"""
+solution = """
+**Grille :** caractéristiques de la légende **(2 pts)** ; lieu réel et merveilleux **(1,5 pt)** ; CC et expansions **(1,5 pt)** ; langue et présentation **(2 pts)**.
+
+**Exemple :** Ma grand-mère raconte qu'autrefois, près de notre ville, il y avait une grande plaine sans arbres. Une nuit de printemps, une fée aux cheveux verts traversa la plaine. Elle était triste de voir la terre si nue. Elle sema des graines magiques qui brillaient comme des étoiles. Au matin, une forêt immense couvrait la plaine. Depuis ce jour, on l'appelle « la forêt de la fée », et les enfants qui y entrent parlent à voix basse pour ne pas la réveiller.
+"""

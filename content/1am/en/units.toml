@@ -1,0 +1,1395 @@
+# English — Middle School Year One (1AM)
+# Original content (texts and exercises written for this app), organised following the five
+# sequences of the 2nd-generation syllabus. Texts are not taken from the textbook.
+
+# =====================================================================
+[[units]]
+id = "e1-u1"
+title = "Me and my friends"
+domain = "Sequence 1"
+term = 1
+ready = true
+
+[[units.lessons]]
+id = "e1-u1-l1"
+title = "Reading: Meet Amine and Lina"
+body = """
+## Dialogue
+**Amine:** Hello! My name is Amine. What's your name?
+**Lina:** Hi, Amine! I'm Lina. Nice to meet you.
+**Amine:** Nice to meet you too. How old are you, Lina?
+**Lina:** I'm eleven years old. And you?
+**Amine:** I'm twelve. Where are you from?
+**Lina:** I'm from Oran. And you?
+**Amine:** I'm from Sétif. This is my friend Yacine. He is from Algiers.
+**Yacine:** Hello, Lina! Welcome to our school.
+**Lina:** Thank you! Goodbye, see you later!
+
+## Useful expressions
+- **Greeting** (التحية): Hello! / Hi! / Good morning. / Good afternoon. / Good evening.
+- **Introducing yourself** (التعريف بالنفس): My name is… / I'm… / I'm from… / I'm … years old.
+- **Asking**: What's your name? / How old are you? / Where are you from? / How are you? — I'm fine, thank you.
+- **Leaving** (التوديع): Goodbye! / Bye! / See you later! / Good night.
+
+> We use **Good morning** before 12 o'clock, **Good afternoon** after 12, and **Good evening** in the evening. **Good night** is for going to bed.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Read the dialogue and answer:
+- How old is Lina?
+- Where is Amine from?
+- Who is Yacine?
+"""
+solution = """
+- She is eleven years old.
+- He is from Sétif.
+- He is Amine's friend. He is from Algiers.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Complete the dialogue:
+**A:** Good morning! … name is Sara. What's … name?
+**B:** … Karim. Nice to … you.
+**A:** Nice to meet you … . … old are you?
+**B:** I'm twelve … old.
+"""
+solution = """
+**A:** Good morning! **My** name is Sara. What's **your** name?
+**B:** **I'm** Karim. Nice to **meet** you.
+**A:** Nice to meet you **too**. **How** old are you?
+**B:** I'm twelve **years** old.
+"""
+
+[[units.lessons]]
+id = "e1-u1-l2"
+title = "Grammar: the verb “to be” and subject pronouns"
+body = """
+## Look
+- **I am** (I'm) Lina.
+- **You are** (you're) my friend.
+- **He is** (he's) from Algiers. **She is** (she's) eleven.
+- **It is** (it's) a cat.
+- **We are** (we're) pupils. **They are** (they're) happy.
+
+## Rule
+> The verb **to be** (فعل الكينونة) has three forms in the present: **am, is, are**.
+> - **I** → am
+> - **he, she, it** → is
+> - **you, we, they** → are
+
+## Negative and questions
+- Negative: I'm **not** tired. She **isn't** (is not) from Oran. They **aren't** (are not) late.
+- Question: **Are** you twelve? — Yes, I am. / No, I'm not.
+- **Is** he your friend? — Yes, he is. / No, he isn't.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Fill in with **am, is** or **are**:
+- I … from Batna.
+- Lina … my classmate.
+- We … in the first year.
+- Amine and Yacine … friends.
+"""
+solution = """
+- I **am** from Batna.
+- Lina **is** my classmate.
+- We **are** in the first year.
+- Amine and Yacine **are** friends.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Make these sentences negative, then ask a question:
+- She is twelve.
+- They are from Tlemcen.
+"""
+solution = """
+- She **isn't** twelve. → **Is she** twelve?
+- They **aren't** from Tlemcen. → **Are they** from Tlemcen?
+"""
+
+[[units.lessons]]
+id = "e1-u1-l3"
+title = "Vocabulary: numbers and age"
+body = """
+## Numbers 1–20
+1 one – 2 two – 3 three – 4 four – 5 five – 6 six – 7 seven – 8 eight – 9 nine – 10 ten
+11 eleven – 12 twelve – 13 thirteen – 14 fourteen – 15 fifteen – 16 sixteen – 17 seventeen – 18 eighteen – 19 nineteen – 20 twenty
+
+## Tens
+30 thirty – 40 forty – 50 fifty – 60 sixty – 70 seventy – 80 eighty – 90 ninety – 100 one hundred
+> For 21–99 we use a hyphen (-): 21 **twenty-one**, 35 **thirty-five**, 99 **ninety-nine**.
+
+## Talking about age
+- How old are you? — I'm **twelve** (years old).
+- How old is your brother? — He's **sixteen**.
+> Careful: we say **I am 12**, not « I have 12 ».
+
+## Telephone numbers
+We say each digit: 0 6 6 1 … → “oh-six-six-one…”.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Write these numbers in letters: **14 – 30 – 47 – 19 – 88 – 100**.
+"""
+solution = """
+fourteen – thirty – forty-seven – nineteen – eighty-eight – one hundred.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Answer in full sentences:
+- How old are you?
+- How old is your father / mother? (choose one)
+- What is 15 + 5? (write the answer in letters)
+"""
+solution = """
+- **Example:** I'm twelve years old.
+- **Example:** My father is forty-five years old.
+- Fifteen plus five is **twenty**.
+"""
+
+[[units.lessons]]
+id = "e1-u1-l4"
+title = "The alphabet and capital letters"
+body = """
+## The English alphabet (26 letters)
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+
+## Spelling a name
+- How do you spell your name? — **L-I-N-A**.
+- Be careful with: **A** /eɪ/, **E** /iː/, **I** /aɪ/, **G** /dʒiː/, **J** /dʒeɪ/, **Y** /waɪ/.
+
+## Capital letters (الحروف الكبيرة)
+> We use a **capital letter** for:
+> - the first word of a sentence: **My** name is Sami.
+> - names of people and places: **Lina**, **Algeria**, **Oran**.
+> - the pronoun **I**: Sami and **I** are friends.
+> - days and months: **Monday**, **May**.
+> - nationalities and languages: **Algerian**, **Arabic**, **English**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Put the letters in alphabetical order: **D – A – M – B – Z – K**.
+"""
+solution = """
+A – B – D – K – M – Z
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Rewrite with capital letters where necessary:
+« my name is yacine. i am from algiers. my friend sara is algerian too. »
+"""
+solution = """
+« **M**y name is **Y**acine. **I** am from **A**lgiers. **M**y friend **S**ara is **A**lgerian too. »
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Choose the correct answer: “What's your name?”"
+choices = ["My name is Lina.", "I'm eleven.", "I'm from Oran.", "I'm fine."]
+answer = 0
+explain = "“What's your name?” asks for the name."
+
+[[units.questions]]
+kind = "mcq"
+q = "“How old are you?” — “…”"
+choices = ["I'm twelve.", "I have twelve.", "I'm Algerian.", "Fine, thanks."]
+answer = 0
+explain = "We use the verb to be for age: I'm twelve."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “She … my friend.”"
+choices = ["is", "am", "are", "be"]
+answer = 0
+explain = "he / she / it → is."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “They … from Annaba.”"
+choices = ["are", "is", "am", "be"]
+answer = 0
+explain = "you / we / they → are."
+
+[[units.questions]]
+kind = "mcq"
+q = "“45” in letters is:"
+choices = ["forty-five", "fourty-five", "fifty-four", "forty five teen"]
+answer = 0
+explain = "forty (no u) + hyphen + five."
+
+[[units.questions]]
+kind = "mcq"
+q = "Which greeting do we use at 3 p.m.?"
+choices = ["Good afternoon", "Good morning", "Good night", "Good evening"]
+answer = 0
+explain = "Good afternoon is used after 12 o'clock."
+
+[[units.questions]]
+kind = "tf"
+q = "We write the pronoun “I” with a capital letter."
+answer = true
+explain = "Always: Sami and I are friends."
+
+[[units.questions]]
+kind = "tf"
+q = "“Good night” is used when we meet someone in the evening."
+answer = false
+explain = "We say Good evening when we meet; Good night when we go to bed or leave at night."
+
+[[units.questions]]
+kind = "tf"
+q = "The negative of “He is happy” is “He isn't happy.”"
+answer = true
+explain = "is not = isn't."
+
+[[units.questions]]
+kind = "mcq"
+q = "How many letters are in the English alphabet?"
+choices = ["26", "28", "24", "30"]
+answer = 0
+explain = "The English alphabet has 26 letters."
+
+[units.integration]
+level = 3
+statement = """
+**Situation:** A new pupil from another country joins your class. Write a short paragraph (5–6 lines) to **introduce yourself** to him/her.
+- Say your name, age and town.
+- Introduce one friend (name, age, town).
+- Use the verb “to be” (am, is, are) and capital letters correctly.
+"""
+solution = """
+**Example:**
+Hello! My name is Rania. I am twelve years old. I am from Béjaïa, in Algeria. I am a pupil in the first year at El Amir Abdelkader middle school. This is my best friend Meriem. She is eleven and she is from Béjaïa too. We are very happy to meet you. Welcome to our school!
+"""
+
+# =====================================================================
+[[units]]
+id = "e1-u2"
+title = "Me and my family"
+domain = "Sequence 2"
+term = 1
+ready = true
+
+[[units.lessons]]
+id = "e1-u2-l1"
+title = "Reading: Sami's family"
+body = """
+## Text
+Hi! I'm Sami. I'm twelve and I live in Constantine with my family. There are five people in my family.
+
+My father's name is Ahmed. He is a teacher. He is tall and kind. My mother, Nadia, is a doctor. She has got long black hair and brown eyes. I have got a sister and a brother. My sister, Amel, is fifteen. She is clever and funny. My little brother, Adam, is five. He has got a red bicycle.
+
+My grandparents live in a village near Jijel. We visit them every summer. I love my family!
+
+## Vocabulary
+- **father** (أب) – **mother** (أم) – **parents** (الوالدان)
+- **brother** (أخ) – **sister** (أخت)
+- **grandfather** (جد) – **grandmother** (جدة) – **grandparents**
+- **uncle** (عم/خال) – **aunt** (عمة/خالة) – **cousin** (ابن العم…)
+- **tall** (طويل) ≠ **short** (قصير) – **kind** (لطيف) – **clever** (ذكي) – **funny** (مضحك)
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Answer the questions:
+- How many people are there in Sami's family?
+- What is his father's job?
+- How old is Amel?
+- Where do his grandparents live?
+"""
+solution = """
+- There are five people.
+- He is a teacher.
+- She is fifteen.
+- They live in a village near Jijel.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+True or false? Correct the false sentences.
+- Sami's mother is a teacher.
+- Adam is Sami's little brother.
+- Sami's sister is funny.
+"""
+solution = """
+- **False.** Sami's mother is a **doctor**.
+- **True.**
+- **True.** (She is clever and funny.)
+"""
+
+[[units.lessons]]
+id = "e1-u2-l2"
+title = "Grammar: possessive adjectives and 's"
+body = """
+## Look
+- **My** name is Sami. **His** sister is Amel. **Her** name is Nadia.
+
+## Rule
+> **Possessive adjectives** (صفات الملكية) come **before a noun**:
+> - I → **my** — you → **your** — he → **his** — she → **her** — it → **its**
+> - we → **our** — they → **their**
+
+## The possessive 's
+> To show that something belongs to someone, we add **'s** to the name: **Sami's** father = the father of Sami.
+> - Amel**'s** bicycle, my mother**'s** car.
+> - With a plural noun ending in -s, we add only **'**: my parent**s'** house.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Fill in with a possessive adjective:
+- I have got a cat. … cat is white.
+- Amel has got a book. … book is new.
+- Adam has got a bike. … bike is red.
+- We live in Oran. … house is big.
+"""
+solution = """
+- **My** cat is white.
+- **Her** book is new.
+- **His** bike is red.
+- **Our** house is big.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Rewrite using **'s**:
+- the father of Lina
+- the bag of Karim
+- the car of my uncle
+"""
+solution = """
+- **Lina's** father
+- **Karim's** bag
+- **my uncle's** car
+"""
+
+[[units.lessons]]
+id = "e1-u2-l3"
+title = "Grammar: “have got” / “has got”"
+body = """
+## Look
+- I **have got** a sister. (I've got)
+- She **has got** long hair. (She's got)
+
+## Rule
+> We use **have got / has got** to talk about **possession** (الملكية), **family** and **physical description**.
+> - I, you, we, they → **have got**
+> - he, she, it → **has got**
+
+## Negative and questions
+- I **haven't got** a brother. She **hasn't got** a car.
+- **Have** you **got** a pet? — Yes, I have. / No, I haven't.
+- **Has** he **got** a bike? — Yes, he has. / No, he hasn't.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complete with **have got** or **has got**:
+- My mother … brown eyes.
+- We … two cousins.
+- Adam … a red bicycle.
+- I … a new schoolbag.
+"""
+solution = """
+- My mother **has got** brown eyes.
+- We **have got** two cousins.
+- Adam **has got** a red bicycle.
+- I **have got** a new schoolbag.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Ask questions and give short answers:
+- you / a brother (✔)
+- she / a computer (✘)
+"""
+solution = """
+- **Have you got** a brother? — Yes, I **have**.
+- **Has she got** a computer? — No, she **hasn't**.
+"""
+
+[[units.lessons]]
+id = "e1-u2-l4"
+title = "Describing people and jobs"
+body = """
+## Physical description
+- **Height**: tall – short – of medium height
+- **Build**: slim (نحيف) – fat
+- **Hair**: long – short – curly (مجعّد) – straight – black – brown – fair (أشقر)
+- **Eyes**: brown – blue – green – black
+
+## Personality
+kind – clever – funny – shy (خجول) – friendly (ودود) – lazy (كسول) – hard-working (مجتهد)
+
+## Jobs
+teacher – doctor – nurse (ممرض) – farmer (فلاح) – engineer – baker (خباز) – policeman – driver
+
+## Example
+My uncle is a **farmer**. He is **tall** and **slim**. He has got **short black hair** and **brown eyes**. He is **hard-working** and **kind**.
+
+> In English, the adjective comes **before** the noun: **long hair**, a **kind** man.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Find the opposite: **tall – long – lazy – fat – shy**.
+"""
+solution = """
+tall ≠ short ; long ≠ short ; lazy ≠ hard-working ; fat ≠ slim ; shy ≠ friendly (outgoing).
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Reorder the words to make correct sentences:
+- hair / she / got / has / curly / long
+- a / is / my / nurse / aunt
+"""
+solution = """
+- She has got long curly hair.
+- My aunt is a nurse.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "My mother's brother is my …"
+choices = ["uncle", "aunt", "cousin", "grandfather"]
+answer = 0
+explain = "The brother of your mother or father is your uncle."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “Sami has got a sister. … name is Amel.”"
+choices = ["Her", "His", "Its", "Their"]
+answer = 0
+explain = "The name belongs to the sister (she → her)."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “Adam has got a bike. … bike is red.”"
+choices = ["His", "Her", "My", "Our"]
+answer = 0
+explain = "he → his."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “She … got blue eyes.”"
+choices = ["has", "have", "is", "are"]
+answer = 0
+explain = "he / she / it → has got."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choose the correct sentence:"
+choices = ["Lina's father is a doctor.", "The father Lina is a doctor.", "Lina father's is a doctor.", "Father's Lina is a doctor."]
+answer = 0
+explain = "We add 's to the owner: Lina's father."
+
+[[units.questions]]
+kind = "mcq"
+q = "The opposite of “tall” is:"
+choices = ["short", "slim", "long", "fat"]
+answer = 0
+explain = "tall ≠ short."
+
+[[units.questions]]
+kind = "mcq"
+q = "A person who works in a hospital and helps doctors is a …"
+choices = ["nurse", "baker", "farmer", "driver"]
+answer = 0
+explain = "A nurse = ممرض(ة)."
+
+[[units.questions]]
+kind = "tf"
+q = "“Have you got a pet?” — “Yes, I have.” is correct."
+answer = true
+explain = "Short answer with have."
+
+[[units.questions]]
+kind = "tf"
+q = "In English we say “hair long”."
+answer = false
+explain = "The adjective comes before the noun: long hair."
+
+[[units.questions]]
+kind = "tf"
+q = "“our” is the possessive adjective of “we”."
+answer = true
+explain = "we → our."
+
+[units.integration]
+level = 3
+statement = """
+**Situation:** Your English pen friend asks you about your family. Write an e-mail (6–8 lines) to **describe your family**.
+- Say how many people there are in your family.
+- Describe two members (jobs, physical description, personality).
+- Use **have got / has got** and possessive adjectives.
+"""
+solution = """
+**Example:**
+Dear Tom,
+Thank you for your e-mail. Let me tell you about my family. There are four people in my family. My father is an engineer. He is tall and he has got short black hair. He is funny and kind. My mother is a nurse. Her eyes are green and she has got long brown hair. I have got one brother. His name is Walid and he is nine. He is shy but very clever. What about your family?
+Best wishes,
+Yasmine
+"""
+
+# =====================================================================
+[[units]]
+id = "e1-u3"
+title = "Me and my daily activities"
+domain = "Sequence 3"
+term = 2
+ready = true
+
+[[units.lessons]]
+id = "e1-u3-l1"
+title = "Reading: Lina's day"
+body = """
+## Text
+Lina is a pupil at a middle school in Oran. On school days, she gets up at half past six. She washes her face, gets dressed and has breakfast with her family. She usually eats bread, butter and jam, and she drinks a glass of milk.
+
+She goes to school on foot with her friend Sara. Classes start at eight o'clock. At noon, she has lunch at home. In the afternoon, she has two more classes.
+
+After school, Lina does her homework. Then she plays with her little brother or reads a book. She has dinner at half past seven and she watches TV for a short time. She goes to bed at nine o'clock. On Friday, she never goes to school: she visits her grandmother.
+
+## Daily activities
+get up (يستيقظ) – wash – get dressed (يرتدي ملابسه) – have breakfast / lunch / dinner – go to school – do homework – play – read – watch TV – go to bed
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Answer the questions:
+- What time does Lina get up?
+- How does she go to school?
+- What does she do after school?
+- What time does she go to bed?
+"""
+solution = """
+- She gets up at half past six.
+- She goes to school on foot.
+- She does her homework, then she plays with her brother or reads a book.
+- She goes to bed at nine o'clock.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Put Lina's activities in order:
+- a) She does her homework.
+- b) She has breakfast.
+- c) She goes to bed.
+- d) She gets up.
+- e) Classes start.
+"""
+solution = """
+d → b → e → a → c
+"""
+
+[[units.lessons]]
+id = "e1-u3-l2"
+title = "Grammar: the present simple"
+body = """
+## Look
+- I **get up** at six. You **go** to school.
+- She **gets up** at six. He **goes** to school.
+
+## Rule
+> We use the **present simple** for **habits** and **daily routines** (العادات اليومية).
+> With **he, she, it**, we add **-s** to the verb: play → plays, read → reads.
+
+## Spelling with he / she / it
+- verbs ending in **-o, -sh, -ch, -ss, -x** → add **-es**: go → goes, wash → washes, watch → watches.
+- consonant + **y** → **-ies**: study → studies. (but play → plays)
+- **have** → **has**.
+
+## Negative and questions
+- I **don't** (do not) watch TV. She **doesn't** (does not) watch TV.
+- **Do** you play football? — Yes, I do. / No, I don't.
+- **Does** she play football? — Yes, she does. / No, she doesn't.
+> After **doesn't** and **does**, the verb has **no -s**: She doesn't **play**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Put the verbs in the present simple:
+- Lina (have) breakfast at seven.
+- My brothers (play) football on Tuesday.
+- He (watch) TV in the evening.
+- She (study) English.
+"""
+solution = """
+- Lina **has** breakfast at seven.
+- My brothers **play** football on Tuesday.
+- He **watches** TV in the evening.
+- She **studies** English.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Make negative sentences and questions:
+- Sara goes to school by bus.
+- You get up early.
+"""
+solution = """
+- Sara **doesn't go** to school by bus. → **Does** Sara **go** to school by bus?
+- You **don't get up** early. → **Do** you **get up** early?
+"""
+
+[[units.lessons]]
+id = "e1-u3-l3"
+title = "Telling the time"
+body = """
+## Asking
+- What time is it? / What's the time?
+- What time do you get up? — **At** seven o'clock.
+
+## Saying the time
+- 7:00 → It's **seven o'clock**.
+- 7:15 → It's **a quarter past** seven.
+- 7:30 → It's **half past** seven.
+- 7:45 → It's **a quarter to** eight.
+- 7:10 → It's **ten past** seven.
+- 7:50 → It's **ten to** eight.
+> **past** = after the hour (minutes 1–30). **to** = before the next hour (minutes 31–59).
+
+## Simple way
+We can also read the numbers: 7:45 → “seven forty-five”.
+
+## a.m. / p.m.
+**a.m.** = in the morning (before 12). **p.m.** = in the afternoon or evening (after 12).
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Write the time in words: **8:00 – 9:30 – 10:15 – 4:45**.
+"""
+solution = """
+- It's eight o'clock.
+- It's half past nine.
+- It's a quarter past ten.
+- It's a quarter to five.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Answer about yourself:
+- What time do you get up on school days?
+- What time do your classes start?
+"""
+solution = """
+**Example:**
+- I get up at a quarter to seven.
+- My classes start at eight o'clock.
+"""
+
+[[units.lessons]]
+id = "e1-u3-l4"
+title = "Days of the week and adverbs of frequency"
+body = """
+## Days of the week
+Monday – Tuesday – Wednesday – Thursday – Friday – Saturday – Sunday
+> Days take a **capital letter** and the preposition **on**: **on** Monday, **on** Friday.
+
+## Prepositions of time
+- **at** + time: at 8 o'clock, at noon, at night.
+- **on** + day: on Sunday.
+- **in** + part of the day / month / season: in the morning, in May, in summer.
+
+## Adverbs of frequency (ظروف التكرار)
+**always** (100%) – **usually** – **often** – **sometimes** – **never** (0%)
+> They come **before** the main verb: She **always** gets up early.
+> But **after** the verb to be: He is **never** late.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Fill in with **at, on** or **in**:
+- I get up … six o'clock.
+- We have English … Monday.
+- She reads … the evening.
+- My birthday is … April.
+"""
+solution = """
+- I get up **at** six o'clock.
+- We have English **on** Monday.
+- She reads **in** the evening.
+- My birthday is **in** April.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Put the adverb in the correct place:
+- I go to bed late. (never)
+- Karim is happy. (always)
+- We play football on Friday. (usually)
+"""
+solution = """
+- I **never** go to bed late.
+- Karim is **always** happy.
+- We **usually** play football on Friday.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “She … breakfast at seven.”"
+choices = ["has", "have", "haves", "having"]
+answer = 0
+explain = "have → has with he / she / it."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “He … TV every evening.”"
+choices = ["watches", "watchs", "watch", "watching"]
+answer = 0
+explain = "Verbs ending in -ch take -es: watches."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choose the correct negative:"
+choices = ["She doesn't play tennis.", "She don't play tennis.", "She doesn't plays tennis.", "She not play tennis."]
+answer = 0
+explain = "he / she / it → doesn't + verb without -s."
+
+[[units.questions]]
+kind = "mcq"
+q = "7:30 is:"
+choices = ["half past seven", "half past eight", "a quarter past seven", "seven to thirty"]
+answer = 0
+explain = "30 minutes after seven = half past seven."
+
+[[units.questions]]
+kind = "mcq"
+q = "8:45 is:"
+choices = ["a quarter to nine", "a quarter past eight", "a quarter to eight", "half past eight"]
+answer = 0
+explain = "15 minutes before nine."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “We have Arabic … Sunday.”"
+choices = ["on", "in", "at", "by"]
+answer = 0
+explain = "on + day."
+
+[[units.questions]]
+kind = "mcq"
+q = "Which adverb means 0%?"
+choices = ["never", "always", "usually", "often"]
+answer = 0
+explain = "never = لا أبدًا."
+
+[[units.questions]]
+kind = "tf"
+q = "“He is always late.” — the adverb is in the correct place."
+answer = true
+explain = "Adverbs of frequency come after the verb to be."
+
+[[units.questions]]
+kind = "tf"
+q = "“Does she goes to school?” is correct."
+answer = false
+explain = "After does, no -s: Does she go to school?"
+
+[[units.questions]]
+kind = "tf"
+q = "We use the present simple for daily routines."
+answer = true
+explain = "Example: I get up at six every day."
+
+[units.integration]
+level = 3
+statement = """
+**Situation:** Your school magazine asks pupils to write about their **daily routine**. Write a paragraph (6–8 lines).
+- Say what you do and at what time (morning, afternoon, evening).
+- Use the present simple and at least three adverbs of frequency.
+- Use **at, on, in** correctly.
+"""
+solution = """
+**Example:**
+On school days, I always get up at half past six. I wash my face, get dressed and have breakfast with my family. I usually go to school by bus. My classes start at eight o'clock. At noon, I have lunch at the school canteen. In the afternoon, I often play football with my friends after school. In the evening, I do my homework and I sometimes watch cartoons. I go to bed at nine thirty. On Friday, I never get up early!
+"""
+
+# =====================================================================
+[[units]]
+id = "e1-u4"
+title = "Me and my school"
+domain = "Sequence 4"
+term = 2
+ready = true
+
+[[units.lessons]]
+id = "e1-u4-l1"
+title = "Reading: Welcome to my school"
+body = """
+## Text
+My name is Karim and I'm a pupil at Ibn Khaldoun Middle School in Médéa. My school is big and clean. There are twenty classrooms, a library, a science lab and a computer room. There is a big playground with trees and a football pitch.
+
+My favourite subject is science. I also like English and maths. I don't like history very much because there are a lot of dates! My English teacher is Mrs. Benali. She is very kind and she always helps us.
+
+In my classroom, there are thirty pupils. My desk is next to the window, and my friend Rayan sits behind me. On the wall, there is a map of Algeria and a big calendar.
+
+## Vocabulary
+- **Places**: classroom (قسم) – library (مكتبة) – science lab (مخبر) – playground (ساحة) – canteen (مطعم) – headmaster's office (مكتب المدير)
+- **Subjects**: Arabic – French – English – maths – science – physics – history – geography – Islamic education – civic education – art – music – sport (P.E.) – computer science
+- **Objects**: desk – chair – board – schoolbag – pen – pencil – rubber (eraser) – ruler – book – copybook
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Answer the questions:
+- Where is Karim's school?
+- What is his favourite subject?
+- Why doesn't he like history?
+- How many pupils are there in his classroom?
+"""
+solution = """
+- It is in Médéa.
+- His favourite subject is science.
+- Because there are a lot of dates.
+- There are thirty pupils.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Classify these words into **places**, **subjects** and **objects**:
+library – ruler – geography – canteen – board – maths – playground – rubber – physics
+"""
+solution = """
+- **Places**: library, canteen, playground.
+- **Subjects**: geography, maths, physics.
+- **Objects**: ruler, board, rubber.
+"""
+
+[[units.lessons]]
+id = "e1-u4-l2"
+title = "Grammar: there is / there are"
+body = """
+## Look
+- **There is** a library in my school.
+- **There are** twenty classrooms.
+
+## Rule
+> We use **there is** (there's) + a **singular** noun, and **there are** + a **plural** noun, to say that something **exists** in a place (يوجد / توجد).
+
+## Negative and questions
+- **There isn't** a swimming pool. **There aren't** any computers in my classroom.
+- **Is there** a canteen? — Yes, there is. / No, there isn't.
+- **Are there** any trees? — Yes, there are. / No, there aren't.
+- **How many** pupils **are there**? — There are thirty.
+
+> We use **any** in negative sentences and questions with plural nouns.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Fill in with **there is** or **there are**:
+- … a big board in my classroom.
+- … two windows.
+- … a map on the wall.
+- … many books in the library.
+"""
+solution = """
+- **There is** a big board in my classroom.
+- **There are** two windows.
+- **There is** a map on the wall.
+- **There are** many books in the library.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Ask questions with **Is there / Are there** and answer about your school:
+- a library
+- computers
+- a swimming pool
+"""
+solution = """
+**Example:**
+- **Is there** a library? — Yes, **there is**.
+- **Are there** any computers? — Yes, **there are**.
+- **Is there** a swimming pool? — No, **there isn't**.
+"""
+
+[[units.lessons]]
+id = "e1-u4-l3"
+title = "Prepositions of place"
+body = """
+## Prepositions
+- **in** (في / داخل): The pen is **in** the schoolbag.
+- **on** (على): The book is **on** the desk.
+- **under** (تحت): The cat is **under** the chair.
+- **next to** (بجانب): My desk is **next to** the window.
+- **behind** (خلف): Rayan sits **behind** me.
+- **in front of** (أمام): The teacher stands **in front of** the board.
+- **between** (بين): The library is **between** the lab and the canteen.
+- **opposite** (مقابل): The school is **opposite** the post office.
+
+## Asking where
+- **Where is** my ruler? — It's **under** your copybook.
+- **Where are** the pupils? — They're **in** the playground.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complete with the right preposition:
+- The board is … the wall.
+- The pupils are … the classroom.
+- The teacher's desk is … the board. (أمام)
+- The bag is … the desk. (تحت)
+"""
+solution = """
+- The board is **on** the wall.
+- The pupils are **in** the classroom.
+- The teacher's desk is **in front of** the board.
+- The bag is **under** the desk.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Describe the position of three objects in your classroom, using three different prepositions.
+"""
+solution = """
+**Example:**
+- The map is **on** the wall, **next to** the board.
+- My schoolbag is **under** my chair.
+- The bin is **behind** the door.
+"""
+
+[[units.lessons]]
+id = "e1-u4-l4"
+title = "Likes and dislikes; the school timetable"
+body = """
+## Expressing likes and dislikes
+- I **love** science. ❤❤
+- I **like** English. ❤
+- I **don't like** history. ✘
+- I **hate** homework on Friday! ✘✘
+> After like / love / hate we can use a noun or a verb + **-ing**: I like **reading**. She loves **drawing**.
+
+## Asking
+- **What's your favourite subject?** — My favourite subject is maths.
+- **Do you like** sport? — Yes, I do. / No, I don't.
+- **Why?** — **Because** it's interesting / easy / fun / difficult / boring.
+
+## Reading a timetable
+**Sunday:** 8:00 Arabic – 9:00 Maths – 10:00 English
+
+→ On Sunday, at nine o'clock, we have **maths**.
+→ What do we have at ten? — We have **English**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complete with **like / likes / don't like / doesn't like**:
+- I … maths because it is interesting. (✔)
+- Rayan … sport. (✔)
+- My sister … geography. (✘)
+- We … long homework. (✘)
+"""
+solution = """
+- I **like** maths because it is interesting.
+- Rayan **likes** sport.
+- My sister **doesn't like** geography.
+- We **don't like** long homework.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Write three sentences about your school subjects: one you love, one you like, one you don't like. Give a reason with **because**.
+"""
+solution = """
+**Example:**
+- I love science because I like experiments.
+- I like English because it is fun.
+- I don't like physics because it is difficult for me.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “… a library in my school.”"
+choices = ["There is", "There are", "It are", "They is"]
+answer = 0
+explain = "there is + singular noun."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “… thirty pupils in my class.”"
+choices = ["There are", "There is", "Is there", "They are is"]
+answer = 0
+explain = "there are + plural noun."
+
+[[units.questions]]
+kind = "mcq"
+q = "“The cat is … the chair.” (تحت)"
+choices = ["under", "on", "behind", "between"]
+answer = 0
+explain = "under = تحت."
+
+[[units.questions]]
+kind = "mcq"
+q = "“The library is … the lab and the canteen.”"
+choices = ["between", "next", "under", "opposite of"]
+answer = 0
+explain = "between … and … = بين … و…"
+
+[[units.questions]]
+kind = "mcq"
+q = "A place where we borrow and read books is a …"
+choices = ["library", "canteen", "playground", "laboratory"]
+answer = 0
+explain = "library = مكتبة."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choose the correct sentence:"
+choices = ["She likes drawing.", "She like drawing.", "She likes draw.", "She liking drawing."]
+answer = 0
+explain = "she → likes + verb-ing."
+
+[[units.questions]]
+kind = "mcq"
+q = "“Are there any computers?” — “No, …”"
+choices = ["there aren't", "there isn't", "they not", "there are"]
+answer = 0
+explain = "Short negative answer with plural: No, there aren't."
+
+[[units.questions]]
+kind = "tf"
+q = "“Physics” is a school subject."
+answer = true
+explain = "physics = الفيزياء."
+
+[[units.questions]]
+kind = "tf"
+q = "We say “There are a map on the wall.”"
+answer = false
+explain = "a map is singular: There is a map on the wall."
+
+[[units.questions]]
+kind = "tf"
+q = "“in front of” means أمام."
+answer = true
+explain = "The teacher stands in front of the board."
+
+[units.integration]
+level = 3
+statement = """
+**Situation:** A pupil from Tunisia wants to know about your school. Write a short description (6–8 lines).
+- Use **there is / there are** to describe the places.
+- Use two prepositions of place.
+- Talk about your favourite subject and say why.
+"""
+solution = """
+**Example:**
+My school is in the centre of my town. It is not very big, but it is beautiful. There are sixteen classrooms, a library and a science lab. There is a small canteen next to the playground, and there are many trees in front of the main building. My classroom is on the first floor, opposite the library. My favourite subject is English because it is fun and our teacher is very friendly. I also like computer science. I love my school!
+"""
+
+# =====================================================================
+[[units]]
+id = "e1-u5"
+title = "Me, my country and the world"
+domain = "Sequence 5"
+term = 3
+ready = true
+
+[[units.lessons]]
+id = "e1-u5-l1"
+title = "Reading: Algeria, my country"
+body = """
+## Text
+Algeria is in North Africa. It is the biggest country in Africa. Its capital is Algiers. People in Algeria speak Arabic and Tamazight, and many people also speak French and English.
+
+Algeria has got many beautiful places. In the north, there is the Mediterranean Sea and long sandy beaches. There are green mountains like the Djurdjura. In the south, there is the Sahara desert with its golden dunes and the Hoggar mountains.
+
+The Algerian flag is green and white with a red star and a red crescent. Algerian people are friendly and welcoming. They love couscous, and they celebrate Independence Day on the 5th of July.
+
+## Vocabulary
+- **country** (بلد) – **capital** (عاصمة) – **flag** (علم) – **desert** (صحراء) – **sea** (بحر) – **mountain** (جبل) – **beach** (شاطئ)
+- **north** (شمال) – **south** (جنوب) – **east** (شرق) – **west** (غرب)
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Answer the questions:
+- Where is Algeria?
+- What is its capital?
+- What languages do Algerians speak?
+- What are the colours of the flag?
+"""
+solution = """
+- It is in North Africa.
+- Its capital is Algiers.
+- Arabic and Tamazight (and many people also speak French and English).
+- Green, white and red.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Find in the text:
+- a mountain in the north
+- a place in the south
+- the date of Independence Day
+"""
+solution = """
+- The Djurdjura.
+- The Sahara desert (the Hoggar mountains).
+- The 5th of July.
+"""
+
+[[units.lessons]]
+id = "e1-u5-l2"
+title = "Countries, nationalities and languages"
+body = """
+## Learn
+**Country → Nationality → Language**
+- Algeria → Algerian → Arabic, Tamazight
+- Tunisia → Tunisian → Arabic
+- Egypt → Egyptian → Arabic
+- France → French → French
+- Britain (the UK) → British → English
+- the USA → American → English
+- Spain → Spanish → Spanish
+- China → Chinese → Chinese
+
+## Asking and answering
+- **Where are you from?** — I'm from Algeria. I'm **Algerian**.
+- **What language do they speak in Spain?** — They speak **Spanish**.
+
+> Countries, nationalities and languages always take a **capital letter**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Complete:
+- Tom is from Britain. He is … .
+- Mei is from China. She speaks … .
+- Ali is from Tunisia. He is … .
+- Maria is from Spain. She is … .
+"""
+solution = """
+- He is **British**.
+- She speaks **Chinese**.
+- He is **Tunisian**.
+- She is **Spanish**.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Correct the mistakes:
+- « He is from america. He is american. »
+- « They speak french in France. »
+"""
+solution = """
+- He is from **America** (the USA). He is **American**.
+- They speak **French** in France.
+"""
+
+[[units.lessons]]
+id = "e1-u5-l3"
+title = "Grammar: can / can't (ability)"
+body = """
+## Look
+- I **can** speak Arabic and English.
+- My brother **can't** (cannot) swim.
+
+## Rule
+> We use **can** to talk about **ability** (القدرة): what we are able to do.
+> **can** is the same with all persons: I can, he **can**, they can. (no -s!)
+> After **can**, the verb has **no to** and **no -s**: She can **play** (not « can plays »).
+
+## Questions
+- **Can** you ride a bike? — Yes, I **can**. / No, I **can't**.
+- What languages **can** you speak?
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Write sentences with **can** (✔) or **can't** (✘):
+- Lina / speak French (✔)
+- My grandfather / use a computer (✘)
+- We / play the guitar (✘)
+- A camel / walk in the desert for days (✔)
+"""
+solution = """
+- Lina **can** speak French.
+- My grandfather **can't** use a computer.
+- We **can't** play the guitar.
+- A camel **can** walk in the desert for days.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Correct the mistakes:
+- « She cans swim. »
+- « Can he to draw? »
+- « I can plays football. »
+"""
+solution = """
+- She **can** swim.
+- **Can** he **draw**?
+- I can **play** football.
+"""
+
+[[units.lessons]]
+id = "e1-u5-l4"
+title = "The plural of nouns and a / an"
+body = """
+## a / an
+> We use **a** before a **consonant sound**: **a** country, **a** desert, **a** university.
+> We use **an** before a **vowel sound** (a, e, i, o, u): **an** apple, **an** island, **an** hour.
+
+## Plural of nouns
+- General rule: add **-s** → a book → books ; a flag → flags ; a desert → deserts.
+- Nouns ending in **-s, -sh, -ch, -x, -o** → add **-es**: beach → beaches, box → boxes, tomato → tomatoes.
+- consonant + **y** → **-ies**: country → countries, city → cities. (but boy → boys)
+- **-f / -fe** → **-ves**: leaf → leaves, knife → knives.
+- Irregular: man → **men**, woman → **women**, child → **children**, foot → **feet**, tooth → **teeth**, person → **people**.
+"""
+
+[[units.lessons.exercises]]
+level = 1
+statement = """
+Put **a** or **an**: … orange – … mountain – … elephant – … flag – … hour.
+"""
+solution = """
+**an** orange – **a** mountain – **an** elephant – **a** flag – **an** hour.
+"""
+
+[[units.lessons.exercises]]
+level = 2
+statement = """
+Write the plural: **beach – country – child – leaf – boy – box**.
+"""
+solution = """
+beaches – countries – children – leaves – boys – boxes.
+"""
+
+[[units.questions]]
+kind = "mcq"
+q = "What is the capital of Algeria?"
+choices = ["Algiers", "Oran", "Constantine", "Tamanrasset"]
+answer = 0
+explain = "Algiers (الجزائر العاصمة) is the capital."
+
+[[units.questions]]
+kind = "mcq"
+q = "A person from Egypt is …"
+choices = ["Egyptian", "Egyptish", "Egypter", "Egyptese"]
+answer = 0
+explain = "Egypt → Egyptian."
+
+[[units.questions]]
+kind = "mcq"
+q = "They speak … in Spain."
+choices = ["Spanish", "Spain", "Spanian", "Spaniard"]
+answer = 0
+explain = "The language of Spain is Spanish."
+
+[[units.questions]]
+kind = "mcq"
+q = "Choose the correct sentence:"
+choices = ["He can swim.", "He cans swim.", "He can swims.", "He can to swim."]
+answer = 0
+explain = "can + verb without to and without -s."
+
+[[units.questions]]
+kind = "mcq"
+q = "“… you speak English?” — “Yes, I can.”"
+choices = ["Can", "Do", "Are", "Is"]
+answer = 0
+explain = "The short answer “I can” shows the question uses can."
+
+[[units.questions]]
+kind = "mcq"
+q = "Complete: “It's … island.”"
+choices = ["an", "a", "the an", "one an"]
+answer = 0
+explain = "island starts with a vowel sound: an island."
+
+[[units.questions]]
+kind = "mcq"
+q = "The plural of “child” is:"
+choices = ["children", "childs", "childes", "childrens"]
+answer = 0
+explain = "child → children (irregular)."
+
+[[units.questions]]
+kind = "mcq"
+q = "The plural of “city” is:"
+choices = ["cities", "citys", "cityes", "citis"]
+answer = 0
+explain = "consonant + y → -ies."
+
+[[units.questions]]
+kind = "tf"
+q = "Algeria is the biggest country in Africa."
+answer = true
+explain = "Algeria is the largest country in Africa by area."
+
+[[units.questions]]
+kind = "tf"
+q = "Nationalities in English start with a small letter: “algerian”."
+answer = false
+explain = "They take a capital letter: Algerian."
+
+[[units.questions]]
+kind = "tf"
+q = "Independence Day in Algeria is on the 5th of July."
+answer = true
+explain = "Algeria celebrates its independence on 5 July (1962)."
+
+[units.integration]
+level = 3
+statement = """
+**Situation:** For the “World Day” exhibition at your school, write a short paragraph (6–8 lines) to **present Algeria** to foreign visitors.
+- Give its location, capital and languages.
+- Use **there is / there are** to describe two beautiful places.
+- Say what Algerians can do or what you can do (use **can**).
+"""
+solution = """
+**Example:**
+Welcome to Algeria! Algeria is in North Africa and its capital is Algiers. People speak Arabic and Tamazight, and many young people can speak French and English too. There are wonderful places to visit. In the north, there is the blue Mediterranean Sea with beautiful beaches. In the south, there are the golden dunes of the Sahara and the Hoggar mountains. You can taste couscous and drink mint tea with friendly people. Come and visit my country!
+"""
