@@ -283,6 +283,127 @@ pub fn fraction_of_quantity(rng: &mut Rng) -> Question {
     )
 }
 
+pub fn percent_of(rng: &mut Rng) -> Question {
+    let t = *rng.pick(&[5i64, 10, 15, 20, 25, 30, 40, 50, 75]);
+    // كمية تجعل النتيجة عددًا طبيعيًا
+    let n = rng.range(2, 60) * 20;
+    num(
+        format!("احسب ${t}%$ من ${n}$"),
+        n * t / 100 * 1000,
+        format!("${n} × {t} ÷ 100 = {}$", n * t / 100),
+    )
+}
+
+pub fn rect_measures(rng: &mut Rng) -> Question {
+    let l = rng.range(2, 15);
+    let big = l + rng.range(1, 12);
+    match rng.range(0, 2) {
+        0 => num(
+            format!("مستطيل طوله ${big} cm$ وعرضه ${l} cm$. احسب **محيطه** بالسنتيمتر."),
+            2 * (big + l) * 1000,
+            format!("$P = 2 × ({big} + {l}) = {} cm$", 2 * (big + l)),
+        ),
+        1 => num(
+            format!("مستطيل طوله ${big} cm$ وعرضه ${l} cm$. احسب **مساحته** بـ $cm²$."),
+            big * l * 1000,
+            format!("$S = {big} × {l} = {} cm²$", big * l),
+        ),
+        _ => {
+            let (a, b) = (2 * rng.range(1, 9), rng.range(2, 12));
+            num(
+                format!("مثلث قائم طولا ضلعي زاويته القائمة ${a} cm$ و ${b} cm$. احسب مساحته بـ $cm²$."),
+                a * b / 2 * 1000,
+                format!("$S = ({a} × {b}) ÷ 2 = {} cm²$", a * b / 2),
+            )
+        }
+    }
+}
+
+pub fn angle_kind(rng: &mut Rng) -> Question {
+    let deg = match rng.range(0, 3) {
+        0 => rng.range(5, 89),
+        1 => 90,
+        2 => rng.range(91, 179),
+        _ => 180,
+    };
+    let kinds = ["حادة", "قائمة", "منفرجة", "مستقيمة"];
+    let k = if deg < 90 { 0 } else if deg == 90 { 1 } else if deg < 180 { 2 } else { 3 };
+    let wrong = kinds.iter().enumerate().filter(|(i, _)| *i != k).map(|(_, s)| s.to_string()).collect();
+    mcq(
+        rng,
+        format!("زاوية قياسها ${deg}°$ هي زاوية:"),
+        kinds[k].to_string(),
+        wrong,
+        "حادة < 90° ، قائمة = 90° ، منفرجة بين 90° و 180° ، مستقيمة = 180°".to_string(),
+    )
+}
+
+pub fn length_conversion(rng: &mut Rng) -> Question {
+    // (من، إلى، ×، ÷): القيمة بالوحدة الجديدة = القيمة × mul ÷ div
+    let conv: [(&str, &str, i64, i64); 6] = [
+        ("m", "cm", 100, 1),
+        ("km", "m", 1000, 1),
+        ("cm", "mm", 10, 1),
+        ("cm", "m", 1, 100),
+        ("m", "km", 1, 1000),
+        ("mm", "cm", 1, 10),
+    ];
+    let &(from, to, mul, div) = rng.pick(&conv);
+    // نحو وحدة أصغر: عدد بفاصلة (مثل 3,5 m)؛ نحو وحدة أكبر: عدد طبيعي (مثل 250 cm)
+    let a = if div == 1 { dec_num(rng, 50, 1) } else { rng.range(1, 999) * 1000 };
+    let r = a * mul / div;
+    num(
+        format!("حوّل ${} {from}$ إلى ${to}$", fmt_milli(a)),
+        r,
+        format!("${} {from} = {} {to}$", fmt_milli(a), fmt_milli(r)),
+    )
+}
+
+pub fn fourth_proportional(rng: &mut Rng) -> Question {
+    let unit = rng.range(5, 60) * 5;
+    let (a, b) = (rng.range(2, 6), rng.range(7, 12));
+    let items = *rng.pick(&["أقلام", "كراريس", "قارورات عصير", "كتب"]);
+    num(
+        format!("{a} {items} ثمنها ${}$ دج. كم ثمن {b} {items}؟ (الثمن متناسب مع العدد)", a * unit),
+        b * unit * 1000,
+        format!("الواحد: ${} ÷ {a} = {unit}$ ، ثم ${b} × {unit} = {}$ دج", a * unit, b * unit),
+    )
+}
+
+pub fn cuboid_volume(rng: &mut Rng) -> Question {
+    let (l, w, h) = (rng.range(2, 12), rng.range(2, 9), rng.range(2, 8));
+    if rng.range(0, 3) == 0 {
+        num(
+            format!("احسب حجم مكعب طول حرفه ${w} cm$ بـ $cm³$."),
+            w * w * w * 1000,
+            format!("$V = {w} × {w} × {w} = {} cm³$", w * w * w),
+        )
+    } else {
+        num(
+            format!("احسب حجم متوازي مستطيلات أبعاده ${l} cm$ و ${w} cm$ و ${h} cm$ بـ $cm³$."),
+            l * w * h * 1000,
+            format!("$V = {l} × {w} × {h} = {} cm³$", l * w * h),
+        )
+    }
+}
+
+pub fn circle_perimeter(rng: &mut Rng) -> Question {
+    let d = rng.range(2, 20);
+    if rng.range(0, 1) == 0 {
+        num(
+            format!("احسب محيط دائرة قطرها ${d} cm$ (خذ $π ≈ 3,14$)."),
+            314 * d * 10,
+            format!("$P = 3,14 × {d} = {} cm$", fmt_milli(314 * d * 10)),
+        )
+    } else {
+        num(
+            format!("احسب محيط دائرة نصف قطرها ${d} cm$ (خذ $π ≈ 3,14$)."),
+            2 * 314 * d * 10,
+            format!("$P = 2 × 3,14 × {d} = {} cm$", fmt_milli(2 * 314 * d * 10)),
+        )
+    }
+}
+
 /// أنواع المولّدات المتاحة في ألعاب الرياضيات
 pub const GENERATORS: &[(&str, fn(&mut Rng) -> Question)] = &[
     ("الجمع والطرح", add_sub),
@@ -294,6 +415,13 @@ pub const GENERATORS: &[(&str, fn(&mut Rng) -> Question)] = &[
     ("أولوية العمليات", priority),
     ("التدوير", rounding),
     ("كسر من كمية", fraction_of_quantity),
+    ("النسبة المئوية", percent_of),
+    ("المحيط والمساحة", rect_measures),
+    ("أنواع الزوايا", angle_kind),
+    ("تحويل وحدات الطول", length_conversion),
+    ("الرابع المتناسب", fourth_proportional),
+    ("الحجم", cuboid_volume),
+    ("محيط الدائرة", circle_perimeter),
 ];
 
 pub fn random_question(rng: &mut Rng) -> Question {
@@ -371,6 +499,25 @@ mod tests {
                 assert_eq!(gcd(p.parse().unwrap(), q.parse().unwrap()), 1);
             }
         }
+    }
+
+    #[test]
+    fn new_generators_examples() {
+        let mut rng = Rng::new(3);
+        for _ in 0..2000 {
+            if let Question::Num { q, answer, .. } = length_conversion(&mut rng) {
+                // التحويل يجب أن يعطي عددًا موجبًا بثلاثة أرقام عشرية على الأكثر
+                assert!(answer > 0.0 && ((answer * 1000.0).round() - answer * 1000.0).abs() < 1e-6, "{q}");
+            }
+            if let Question::Mcq { q, choices, answer, .. } = angle_kind(&mut rng) {
+                let deg: i64 = q.split('$').nth(1).unwrap().trim_end_matches('°').parse().unwrap();
+                let c = &choices[answer];
+                let ok = match c.as_str() { "حادة" => deg < 90, "قائمة" => deg == 90, "منفرجة" => deg > 90 && deg < 180, _ => deg == 180 };
+                assert!(ok, "{deg} -> {c}");
+            }
+        }
+        // محيط دائرة قطرها 5: 15,7
+        assert_eq!(fmt_milli(314 * 5 * 10), "15,7");
     }
 
     #[test]

@@ -220,6 +220,11 @@ mod tests {
                 }
                 for l in &u.lessons {
                     assert!(ids.insert(l.id.clone()), "duplicate lesson id {}", l.id);
+                    for line in l.body.lines() {
+                        if let Some(n) = line.trim().strip_prefix("{fig:").and_then(|x| x.strip_suffix('}')) {
+                            assert!(crate::figures::figure(n).is_some(), "unknown figure {n} in {}", l.id);
+                        }
+                    }
                     if u.ready {
                         assert!(!l.body.trim().is_empty(), "lesson {} empty", l.id);
                         assert!(!l.exercises.is_empty(), "lesson {} has no exercises", l.id);

@@ -1,5 +1,6 @@
 mod app;
 mod content;
+mod figures;
 mod gen;
 mod markup;
 mod progress;

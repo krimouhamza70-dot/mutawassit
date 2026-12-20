@@ -137,3 +137,6 @@ h3.term { margin: 22px 0 8px; border-right: 5px solid var(--gold); padding-right
 .fb p { margin: 4px 0; }
 .result .score { font-size: 22px; font-weight: bold; }
 .gold-text { color: #b07d00; font-weight: bold; }
+
+.fig { margin: 12px auto; text-align: center; }
+.fig svg { width: 100%; max-width: 420px; height: auto; background: #fff; border-radius: 12px; }

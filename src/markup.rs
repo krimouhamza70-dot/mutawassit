@@ -5,6 +5,7 @@
 //! - `> ` في أول السطر: إطار «قاعدة / خاصية».
 //! - `**نص**` غامق، و`$...$` صيغة رياضية تُعرض من اليسار إلى اليمين.
 //! - `[a/b]` كسر يُعرض بشكل عمودي (البسط فوق المقام).
+//! - `{fig:name}` في سطر مستقل: شكل هندسي من `figures.rs`.
 
 pub fn escape(s: &str) -> String {
     let mut o = String::with_capacity(s.len());
@@ -112,6 +113,12 @@ pub fn render(src: &str) -> String {
         let l = raw.trim();
         let (k, text) = if l.is_empty() {
             flush(&mut html, &mut kind, &mut buf);
+            continue;
+        } else if let Some(name) = l.strip_prefix("{fig:").and_then(|t| t.strip_suffix('}')) {
+            flush(&mut html, &mut kind, &mut buf);
+            if let Some(svg) = crate::figures::figure(name.trim()) {
+                html.push_str(&format!("<figure class=\"fig\">{svg}</figure>"));
+            }
             continue;
         } else if let Some(t) = l.strip_prefix("## ") {
             flush(&mut html, &mut kind, &mut buf);
