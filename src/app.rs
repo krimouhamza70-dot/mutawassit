@@ -396,11 +396,26 @@ enum Mode {
 
 type Source = Arc<dyn Fn(usize) -> Option<Question> + Send + Sync>;
 
+/// يخلط اختيارات سؤال متعدد الاختيارات حتى لا يكون الجواب الصحيح في الموضع نفسه دائمًا
+fn shuffle_choices(q: Question, r: &mut Rng) -> Question {
+    match q {
+        Question::Mcq { q, choices, answer, explain } => {
+            let mut idx: Vec<usize> = (0..choices.len()).collect();
+            r.shuffle(&mut idx);
+            let answer = idx.iter().position(|&i| i == answer).unwrap_or(0);
+            let choices = idx.iter().map(|&i| choices[i].clone()).collect();
+            Question::Mcq { q, choices, answer, explain }
+        }
+        other => other,
+    }
+}
+
 #[component]
 fn UnitQuiz(year: u8, subject: Subject, id: String) -> impl IntoView {
     let Some(u) = content::find_unit(year, subject, &id) else { return soon() };
-    let mut qs = u.questions.clone();
-    Rng::from_js().shuffle(&mut qs);
+    let mut rng = Rng::from_js();
+    let mut qs: Vec<Question> = u.questions.iter().cloned().map(|q| shuffle_choices(q, &mut rng)).collect();
+    rng.shuffle(&mut qs);
     let total = qs.len();
     let src: Source = Arc::new(move |i| qs.get(i).cloned());
     view! {
@@ -474,7 +489,10 @@ fn GamePage(year: u8, subject: Subject, id: String) -> impl IntoView {
                 if is_math && (pool.is_empty() || r.range(0, 3) > 0) {
                     Some(gen::random_question(&mut r))
                 } else {
-                    pool.get(r.range(0, pool.len() as i64 - 1) as usize).cloned()
+                    {
+                    let q = pool.get(r.range(0, pool.len() as i64 - 1) as usize).cloned();
+                    q.map(|q| shuffle_choices(q, &mut r))
+                }
                 }
             });
             (s, Mode::Timed(90))
@@ -487,21 +505,30 @@ fn GamePage(year: u8, subject: Subject, id: String) -> impl IntoView {
                 if is_math && (pool.is_empty() || r.range(0, 1) == 0) {
                     Some(gen::divisibility(&mut r))
                 } else {
-                    pool.get(r.range(0, pool.len() as i64 - 1) as usize).cloned()
+                    {
+                    let q = pool.get(r.range(0, pool.len() as i64 - 1) as usize).cloned();
+                    q.map(|q| shuffle_choices(q, &mut r))
+                }
                 }
             });
             (s, Mode::Timed(60))
         }
         _ => {
             let mut pool = content_pool(c, false);
-            rng.lock().unwrap().shuffle(&mut pool);
+            {
+                let mut r = rng.lock().unwrap();
+                r.shuffle(&mut pool);
+                pool = pool.into_iter().map(|q| shuffle_choices(q, &mut r)).collect();
+            }
             let rng = rng.clone();
             let s: Source = Arc::new(move |i| {
                 // يتناوب بين أسئلة الدروس والأسئلة المولّدة
                 if is_math && (i % 2 == 1 || i / 2 >= pool.len()) {
                     Some(gen::random_question(&mut rng.lock().unwrap()))
-                } else {
+                } else if is_math {
                     pool.get(i / 2).cloned().or_else(|| pool.get(i % pool.len().max(1)).cloned())
+                } else {
+                    pool.get(i % pool.len().max(1)).cloned()
                 }
             });
             (s, Mode::Lives)
@@ -542,7 +569,8 @@ fn Player(source: Source, mode: Mode, total: usize, key: String) -> impl IntoVie
 
     let key2 = key.clone();
     let finish = move || {
-        if finished.get_untracked() {
+        // قد يُستدعى من مؤقّت بعد مغادرة الصفحة: إذا أُتلفت الإشارات نتجاهله
+        if finished.try_get_untracked().unwrap_or(true) {
             return;
         }
         finished.set(true);
@@ -563,7 +591,7 @@ fn Player(source: Source, mode: Mode, total: usize, key: String) -> impl IntoVie
         let finish = finish.clone();
         if let Ok(h) = set_interval_with_handle(
             move || {
-                if !started.get_untracked() || finished.get_untracked() {
+                if !started.try_get_untracked().unwrap_or(false) || finished.try_get_untracked().unwrap_or(true) {
                     return;
                 }
                 let t = time_left.get_untracked();
@@ -584,6 +612,9 @@ fn Player(source: Source, mode: Mode, total: usize, key: String) -> impl IntoVie
     let advance = {
         let finish = finish.clone();
         move || {
+            if finished.try_get_untracked().unwrap_or(true) {
+                return;
+            }
             feedback.set(Feedback::None);
             input.set(String::new());
             let n = idx.get_untracked() + 1;

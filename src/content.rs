@@ -168,12 +168,20 @@ pub fn year_name(y: u8) -> &'static str {
 }
 
 /// كل الملفات المضمَّنة: (السنة، المادة، المقاطع، الفروض والاختبارات)
-const SOURCES: &[(u8, &str, &str, &str)] = &[(
-    1,
-    "math",
-    include_str!("../content/1am/math/units.toml"),
-    include_str!("../content/1am/math/tests.toml"),
-)];
+const SOURCES: &[(u8, &str, &str, &str)] = &[
+    (
+        1,
+        "math",
+        include_str!("../content/1am/math/units.toml"),
+        include_str!("../content/1am/math/tests.toml"),
+    ),
+    (
+        1,
+        "ar",
+        include_str!("../content/1am/ar/units.toml"),
+        include_str!("../content/1am/ar/tests.toml"),
+    ),
+];
 
 fn parse_all() -> Result<Vec<Course>, String> {
     SOURCES
