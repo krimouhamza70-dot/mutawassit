@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+// التوقيع الثابت: يمرّره سير العمل بعد فك تشفير المفتاح (signing/release.p12.enc)
+def ksPath = System.getenv('ANDROID_KEYSTORE_PATH')
+def ksPassword = System.getenv('ANDROID_SIGNING_PASSWORD')
+def hasReleaseKey = ksPath && ksPassword && file(ksPath).exists()
+
+android {
+    namespace 'dz.hamza.mutawassit'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'dz.hamza.mutawassit'
+        minSdk 26
+        targetSdk 34
+        versionCode Integer.parseInt(System.getenv('GITHUB_RUN_NUMBER') ?: '1')
+        versionName '0.1'
+    }
+
+    signingConfigs {
+        if (hasReleaseKey) {
+            release {
+                storeFile file(ksPath)
+                storeType 'pkcs12'
+                storePassword ksPassword
+                keyAlias 'bacquiz'
+                keyPassword ksPassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig hasReleaseKey ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // ملفات wasm تُخزَّن دون ضغط لتحميل أسرع
+    androidResources {
+        noCompress += ['wasm']
+    }
+}

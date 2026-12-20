@@ -1,0 +1,21 @@
+[package]
+name = "mutawassit"
+version = "0.1.0"
+edition = "2021"
+description = "متوسطي: دروس وتمارين وفروض واختبارات وألعاب لتلاميذ التعليم المتوسط"
+license = "MIT"
+
+[dependencies]
+leptos = { version = "0.8", features = ["csr"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = { version = "0.8", default-features = false, features = ["parse"] }
+console_error_panic_hook = "0.1"
+js-sys = "0.3"
+web-sys = { version = "0.3", features = ["Window", "Storage", "Location", "HtmlInputElement"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"

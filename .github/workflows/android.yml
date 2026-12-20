@@ -1,0 +1,103 @@
+name: بناء تطبيق متوسطي (APK)
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TRUNK_VERSION: v0.22.2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Install Trunk
+        run: |
+          curl -sSL "https://github.com/trunk-rs/trunk/releases/download/${TRUNK_VERSION}/trunk-x86_64-unknown-linux-gnu.tar.gz" | tar xz -C /usr/local/bin trunk
+          trunk --version
+
+      - name: Test (content + generators)
+        run: cargo test 2>&1 | tee -a "$RUNNER_TEMP/ci.log"
+
+      - name: Build WebAssembly app
+        run: |
+          trunk build --release --public-url ./ 2>&1 | tee -a "$RUNNER_TEMP/ci.log"
+          mkdir -p android/app/src/main/assets/www
+          cp -r dist/. android/app/src/main/assets/www/
+          rm -f android/app/src/main/assets/www/.trunk-lock
+
+      - name: Decrypt signing key
+        env:
+          ANDROID_SIGNING_PASSWORD: ${{ secrets.ANDROID_SIGNING_PASSWORD }}
+        run: |
+          if [ -n "$ANDROID_SIGNING_PASSWORD" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 \
+              -in android/signing/release.p12.enc -out "$RUNNER_TEMP/release.p12" \
+              -pass env:ANDROID_SIGNING_PASSWORD
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/release.p12" >> "$GITHUB_ENV"
+            echo "SIGNED=fixed" >> "$GITHUB_ENV"
+          else
+            echo "::warning::ANDROID_SIGNING_PASSWORD غير موجود: سيُوقَّع التطبيق بمفتاح تجريبي"
+            echo "SIGNED=debug" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Build APK
+        working-directory: android
+        env:
+          ANDROID_SIGNING_PASSWORD: ${{ secrets.ANDROID_SIGNING_PASSWORD }}
+        run: gradle --no-daemon assembleRelease 2>&1 | tee -a "$RUNNER_TEMP/ci.log"
+
+      - name: Verify signature
+        working-directory: android
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee certs.txt
+          if [ "$SIGNED" = "fixed" ]; then
+            grep -qi "be119fe298197da6ef1922632cd0638764ca20e140912b5b27570a02ce11018c" certs.txt \
+              || { echo "::error::APK is not signed with the fixed key"; exit 1; }
+          fi
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/mutawassit.apk"
+
+      - name: Remove decrypted key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.p12"
+
+      - name: Publish APK as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$SIGNED" = "fixed" ]; then NOTE="موقّع بالمفتاح الثابت: التحديثات تُثبَّت فوق النسخة السابقة."; else NOTE="⚠️ موقّع بمفتاح تجريبي (أضف السر ANDROID_SIGNING_PASSWORD للتوقيع الثابت)."; fi
+          gh release create "build-${{ github.run_number }}-${{ github.run_attempt }}" "$GITHUB_WORKSPACE/mutawassit.apk" \
+            --target "${{ github.sha }}" --prerelease \
+            --title "متوسطي — بناء ${{ github.run_number }}" \
+            --notes "تطبيق متوسطي (Rust). يعمل دون إنترنت. $NOTE"
+
+      # سجل البناء عند الفشل، لقراءته دون الحاجة إلى صفحة Actions
+      - name: Upload failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          touch "$RUNNER_TEMP/ci.log"
+          gh release create "ci-log-${{ github.run_number }}-${{ github.run_attempt }}" "$RUNNER_TEMP/ci.log" \
+            --target "${{ github.sha }}" --prerelease --title "CI log ${{ github.run_number }}" --notes "Build failed; log attached."
