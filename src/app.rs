@@ -343,14 +343,20 @@ fn TestsPage(year: u8, subject: Subject) -> impl IntoView {
     view! {
         <h2>"الفروض والاختبارات"</h2>
         <p class="muted">"نماذج مقترحة على المنهاج، مع سلّم التنقيط والحل."</p>
-        <div class="list">
-            {c.tests.iter().map(|t| view! {
-                <a class="item" href=href(year, subject, &format!("t/{}", t.id))>
-                    <div><b class="ct">{t.title.clone()}</b><small>{t.kind.clone()} " • " {term_name(t.term)} " • المدة: " {t.duration.clone()}</small></div>
-                    <span class="badge">"20 ن"</span>
-                </a>
-            }).collect_view()}
-        </div>
+        {[1u8, 2, 3].into_iter().map(|term| {
+            let tests: Vec<&'static Test> = c.tests.iter().filter(|t| t.term == term).collect();
+            (!tests.is_empty()).then(|| view! {
+                <h3 class="term">{term_name(term)} " (" {tests.len()} " نماذج)"</h3>
+                <div class="list">
+                    {tests.into_iter().map(|t| view! {
+                        <a class="item" href=href(year, subject, &format!("t/{}", t.id))>
+                            <div><b class="ct">{t.title.clone()}</b><small>{t.kind.clone()} " • المدة: " {t.duration.clone()}</small></div>
+                            <span class="badge">"20 ن"</span>
+                        </a>
+                    }).collect_view()}
+                </div>
+            })
+        }).collect_view()}
     }
     .into_any()
 }

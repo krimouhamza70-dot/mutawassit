@@ -111,6 +111,25 @@ struct TestFile {
     tests: Vec<Test>,
 }
 
+/// تمرين إضافي يُلحق بدرس موجود (ملف extra.toml)
+#[derive(Debug, Clone, Deserialize)]
+struct ExtraExercise {
+    lesson: String,
+    statement: String,
+    solution: String,
+    #[serde(default = "one")]
+    level: u8,
+}
+
+/// تمارين ونماذج فروض واختبارات إضافية لمادة
+#[derive(Debug, Clone, Deserialize, Default)]
+struct ExtraFile {
+    #[serde(default)]
+    exercises: Vec<ExtraExercise>,
+    #[serde(default)]
+    tests: Vec<Test>,
+}
+
 #[derive(Debug, Clone)]
 pub struct Course {
     pub year: u8,
@@ -172,47 +191,70 @@ pub fn year_name(y: u8) -> &'static str {
 }
 
 /// كل الملفات المضمَّنة: (السنة، المادة، المقاطع، الفروض والاختبارات)
-const SOURCES: &[(u8, &str, &str, &str)] = &[
+const SOURCES: &[(u8, &str, &str, &str, &str)] = &[
     (
         1,
         "math",
         include_str!("../content/1am/math/units.toml"),
         include_str!("../content/1am/math/tests.toml"),
+        include_str!("../content/1am/math/extra.toml"),
     ),
     (
         1,
         "ar",
         include_str!("../content/1am/ar/units.toml"),
         include_str!("../content/1am/ar/tests.toml"),
+        include_str!("../content/1am/ar/extra.toml"),
     ),
     (
         1,
         "fr",
         include_str!("../content/1am/fr/units.toml"),
         include_str!("../content/1am/fr/tests.toml"),
+        include_str!("../content/1am/fr/extra.toml"),
     ),
     (
         1,
         "en",
         include_str!("../content/1am/en/units.toml"),
         include_str!("../content/1am/en/tests.toml"),
+        include_str!("../content/1am/en/extra.toml"),
     ),
 ];
 
 fn parse_all() -> Result<Vec<Course>, String> {
     SOURCES
         .iter()
-        .map(|(year, subj, units, tests)| {
-            let u: UnitFile = toml::from_str(units).map_err(|e| format!("{year}/{subj} units: {e}"))?;
+        .map(|(year, subj, units, tests, extra)| {
+            let mut u: UnitFile = toml::from_str(units).map_err(|e| format!("{year}/{subj} units: {e}"))?;
             let t: TestFile = toml::from_str(tests).map_err(|e| format!("{year}/{subj} tests: {e}"))?;
-            Ok(Course {
-                year: *year,
-                subject: Subject::from_slug(subj).ok_or("subject")?,
-                units: u.units,
-                tests: t.tests,
-            })
+            let x: ExtraFile = toml::from_str(extra).map_err(|e| format!("{year}/{subj} extra: {e}"))?;
+            for e in x.exercises {
+                let lesson = u
+                    .units
+                    .iter_mut()
+                    .flat_map(|u| u.lessons.iter_mut())
+                    .find(|l| l.id == e.lesson)
+                    .ok_or_else(|| format!("{year}/{subj} extra: unknown lesson {}", e.lesson))?;
+                lesson.exercises.push(Exercise { statement: e.statement, solution: e.solution, level: e.level });
+            }
+            for u in &mut u.units {
+                for l in &mut u.lessons {
+                    l.exercises.sort_by_key(|e| e.level); // من الأسهل إلى الأصعب
+                }
+            }
+            let mut tests = t.tests;
+            tests.extend(x.tests);
+            // حسب الفصل، والفروض قبل الاختبارات
+            tests.sort_by_key(|t| (t.term, !is_short_test(&t.kind)));
+            Ok(Course { year: *year, subject: Subject::from_slug(subj).ok_or("subject")?, units: u.units, tests })
         })
         .collect()
+}
+
+/// «فرض» وما يقابله في اللغات الأجنبية
+pub fn is_short_test(kind: &str) -> bool {
+    matches!(kind, "فرض" | "Devoir" | "Test")
 }
 
 pub static COURSES: LazyLock<Vec<Course>> =
