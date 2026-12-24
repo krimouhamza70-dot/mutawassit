@@ -1,1 +1,848 @@
-# تمارين ونماذج إضافية
+# English 1AM — extra exercises and test models (original content)
+
+# ===================== Unit 1 =====================
+[[exercises]]
+lesson = "e1-u1-l1"
+level = 1
+statement = """
+Answer the questions about the dialogue:
+- How old is Lina?
+- Where is Amine from?
+- Who is Yacine?
+"""
+solution = """
+- She is eleven (years old).
+- He is from Sétif.
+- He is Amine's friend. He is from Algiers.
+"""
+
+[[exercises]]
+lesson = "e1-u1-l1"
+level = 2
+statement = """
+Put the dialogue in the right order:
+- Nice to meet you, Rania.
+- Hello! I'm Rania. What's your name?
+- I'm fine, thanks.
+- Hi! My name is Walid. How are you?
+"""
+solution = """
+1. Hello! I'm Rania. What's your name?
+2. Hi! My name is Walid. How are you?
+3. I'm fine, thanks.
+4. Nice to meet you, Rania.
+"""
+
+[[exercises]]
+lesson = "e1-u1-l2"
+level = 1
+statement = """
+Complete with **am / is / are**:
+- I … a pupil.
+- She … from Oran.
+- We … friends.
+- It … a cat.
+"""
+solution = """
+- am ; is ; are ; is.
+"""
+
+[[exercises]]
+lesson = "e1-u1-l2"
+level = 2
+statement = """
+Make these sentences negative, then turn them into questions:
+- He is twelve.
+- They are from Batna.
+"""
+solution = """
+- He isn't twelve. / Is he twelve?
+- They aren't from Batna. / Are they from Batna?
+"""
+
+[[exercises]]
+lesson = "e1-u1-l3"
+level = 1
+statement = """
+Write the numbers in letters: 13 , 20 , 15 , 11 , 18
+"""
+solution = """
+thirteen, twenty, fifteen, eleven, eighteen.
+"""
+
+[[exercises]]
+lesson = "e1-u1-l3"
+level = 2
+statement = """
+Calculate and write the answer in letters:
+- six + seven = …
+- twenty − four = …
+- three × five = …
+"""
+solution = """
+- thirteen
+- sixteen
+- fifteen
+"""
+
+[[exercises]]
+lesson = "e1-u1-l4"
+level = 1
+statement = """
+Rewrite with capital letters where necessary:
+my name is ryad. i live in tlemcen, in algeria.
+"""
+solution = """
+My name is Ryad. I live in Tlemcen, in Algeria.
+"""
+
+[[exercises]]
+lesson = "e1-u1-l4"
+level = 2
+statement = """
+Spell these words letter by letter (write the letters): **school, book, friend**.
+Then put them in alphabetical order.
+"""
+solution = """
+- s-c-h-o-o-l ; b-o-o-k ; f-r-i-e-n-d.
+- Alphabetical order: book, friend, school.
+"""
+
+# ===================== Unit 2 =====================
+[[exercises]]
+lesson = "e1-u2-l1"
+level = 1
+statement = """
+True or false? Correct the false sentences:
+- Sami lives in Oran.
+- His mother is a doctor.
+- Adam has got a blue bicycle.
+"""
+solution = """
+- False: he lives in **Constantine**.
+- True.
+- False: he has got a **red** bicycle.
+"""
+
+[[exercises]]
+lesson = "e1-u2-l1"
+level = 2
+statement = """
+- How many people are there in Sami's family?
+- What is his father's job?
+- Where do his grandparents live?
+"""
+solution = """
+- There are five people.
+- He is a teacher.
+- In a village near Jijel.
+"""
+
+[[exercises]]
+lesson = "e1-u2-l2"
+level = 1
+statement = """
+Complete with **my, your, his, her, our, their**:
+- I love … mother.
+- Amel is clever. … brother is Sami.
+- Adam has got a bicycle. … bicycle is red.
+- We visit … grandparents.
+"""
+solution = """
+- my ; Her ; His ; our.
+"""
+
+[[exercises]]
+lesson = "e1-u2-l2"
+level = 2
+statement = """
+Rewrite using **'s**:
+- the car of my father
+- the bag of Lina
+- the room of my sister
+"""
+solution = """
+- my father's car
+- Lina's bag
+- my sister's room
+"""
+
+[[exercises]]
+lesson = "e1-u2-l3"
+level = 1
+statement = """
+Complete with **have got / has got**:
+- I … two brothers.
+- My mother … brown eyes.
+- They … a big house.
+- Sami … a sister.
+"""
+solution = """
+- have got ; has got ; have got ; has got.
+"""
+
+[[exercises]]
+lesson = "e1-u2-l3"
+level = 2
+statement = """
+Ask questions and give short answers:
+- (you / a pet) → yes
+- (she / a bicycle) → no
+"""
+solution = """
+- Have you got a pet? Yes, I have.
+- Has she got a bicycle? No, she hasn't.
+"""
+
+[[exercises]]
+lesson = "e1-u2-l4"
+level = 1
+statement = """
+Match the job and the place: **doctor, teacher, farmer, baker**
+→ school, farm, bakery, hospital
+"""
+solution = """
+- doctor → hospital
+- teacher → school
+- farmer → farm
+- baker → bakery
+"""
+
+[[exercises]]
+lesson = "e1-u2-l4"
+level = 3
+statement = """
+Describe a member of your family in 3 or 4 sentences (name, age, job, appearance, character).
+"""
+solution = """
+**Example:** This is my uncle Karim. He is thirty-five. He is a farmer. He is tall and he has got short black hair. He is funny and generous.
+"""
+
+# ===================== Unit 3 =====================
+[[exercises]]
+lesson = "e1-u3-l1"
+level = 1
+statement = """
+- What time does Lina get up?
+- How does she go to school?
+- What does she do on Friday?
+"""
+solution = """
+- At half past six.
+- On foot (with her friend Sara).
+- She visits her grandmother.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l1"
+level = 2
+statement = """
+Put Lina's activities in order: **has dinner – gets up – does her homework – goes to bed – has breakfast**.
+"""
+solution = """
+gets up → has breakfast → does her homework → has dinner → goes to bed.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l2"
+level = 1
+statement = """
+Put the verbs in the present simple:
+- She (watch) TV.
+- My brother (go) to school.
+- We (play) football.
+- He (study) English.
+"""
+solution = """
+- She watches TV.
+- My brother goes to school.
+- We play football.
+- He studies English.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l2"
+level = 2
+statement = """
+Make these sentences negative:
+- Lina drinks coffee.
+- They walk to school.
+"""
+solution = """
+- Lina doesn't drink coffee.
+- They don't walk to school.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l3"
+level = 1
+statement = """
+Write the time in words: 7:00 , 8:30 , 10:15 , 4:45
+"""
+solution = """
+- seven o'clock
+- half past eight
+- a quarter past ten
+- a quarter to five
+"""
+
+[[exercises]]
+lesson = "e1-u3-l3"
+level = 2
+statement = """
+Answer about yourself:
+- What time do you get up?
+- What time do you go to bed?
+"""
+solution = """
+**Example:** I get up at half past six. I go to bed at nine o'clock.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l4"
+level = 1
+statement = """
+Complete the days of the week: Monday, …, Wednesday, …, Friday, …, Sunday.
+"""
+solution = """
+Tuesday, Thursday, Saturday.
+"""
+
+[[exercises]]
+lesson = "e1-u3-l4"
+level = 2
+statement = """
+Put the adverb in the right place:
+- I eat breakfast. (always)
+- She is late. (never)
+- We play chess. (sometimes)
+"""
+solution = """
+- I always eat breakfast.
+- She is never late.
+- We sometimes play chess.
+"""
+
+# ===================== Unit 4 =====================
+[[exercises]]
+lesson = "e1-u4-l1"
+level = 1
+statement = """
+- Where is Karim's school?
+- What is his favourite subject?
+- Who is his English teacher?
+"""
+solution = """
+- In Médéa.
+- Science.
+- Mrs. Benali.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l1"
+level = 2
+statement = """
+- Why doesn't Karim like history?
+- Where is his desk?
+- What is on the classroom wall?
+"""
+solution = """
+- Because there are a lot of dates.
+- Next to the window.
+- A map of Algeria and a big calendar.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l2"
+level = 1
+statement = """
+Complete with **there is / there are**:
+- … a library in my school.
+- … thirty pupils in my class.
+- … two windows in the room.
+- … a big playground.
+"""
+solution = """
+- There is ; There are ; There are ; There is.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l2"
+level = 2
+statement = """
+Ask questions and answer:
+- (a computer room / in your school?)
+- (trees / in the playground?)
+"""
+solution = """
+- Is there a computer room in your school? Yes, there is. / No, there isn't.
+- Are there trees in the playground? Yes, there are. / No, there aren't.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l3"
+level = 1
+statement = """
+Complete with **in, on, under, next to, behind**:
+- The book is … the desk. (on top)
+- The cat is … the chair. (below)
+- Rayan sits … me. (at the back)
+- My bag is … my desk. (beside)
+"""
+solution = """
+- on ; under ; behind ; next to.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l3"
+level = 2
+statement = """
+Describe the position of three things in your classroom using prepositions of place.
+"""
+solution = """
+**Example:** The board is in front of the pupils. The teacher's desk is next to the door. The bin is behind the door.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l4"
+level = 1
+statement = """
+Write sentences with **like / don't like**:
+- I / maths (❤)
+- She / sport (✗)
+- We / English (❤)
+"""
+solution = """
+- I like maths.
+- She doesn't like sport.
+- We like English.
+"""
+
+[[exercises]]
+lesson = "e1-u4-l4"
+level = 3
+statement = """
+Write 3 or 4 sentences about your favourite subject and a subject you don't like. Say why.
+"""
+solution = """
+**Example:** My favourite subject is maths because I like numbers. I also like Arabic. I don't like geography very much because there are a lot of maps to learn.
+"""
+
+# ===================== Unit 5 =====================
+[[exercises]]
+lesson = "e1-u5-l1"
+level = 1
+statement = """
+- Where is Algeria?
+- What is its capital?
+- What languages do people speak in Algeria?
+"""
+solution = """
+- In North Africa.
+- Algiers.
+- Arabic and Tamazight (many people also speak French and English).
+"""
+
+[[exercises]]
+lesson = "e1-u5-l1"
+level = 2
+statement = """
+- Describe the Algerian flag.
+- When is Independence Day?
+- Name two places in the south of Algeria.
+"""
+solution = """
+- It is green and white with a red star and a red crescent.
+- On the 5th of July.
+- The Sahara desert and the Hoggar mountains.
+"""
+
+[[exercises]]
+lesson = "e1-u5-l2"
+level = 1
+statement = """
+Complete: country → nationality
+- Algeria → …
+- Tunisia → …
+- France → …
+- Egypt → …
+"""
+solution = """
+- Algerian ; Tunisian ; French ; Egyptian.
+"""
+
+[[exercises]]
+lesson = "e1-u5-l2"
+level = 2
+statement = """
+Write sentences like the example: (Yuki / Japan) → Yuki is from Japan. She is Japanese. She speaks Japanese.
+- (Carlos / Spain)
+- (Omar / Morocco)
+"""
+solution = """
+- Carlos is from Spain. He is Spanish. He speaks Spanish.
+- Omar is from Morocco. He is Moroccan. He speaks Arabic (and Tamazight).
+"""
+
+[[exercises]]
+lesson = "e1-u5-l3"
+level = 1
+statement = """
+Write sentences with **can / can't**:
+- a fish / swim (✓)
+- a cat / fly (✗)
+- I / speak English (✓)
+"""
+solution = """
+- A fish can swim.
+- A cat can't fly.
+- I can speak English.
+"""
+
+[[exercises]]
+lesson = "e1-u5-l3"
+level = 2
+statement = """
+Ask your friend three questions with **Can you…?** and give short answers.
+"""
+solution = """
+**Example:**
+- Can you ride a bike? Yes, I can.
+- Can you play the piano? No, I can't.
+- Can you swim? Yes, I can.
+"""
+
+[[exercises]]
+lesson = "e1-u5-l4"
+level = 1
+statement = """
+Write the plural: **box, city, child, man, tomato, key**.
+"""
+solution = """
+boxes, cities, children, men, tomatoes, keys.
+"""
+
+[[exercises]]
+lesson = "e1-u5-l4"
+level = 2
+statement = """
+Complete with **a** or **an**:
+- … orange, … banana, … umbrella, … hour, … university, … egg
+"""
+solution = """
+- an orange, a banana, an umbrella, an hour (h is silent), a university (sound "you"), an egg.
+"""
+
+# ===================== Term 1 =====================
+[[tests]]
+id = "e1-f1b"
+kind = "Test"
+term = 1
+title = "First term test — model 2"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Hi! I'm Walid. I'm twelve years old and I'm from Annaba. I live with my parents, my two sisters and my grandmother. My father is a baker and my mother is a nurse. My sister Hiba is nine. She has got short brown hair and green eyes. My big sister, Imane, is seventeen. She is a student. My grandmother is very kind. She tells us nice stories in the evening.
+
+## Reading comprehension
+- **A.** Answer: How old is Walid? What is his father's job? Who tells stories? **(3 pts)**
+- **B.** True or false: Walid is from Oran. Hiba has got green eyes. **(2 pts)**
+- **C.** Find in the text the opposite of: **long** ≠ … ; **unkind** ≠ … **(2 pts)**
+"""
+solution = """
+- **A.** He is twelve. He is a baker. His grandmother tells stories. **(3 × 1 pt)**
+- **B.** False (he is from Annaba). True. **(2 × 1 pt)**
+- **C.** long ≠ **short** ; unkind ≠ **kind**. **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **has got / have got**: My sister … a cat. We … a big house. **(2 pts)**
+- **B.** Fill in with **his / her / their**: Walid loves … grandmother. Hiba and Imane love … mother. **(2 pts)**
+- **C.** Write in letters: 17 ; 12 ; 9. **(1,5 pt)**
+- **D.** Rewrite with capital letters: imane is a student in algiers. **(1,5 pt)**
+"""
+solution = """
+- **A.** has got ; have got. **(2 × 1 pt)**
+- **B.** his ; their. **(2 × 1 pt)**
+- **C.** seventeen ; twelve ; nine. **(3 × 0,5 pt)**
+- **D.** Imane is a student in Algiers. **(1,5 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a short paragraph (5–6 lines) about your family: the number of people, their names, ages, jobs and a short description of one person.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; correct use of "have got", "to be" and possessives **(2 pts)** ; capital letters and punctuation **(1 pt)** ; coherence **(1 pt)**.
+"""
+
+[[tests]]
+id = "e1-x1b"
+kind = "Exam"
+term = 1
+title = "First term exam — model 2"
+duration = "1 hour 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+**Yasmine:** Good morning! Are you new here?
+**Hakim:** Yes, I am. My name is Hakim. I'm from Ghardaïa.
+**Yasmine:** Welcome, Hakim! I'm Yasmine. How old are you?
+**Hakim:** I'm eleven. And you?
+**Yasmine:** I'm twelve. This is my brother, Nassim. He is in the third year.
+**Nassim:** Hello, Hakim! Have you got any brothers or sisters?
+**Hakim:** Yes, I've got one sister. Her name is Sarah. She is six.
+**Yasmine:** Nice! Come with us, the class starts at eight.
+
+## Reading comprehension
+- **A.** Answer: Where is Hakim from? How old is Yasmine? Who is Nassim? **(3 pts)**
+- **B.** True or false: Hakim has got two sisters. Sarah is six. **(2 pts)**
+- **C.** Find in the text: a greeting ; a word that means "hello". **(2 pts)**
+"""
+solution = """
+- **A.** He is from Ghardaïa. She is twelve. He is Yasmine's brother. **(3 × 1 pt)**
+- **B.** False (he has got one sister). True. **(2 × 1 pt)**
+- **C.** "Good morning" ; "Welcome" / "Hello". **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Make negative: Hakim is from Oran. They are in the third year. **(2 pts)**
+- **B.** Ask the question: (Sarah / six?) ; (you / a pet?) **(2 pts)**
+- **C.** Use 's: the bag of Hakim ; the friend of Yasmine. **(2 pts)**
+- **D.** Classify the words: **tall – teacher – kind – doctor** (job / adjective). **(1 pt)**
+"""
+solution = """
+- **A.** Hakim isn't from Oran. They aren't in the third year. **(2 × 1 pt)**
+- **B.** Is Sarah six? Have you got a pet? **(2 × 1 pt)**
+- **C.** Hakim's bag ; Yasmine's friend. **(2 × 1 pt)**
+- **D.** Jobs: teacher, doctor ; adjectives: tall, kind. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+A new pupil arrives in your class. Write a short dialogue (6–8 lines) where you greet him or her, introduce yourself and ask about name, age, town and family.
+"""
+solution = """
+**Marking:** dialogue form and relevance **(2 pts)** ; correct questions and answers **(2 pts)** ; punctuation and capital letters **(1 pt)** ; vocabulary **(1 pt)**.
+"""
+
+# ===================== Term 2 =====================
+[[tests]]
+id = "e1-f2b"
+kind = "Test"
+term = 2
+title = "Second term test — model 2"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Rayan is a pupil in Blida. Every day, he gets up at six o'clock. He has breakfast with his family and then he takes the bus to school. Classes start at eight. Rayan's favourite subject is maths, but he doesn't like drawing.
+After school, he goes to the stadium with his friends. He plays football on Monday and Wednesday. In the evening, he does his homework and helps his mother. He goes to bed at half past nine.
+
+## Reading comprehension
+- **A.** Answer: What time does Rayan get up? How does he go to school? What does he do after school? **(3 pts)**
+- **B.** True or false: Rayan likes drawing. He plays football twice a week. **(2 pts)**
+- **C.** Find in the text: two days of the week ; a time. **(2 pts)**
+"""
+solution = """
+- **A.** At six o'clock. By bus. He goes to the stadium with his friends. **(3 × 1 pt)**
+- **B.** False (he doesn't like drawing). True. **(2 × 1 pt)**
+- **C.** Monday, Wednesday ; six o'clock / eight / half past nine. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Put the verbs in the present simple: Rayan (watch) TV. His sisters (go) to the library. **(2 pts)**
+- **B.** Make negative: He plays tennis. We get up early. **(2 pts)**
+- **C.** Write the time: 3:30 ; 11:15. **(2 pts)**
+- **D.** Put the adverb in place: He is late. (never) **(1 pt)**
+"""
+solution = """
+- **A.** watches ; go. **(2 × 1 pt)**
+- **B.** He doesn't play tennis. We don't get up early. **(2 × 1 pt)**
+- **C.** half past three ; a quarter past eleven. **(2 × 1 pt)**
+- **D.** He is never late. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a paragraph (6 lines) about your weekend day: what time you get up, what you do in the morning, the afternoon and the evening. Use three adverbs of frequency.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; present simple and adverbs **(2 pts)** ; time expressions **(1 pt)** ; punctuation **(1 pt)**.
+"""
+
+[[tests]]
+id = "e1-x2b"
+kind = "Exam"
+term = 2
+title = "Second term exam — model 2"
+duration = "1 hour 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Welcome to El Amir Abdelkader Middle School in Mascara! Our school is not very big, but it is beautiful. There are fifteen classrooms, a small library and a science lab. There is a garden with flowers and orange trees.
+I'm in class 1M3. There are twenty-eight pupils in my class. Our classroom is on the first floor, next to the library. My favourite day is Tuesday because we have English and P.E. I don't like Thursday because we have three hours of maths!
+
+## Reading comprehension
+- **A.** Answer: Where is the school? How many classrooms are there? Where is the classroom? **(3 pts)**
+- **B.** True or false: There is a big library. There are orange trees in the garden. **(2 pts)**
+- **C.** Why is Tuesday the writer's favourite day? **(2 pts)**
+"""
+solution = """
+- **A.** In Mascara. There are fifteen classrooms. On the first floor, next to the library. **(3 × 1 pt)**
+- **B.** False (there is a small library). True. **(2 × 1 pt)**
+- **C.** Because they have English and P.E. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **there is / there are**: … a lab. … two doors. **(2 pts)**
+- **B.** Fill in with a preposition (**on, under, next to**): The map is … the wall. My bag is … my chair. **(2 pts)**
+- **C.** Write about you with **like / don't like**: (maths ❤) (history ✗) **(2 pts)**
+- **D.** Correct the mistake: She go to school on foot. **(1 pt)**
+"""
+solution = """
+- **A.** There is ; There are. **(2 × 1 pt)**
+- **B.** on ; under (or next to). **(2 × 1 pt)**
+- **C.** I like maths. I don't like history. **(2 × 1 pt)**
+- **D.** She **goes** to school on foot. **(1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Your pen friend from Ireland wants to know about your school. Write an e-mail (6–8 lines): the name and place of your school, what there is in it, your class and your favourite subject.
+"""
+solution = """
+**Marking:** e-mail form and relevance **(2 pts)** ; there is / there are and prepositions **(2 pts)** ; like / don't like **(1 pt)** ; punctuation **(1 pt)**.
+"""
+
+# ===================== Term 3 =====================
+[[tests]]
+id = "e1-f3b"
+kind = "Test"
+term = 3
+title = "Third term test — model 2"
+duration = "1 hour"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Hello! My name is Aya. I'm from Béjaïa, a beautiful city on the Mediterranean coast. I'm Algerian and I speak Arabic, Tamazight and a little English.
+I can swim very well because I live near the sea. I can also draw and play the guitar. But I can't cook! My cousin Lucas lives in Canada. He is Canadian and he speaks English and French. He can ski, but he can't swim very well.
+
+## Reading comprehension
+- **A.** Answer: Where is Aya from? What languages does she speak? Where does Lucas live? **(3 pts)**
+- **B.** True or false: Aya can cook. Lucas can ski. **(2 pts)**
+- **C.** Find two things Aya can do. **(2 pts)**
+"""
+solution = """
+- **A.** From Béjaïa. Arabic, Tamazight and a little English. In Canada. **(3 × 1 pt)**
+- **B.** False (she can't cook). True. **(2 × 1 pt)**
+- **C.** She can swim / draw / play the guitar. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Complete: Canada → … (nationality) ; Spain → … ; Algeria → … **(1,5 pt)**
+- **B.** Ask and answer with **can**: (you / swim?) → yes ; (Lucas / cook?) → no **(2 pts)**
+- **C.** Write the plural: a city ; a box ; a child **(1,5 pt)**
+- **D.** Fill in with **a / an**: … apple ; … guitar **(2 pts)**
+"""
+solution = """
+- **A.** Canadian ; Spanish ; Algerian. **(3 × 0,5 pt)**
+- **B.** Can you swim? Yes, I can. Can Lucas cook? No, he can't. **(2 × 1 pt)**
+- **C.** cities ; boxes ; children. **(3 × 0,5 pt)**
+- **D.** an apple ; a guitar. **(2 × 1 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a paragraph (6 lines) about your abilities: three things you can do and two things you can't do. Say where you are from and what languages you speak.
+"""
+solution = """
+**Marking:** relevance **(2 pts)** ; correct use of can / can't **(2 pts)** ; nationality and languages **(1 pt)** ; punctuation **(1 pt)**.
+"""
+
+[[tests]]
+id = "e1-x3b"
+kind = "Exam"
+term = 3
+title = "Third term exam — model 2"
+duration = "1 hour 30"
+
+[[tests.parts]]
+points = 7
+statement = """
+## Text
+Tamanrasset is a city in the south of Algeria. It is in the Sahara, near the Hoggar mountains. The weather is hot in summer, but the nights are cold in winter. Many tourists come from Italy, Germany and Japan to visit the mountains and to see the beautiful sunset at Assekrem.
+The people of Tamanrasset are friendly. They speak Arabic and Tamazight. They drink green tea with mint and they wear colourful clothes. Every year, there is a big festival with music and camel races.
+
+## Reading comprehension
+- **A.** Answer: Where is Tamanrasset? What can tourists see there? What do people drink? **(3 pts)**
+- **B.** True or false: The nights are hot in winter. There is a festival every year. **(2 pts)**
+- **C.** Find three countries in the text and give their nationality. **(2 pts)**
+"""
+solution = """
+- **A.** In the south of Algeria, in the Sahara. The mountains and the sunset at Assekrem. Green tea with mint. **(3 × 1 pt)**
+- **B.** False (they are cold). True. **(2 × 1 pt)**
+- **C.** Italy → Italian ; Germany → German ; Japan → Japanese. **(2 pts)**
+"""
+
+[[tests.parts]]
+points = 7
+statement = """
+## Mastery of language
+- **A.** Fill in with **there is / there are**: … a big festival. … many tourists. **(2 pts)**
+- **B.** Put the verb in the present simple: The tourist (visit) the mountains. People (wear) colourful clothes. **(2 pts)**
+- **C.** Write the plural: a mountain ; a country ; a tomato **(1,5 pt)**
+- **D.** Fill in with **can / can't**: Camels … live in the desert. Fish … live in the sand. **(1,5 pt)**
+"""
+solution = """
+- **A.** There is ; There are. **(2 × 1 pt)**
+- **B.** visits ; wear. **(2 × 1 pt)**
+- **C.** mountains ; countries ; tomatoes. **(3 × 0,5 pt)**
+- **D.** can ; can't. **(2 × 0,75 pt)**
+"""
+
+[[tests.parts]]
+points = 6
+statement = """
+## Written expression
+Write a short tourist leaflet (6–8 lines) about your town or region: where it is, the weather, beautiful places, what people eat and the languages they speak.
+"""
+solution = """
+**Marking:** relevance and leaflet style **(2 pts)** ; vocabulary of places and nationalities **(2 pts)** ; grammar (there is / are, present simple) **(1 pt)** ; punctuation **(1 pt)**.
+"""
